@@ -1,0 +1,265 @@
+{
+  "title": "Disinfection Quiz",
+  "questions": [
+    {
+      "question": "A contractor is disinfecting a new water main using the tablet method. If the water temperature is measured at $40^\\circ F$ ($4.4^\\circ C$), what is the minimum required hold time before checking for a chlorine residual?",
+      "answerOptions": [
+        {
+          "text": "24 hours",
+          "isCorrect": false,
+          "rationale": "This is the standard hold time for water temperatures at or above $41^\\circ F$ ($5^\\circ C$)."
+        },
+        {
+          "text": "48 hours",
+          "isCorrect": true,
+          "rationale": "Guidelines specify that the hold time must be doubled to 48 hours when the water temperature falls below $41^\\circ F$ ($5^\\circ C$)."
+        },
+        {
+          "text": "72 hours",
+          "isCorrect": false,
+          "rationale": "While longer contact times generally improve disinfection, the specific requirement for cold water conditions is 48 hours."
+        },
+        {
+          "text": "3 hours",
+          "isCorrect": false,
+          "rationale": "This duration is associated with the slug method of disinfection, not the tablet method under cold weather conditions."
+        }
+      ],
+      "hint": "Consider how temperature extremes affect the necessary duration for chemical reactions in disinfection protocols."
+    },
+    {
+      "question": "During the disinfection of a long-diameter main using the slug method, the free chlorine residual is measured at $45\\ mg/L$ at a midpoint sampling station. Based on AWWA and PPI standards, what is the required immediate action?",
+      "answerOptions": [
+        {
+          "text": "Continue the flow but increase the contact time to 6 hours.",
+          "isCorrect": false,
+          "rationale": "Increasing time does not compensate for the residual dropping below the critical $50\\ mg/L$ threshold during the slug's movement."
+        },
+        {
+          "text": "Stop the flow and relocate chlorination equipment to the head of the slug to restore $100\\ mg/L$.",
+          "isCorrect": true,
+          "rationale": "If the residual in the slug drops below $50\\ mg/L$ at any point, the flow must be stopped and the concentration restored to at least $100\\ mg/L$."
+        },
+        {
+          "text": "Proceed with the test as long as the final residual at the end of the line is above $10\\ mg/L$.",
+          "isCorrect": false,
+          "rationale": "The slug method requires a minimum moving residual of $50\\ mg/L$; $10\\ mg/L$ is the requirement for the 24-hour continuous feed method."
+        },
+        {
+          "text": "Record the drop and perform a double-volume flush after the 3-hour period.",
+          "isCorrect": false,
+          "rationale": "A drop below the threshold indicates the disinfection process is no longer valid, requiring re-dosing rather than just extra flushing."
+        }
+      ],
+      "hint": "Focus on the procedural requirements for maintaining the chemical 'column' as it traverses the pipe."
+    },
+    {
+      "question": "A utility crew is performing final flushing on a newly disinfected main. To ensure the effective removal of biofilm, what is the preferred flushing velocity?",
+      "answerOptions": [
+        {
+          "text": "$2.0\\ ft/sec$",
+          "isCorrect": false,
+          "rationale": "This velocity is below the minimum $3.0\\ ft/sec$ required even for basic sediment scouring."
+        },
+        {
+          "text": "$3.0\\ ft/sec$",
+          "isCorrect": false,
+          "rationale": "This is the minimum required velocity for scouring sediments, but it is not the higher velocity preferred for biofilm removal."
+        },
+        {
+          "text": "$5.0\\ ft/sec$",
+          "isCorrect": true,
+          "rationale": "While $3.0\\ ft/sec$ is acceptable for scouring, $5.0\\ ft/sec$ is specifically preferred for the more difficult task of removing biofilm."
+        },
+        {
+          "text": "$10.0\\ ft/sec$",
+          "isCorrect": false,
+          "rationale": "While highly effective, such high velocities are often impractical to achieve in large mains and are not listed as the specific preferred standard."
+        }
+      ],
+      "hint": "Distinguish between the minimum requirement for moving debris and the optimal speed for stripping biological layers."
+    },
+    {
+      "question": "When taking bacteriological samples for a newly installed water main, what is the standard protocol regarding the timing and number of sample sets required before the line is placed into service?",
+      "answerOptions": [
+        {
+          "text": "One set of samples collected immediately after the 24-hour hold period.",
+          "isCorrect": false,
+          "rationale": "New mains require more rigorous testing than a single set of samples taken immediately after the hold time."
+        },
+        {
+          "text": "Two sets of samples collected at least 16 hours apart (or 15 minutes apart after a 16-hour rest).",
+          "isCorrect": true,
+          "rationale": "Regulations for new mains require two consecutive sets of clean samples to ensure the disinfection was successful and no regrowth occurs."
+        },
+        {
+          "text": "Three sets of samples taken 1 hour apart after the line has been flushed for three volumes.",
+          "isCorrect": false,
+          "rationale": "The critical factor is the 16-hour 'rest' or gap between sets, not multiple samples taken in a single hour."
+        },
+        {
+          "text": "One set of samples taken every 200 feet regardless of the time between samples.",
+          "isCorrect": false,
+          "rationale": "The 200-foot interval is reserved for cases where contamination is suspected or requested by the agency; the standard is every 1,200 feet."
+        }
+      ],
+      "hint": "Identify the protocol that ensures the water remains safe over time, rather than just in one snapshot."
+    },
+    {
+      "question": "After the 24-hour retention period for a main disinfected via the continuous-feed method, the free chlorine residual is measured at $8\\ mg/L$. What is the correct protocol according to UCR and AWWA standards?",
+      "answerOptions": [
+        {
+          "text": "The residual is sufficient because it is above the $0.2\\ mg/L$ threshold for drinking water.",
+          "isCorrect": false,
+          "rationale": "While $0.2\\ mg/L$ is a distribution system minimum, the disinfection standard for the 24-hour hold is much higher."
+        },
+        {
+          "text": "Flush the system until the residual matches the campus supply, then sample.",
+          "isCorrect": false,
+          "rationale": "Flushing is only permitted after a successful chlorination, which requires a minimum residual of $10\\ mg/L$."
+        },
+        {
+          "text": "Repeat the chlorination process from the beginning.",
+          "isCorrect": true,
+          "rationale": "Standards require a residual of at least $10\\ mg/L$ after 24 hours; if the residual is lower, the disinfection must be repeated."
+        },
+        {
+          "text": "Proceed to bacteriological testing immediately to see if the $8\\ mg/L$ was effective.",
+          "isCorrect": false,
+          "rationale": "Testing for bacteria is not valid unless the chemical disinfection meet its minimum residual requirements first."
+        }
+      ],
+      "hint": "Recall the specific numeric threshold that defines a 'successful' high-dose disinfection period for new lines."
+    },
+    {
+      "question": "Bacteriological test results for a new main show an absence of total coliform and E. coli, but the Heterotrophic Plate Count (HPC) is reported at $650\\ CFU/mL$. How should the operator proceed?",
+      "answerOptions": [
+        {
+          "text": "The line is ready for service because coliforms are absent.",
+          "isCorrect": false,
+          "rationale": "Even without coliforms, an HPC count exceeding $500\\ CFU/mL$ indicates high bacterial levels that require action."
+        },
+        {
+          "text": "Wait 24 hours and re-test without further flushing.",
+          "isCorrect": false,
+          "rationale": "High HPC levels require active removal via flushing before re-sampling is meaningful."
+        },
+        {
+          "text": "Resume flushing and collect another set of HPC and coliform samples until HPC is below $500\\ CFU/mL$.",
+          "isCorrect": true,
+          "rationale": "If HPC exceeds $500\\ CFU/mL$, flushing must continue and new samples must be taken until both coliform absence and lower HPC are achieved."
+        },
+        {
+          "text": "Perform a secondary high-dose chlorination immediately.",
+          "isCorrect": false,
+          "rationale": "Secondary chlorination is typically the step taken if coliforms are present; for high HPC, flushing is the primary next step."
+        }
+      ],
+      "hint": "Identify the specific numeric limit for general bacterial colonies and the standard response for exceeding it."
+    },
+    {
+      "question": "A 2,500-foot segment of a new water main is being sampled. According to SunCam and American Water Military Services guidelines, what is the minimum number of sampling locations required for this segment (excluding branches)?",
+      "answerOptions": [
+        {
+          "text": "2 locations",
+          "isCorrect": false,
+          "rationale": "Two locations (beginning and end) would only be sufficient for a segment shorter than 1,200 feet."
+        },
+        {
+          "text": "3 locations",
+          "isCorrect": false,
+          "rationale": "This would only account for a maximum of 2,400 feet if the 1,200-foot interval rule is applied strictly without including the required start and end points."
+        },
+        {
+          "text": "4 locations",
+          "isCorrect": true,
+          "rationale": "Guidelines require samples at the beginning, at the end, and at intervals not exceeding 1,200 feet ($2,500/1,200$ requires two intermediate points or one intermediate point and the start/end)."
+        },
+        {
+          "text": "13 locations",
+          "isCorrect": false,
+          "rationale": "This calculation is based on the 200-foot interval, which is only used when contamination (like trench water) is known to have entered the pipe."
+        }
+      ],
+      "hint": "Consider the requirement for sampling at the start, the end, and the maximum allowable distance between intermediate points."
+    },
+    {
+      "question": "An uncontrolled pipe break occurs where muddy trench water is observed entering the pipe. If the pipe is large enough for entry, which disinfection method is specifically allowed for this contamination scenario?",
+      "answerOptions": [
+        {
+          "text": "Tablet method",
+          "isCorrect": false,
+          "rationale": "The tablet method is unsuitable for contaminated breaks because it cannot effectively treat large amounts of dirt and debris introduced during a break."
+        },
+        {
+          "text": "Spray method",
+          "isCorrect": true,
+          "rationale": "For uncontrolled and contaminated breaks in large pipes, spraying all wetted surfaces with a $200\\ mg/L$ chlorine solution is an approved option."
+        },
+        {
+          "text": "Slug method with $50\\ mg/L$ residual",
+          "isCorrect": false,
+          "rationale": "While the slug method uses high concentrations, the spray method is the specific protocol highlighted for large-pipe contamination entry."
+        },
+        {
+          "text": "Unidirectional flushing with potable water only",
+          "isCorrect": false,
+          "rationale": "Flushing alone is insufficient to disinfect a pipe that has been contaminated by muddy trench water or sewage."
+        }
+      ],
+      "hint": "Look for a method that involves direct application of high-strength solution to the interior surfaces of large conduits."
+    },
+    {
+      "question": "A maintenance team is returning a repaired water main to service. The main was kept under positive pressure at all times during the repair. According to UCR guidelines, what are the bacteriological testing requirements?",
+      "answerOptions": [
+        {
+          "text": "One set of samples must be collected before the line returns to service.",
+          "isCorrect": false,
+          "rationale": "This requirement applies to repaired mains that were depressurized or dewatered."
+        },
+        {
+          "text": "Two sets of samples taken 16 hours apart are required.",
+          "isCorrect": false,
+          "rationale": "This is the protocol for new mains, not for repairs kept under pressure."
+        },
+        {
+          "text": "Bacteriological testing is not required.",
+          "isCorrect": true,
+          "rationale": "For repairs where the main is successfully kept under positive pressure at all times, the documentation states that testing is not required."
+        },
+        {
+          "text": "One set of samples is required, but the line can be returned to service before results are in.",
+          "isCorrect": false,
+          "rationale": "This flexibility applies to depressurized repairs where sanitary conditions were maintained, but not to pressure-maintained repairs where testing is omitted entirely."
+        }
+      ],
+      "hint": "Think about how maintaining internal pressure prevents the entry of external contaminants."
+    },
+    {
+      "question": "A utility is discharging heavily chlorinated water into a sensitive environmental area. Which chemical agent is commonly used to neutralize the chlorine, and what is a critical monitoring step?",
+      "answerOptions": [
+        {
+          "text": "Calcium hypochlorite; monitor for a residual of $10\\ mg/L$.",
+          "isCorrect": false,
+          "rationale": "Calcium hypochlorite is a disinfectant that adds chlorine; it would not be used for dechlorination."
+        },
+        {
+          "text": "Sodium thiosulfate; monitor to ensure residual is reduced to matching the baseline or non-detectable levels.",
+          "isCorrect": true,
+          "rationale": "Sodium thiosulfate is a neutralizing agent, and dosing must be monitored to ensure the water matches the receiving system or has no detectable chlorine."
+        },
+        {
+          "text": "Ammonium sulfate; monitor for chloramine formation.",
+          "isCorrect": false,
+          "rationale": "Adding ammonia to highly chlorinated water would create chloramines, which are still toxic and not a method of neutralization for discharge."
+        },
+        {
+          "text": "Ascorbic acid; monitor for an increase in pH to 9.0.",
+          "isCorrect": false,
+          "rationale": "While ascorbic acid is used for dechlorination, monitoring for high pH is not the standard way to ensure chlorine neutralization."
+        }
+      ],
+      "hint": "Identify the chemical used to strip chlorine away and the target level for safe environmental release."
+    }
+  ]
+}

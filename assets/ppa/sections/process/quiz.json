@@ -1,0 +1,525 @@
+{
+  "title": "Procurement Quiz",
+  "questions": [
+    {
+      "question": "According to Section 21 of Act 663 as amended, when must a procurement entity submit its annual procurement plan to the Tender Committee for approval?",
+      "answerOptions": [
+        {
+          "text": "Not later than one month before the end of the financial year",
+          "isCorrect": true,
+          "rationale": "The Act specifies this one-month lead time to ensure that planning is finalized before the new fiscal year begins."
+        },
+        {
+          "text": "Within the first quarter of the new financial year",
+          "isCorrect": false,
+          "rationale": "Submitting after the year has started would delay procurement activities and violate the requirement for prior approval."
+        },
+        {
+          "text": "Immediately after the national budget is read in Parliament",
+          "isCorrect": false,
+          "rationale": "While plans are updated after budget approval, the initial submission must occur before the end of the preceding financial year."
+        },
+        {
+          "text": "Six months before the start of the next fiscal cycle",
+          "isCorrect": false,
+          "rationale": "This exceeds the statutory requirement and might be too early for accurate programmatic forecasting."
+        }
+      ],
+      "hint": "Consider the lead time required to have an approved plan ready for the start of a new year."
+    },
+    {
+      "question": "A procurement entity wishes to avoid the complexities of a competitive tender by splitting a large contract for office supplies into several smaller orders. Why is this prohibited under Section 21?",
+      "answerOptions": [
+        {
+          "text": "It is an attempt to avoid the application of prescribed procurement procedures",
+          "isCorrect": true,
+          "rationale": "The Act explicitly forbids dividing orders to lower their value below thresholds that trigger stricter procurement methods."
+        },
+        {
+          "text": "It increases the administrative cost of the Procurement Unit",
+          "isCorrect": false,
+          "rationale": "While true, the primary legal prohibition is based on the integrity of the procurement method rather than administrative efficiency."
+        },
+        {
+          "text": "It prevents the entity from utilizing the GHANEPS e-procurement system",
+          "isCorrect": false,
+          "rationale": "Splitting orders doesn't technically block system use, but it bypasses the transparency controls the system is meant to enforce."
+        },
+        {
+          "text": "It violates the manufacturer's warranty terms for bulk goods",
+          "isCorrect": false,
+          "rationale": "Warranty terms are contractual details and not the reason for the statutory prohibition on artificial contract splitting."
+        }
+      ],
+      "hint": "Think about the relationship between contract value and the level of oversight required."
+    },
+    {
+      "question": "For a National Competitive Tendering (NCT) process, where must the invitation to tender be published to meet the legal requirements of Section 47?",
+      "answerOptions": [
+        {
+          "text": "The Procurement Bulletin and at least two newspapers of wide national circulation",
+          "isCorrect": true,
+          "rationale": "This combination ensures maximum transparency and reach within the domestic market as mandated by the Act."
+        },
+        {
+          "text": "Any single local newspaper and the entity's internal notice board",
+          "isCorrect": false,
+          "rationale": "Notice boards and single newspapers do not satisfy the legal requirement for broad national exposure."
+        },
+        {
+          "text": "Only on the official website of the Public Procurement Authority",
+          "isCorrect": false,
+          "rationale": "While posting on the PPA website is required, the Act still mandates physical publication in national newspapers for NCT."
+        },
+        {
+          "text": "In an international trade journal and the official Gazette",
+          "isCorrect": false,
+          "rationale": "These are typically requirements for International Competitive Tendering (ICT) rather than the standard national process."
+        }
+      ],
+      "hint": "The requirement involves both a specialized bulletin and general public newspapers."
+    },
+    {
+      "question": "How should a procurement entity determine the price to be charged to a supplier for a set of physical tender documents?",
+      "answerOptions": [
+        {
+          "text": "The price must reflect only the cost of printing and providing the documents",
+          "isCorrect": true,
+          "rationale": "The Act prevents entities from using document fees as a source of profit or a barrier to entry for tenderers."
+        },
+        {
+          "text": "The price should be a fixed percentage of the estimated contract value",
+          "isCorrect": false,
+          "rationale": "Linking document fees to contract value is explicitly forbidden by the regulations to ensure fairness."
+        },
+        {
+          "text": "The price is determined by the complexity of the technical specifications",
+          "isCorrect": false,
+          "rationale": "Complexity might increase printing costs, but the basis must remain the actual cost of production, not a value-based fee."
+        },
+        {
+          "text": "The documents must always be provided free of charge to encourage competition",
+          "isCorrect": false,
+          "rationale": "While electronic documents may be free, entities are permitted to recover the costs associated with physical document preparation."
+        }
+      ],
+      "hint": "Focus on the principle of cost recovery rather than revenue generation."
+    },
+    {
+      "question": "What is the legal consequence for a tender received by the procurement entity after the specified deadline?",
+      "answerOptions": [
+        {
+          "text": "It shall not be opened and must be returned to the supplier",
+          "isCorrect": true,
+          "rationale": "Strict adherence to deadlines is a core principle of procurement integrity to prevent unfair advantages."
+        },
+        {
+          "text": "It may be accepted if the delay is less than two hours",
+          "isCorrect": false,
+          "rationale": "The law provides no 'grace period' for late submissions; the deadline is absolute."
+        },
+        {
+          "text": "It is opened but marked as 'non-responsive' during evaluation",
+          "isCorrect": false,
+          "rationale": "Opening a late tender violates the security of the process; it must remain unopened."
+        },
+        {
+          "text": "It is kept in the tender box but only evaluated if all other bids fail",
+          "isCorrect": false,
+          "rationale": "Late bids cannot be considered under any circumstances, regardless of the quality of the timely bids."
+        }
+      ],
+      "hint": "Consider the strict rules regarding the timing of competitive processes."
+    },
+    {
+      "question": "During the public opening of tenders, which specific information must be announced to the attendees according to Section 56?",
+      "answerOptions": [
+        {
+          "text": "The name and address of the tenderer and the tender price",
+          "isCorrect": true,
+          "rationale": "Publicly announcing the price and identity at the start ensures transparency and prevents later manipulation of bids."
+        },
+        {
+          "text": "The technical scores of each bidder and their financial standing",
+          "isCorrect": false,
+          "rationale": "Technical evaluation occurs after the opening, so these scores are not available at this stage."
+        },
+        {
+          "text": "The names of the Evaluation Panel members and their qualifications",
+          "isCorrect": false,
+          "rationale": "Evaluation panel details are typically not part of the public opening announcements for tenders."
+        },
+        {
+          "text": "Only the number of bids received and the entity's budget for the project",
+          "isCorrect": false,
+          "rationale": "Announcing only the count is insufficient; individual bidder identification and pricing are required."
+        }
+      ],
+      "hint": "Think about the two most critical pieces of information that define a bid's identity and cost."
+    },
+    {
+      "question": "Under Section 57, what action is the procurement entity permitted to take if it discovers a purely arithmetical error in a tender?",
+      "answerOptions": [
+        {
+          "text": "The entity shall correct the error and give prompt notice to the supplier",
+          "isCorrect": true,
+          "rationale": "The law allows for the correction of obvious calculation mistakes to ensure the evaluation is based on the intended logic of the bid."
+        },
+        {
+          "text": "The entity must disqualify the bid for submitting inaccurate information",
+          "isCorrect": false,
+          "rationale": "Disqualification is reserved for material inaccuracies or fraud, not simple calculation errors."
+        },
+        {
+          "text": "The entity must ask the supplier to submit a new corrected bid",
+          "isCorrect": false,
+          "rationale": "Allowing a new bid after the deadline would violate the principle of finality in submissions."
+        },
+        {
+          "text": "The entity must use the error to negotiate a lower price with the supplier",
+          "isCorrect": false,
+          "rationale": "Negotiation during the examination of tenders is strictly prohibited under the Act."
+        }
+      ],
+      "hint": "There is a specific procedural step for handling minor calculation slips without discarding the bid."
+    },
+    {
+      "question": "When evaluating tenders for goods or works, what is the primary basis for selecting the 'successful tender' under Section 59?",
+      "answerOptions": [
+        {
+          "text": "The tender with the lowest evaluated price, using only pre-disclosed criteria",
+          "isCorrect": true,
+          "rationale": "Selection must be objective and based entirely on the criteria published in the tender documents."
+        },
+        {
+          "text": "The tender that offers the highest quality regardless of the cost",
+          "isCorrect": false,
+          "rationale": "For goods and works, cost is a critical component of the 'lowest evaluated tender' calculation."
+        },
+        {
+          "text": "The tender submitted by the most reputable firm in the local industry",
+          "isCorrect": false,
+          "rationale": "While reputation is a factor in qualification, the award is based on the specific bid's evaluated cost and responsiveness."
+        },
+        {
+          "text": "The tender that best aligns with the political objectives of the Head of Entity",
+          "isCorrect": false,
+          "rationale": "The Act and regulations explicitly forbid personal or political preferences from influencing the award."
+        }
+      ],
+      "hint": "The selection depends on a combination of price and adherence to the rules laid out in the documents."
+    },
+    {
+      "question": "In the evaluation of proposals for consulting services, what is the standard procedure regarding the financial proposals?",
+      "answerOptions": [
+        {
+          "text": "They are opened only after the technical evaluation is concluded",
+          "isCorrect": true,
+          "rationale": "Separating the technical and financial reviews ensures that the quality assessment is not biased by the price."
+        },
+        {
+          "text": "They are opened simultaneously with the technical proposals to save time",
+          "isCorrect": false,
+          "rationale": "Opening them together is a violation of the 'two-stage' quality-first principle for consultancy selection."
+        },
+        {
+          "text": "They are reviewed by the Head of Entity before the Evaluation Panel sees them",
+          "isCorrect": false,
+          "rationale": "The evaluation process is meant to be independent; early access by the Head of Entity would undermine this."
+        },
+        {
+          "text": "They are only requested from the single highest-ranked technical firm",
+          "isCorrect": false,
+          "rationale": "While this happens in Quality-Based Selection (QBS), the standard procedure (QCBS) involves opening all financial bids from qualifying firms."
+        }
+      ],
+      "hint": "This is a two-stage process designed to protect the integrity of the quality assessment."
+    },
+    {
+      "question": "According to the Regulations, what is the maximum duration allowed between the tender submission deadline and the commencement of the tender opening?",
+      "answerOptions": [
+        {
+          "text": "Two hours",
+          "isCorrect": true,
+          "rationale": "The regulations require prompt opening (no later than 2 hours) to minimize any risk of bid tampering after the deadline."
+        },
+        {
+          "text": "Twenty-four hours",
+          "isCorrect": false,
+          "rationale": "A 24-hour delay would be excessive and raise transparency concerns."
+        },
+        {
+          "text": "Seven working days",
+          "isCorrect": false,
+          "rationale": "Evaluation might take days, but the public opening must occur almost immediately after the submission window closes."
+        },
+        {
+          "text": "There is no specific time limit as long as the tender box remains locked",
+          "isCorrect": false,
+          "rationale": "The law specifies a strict timeframe to ensure procedural accountability."
+        }
+      ],
+      "hint": "The timeframe is very short to ensure transparency."
+    },
+    {
+      "question": "A member of a Tender Evaluation Panel realizes that their cousin is a director of one of the bidding firms. What is their mandatory action under the Regulations?",
+      "answerOptions": [
+        {
+          "text": "Declare the conflict of interest and withdraw from the deliberations",
+          "isCorrect": true,
+          "rationale": "Integrity rules require immediate disclosure and recusal to prevent any perception or reality of bias."
+        },
+        {
+          "text": "Continue the evaluation but refrain from scoring that specific firm",
+          "isCorrect": false,
+          "rationale": "Partial participation is insufficient; the member must leave the meeting entirely for that submission."
+        },
+        {
+          "text": "Notify the other panel members but continue evaluating to ensure a quorum",
+          "isCorrect": false,
+          "rationale": "Transparency alone does not cure a conflict of interest; withdrawal is required."
+        },
+        {
+          "text": "Keep the relationship confidential to maintain the panel's neutrality",
+          "isCorrect": false,
+          "rationale": "Concealing a conflict of interest is a serious ethical and legal violation under the Act."
+        }
+      ],
+      "hint": "Ethics in procurement require more than just honesty; they require total separation from the decision-making process in such cases."
+    },
+    {
+      "question": "Under the Least-Cost Selection method for small value consultant assignments, how is the winner determined?",
+      "answerOptions": [
+        {
+          "text": "The firm with the lowest price among those meeting the minimum technical score",
+          "isCorrect": true,
+          "rationale": "This method ensures that a baseline of quality is met while allowing price to be the final deciding factor for routine tasks."
+        },
+        {
+          "text": "The firm that submits the absolute lowest price regardless of technical score",
+          "isCorrect": false,
+          "rationale": "Technical baseline scores are always mandatory for consultants to ensure they are qualified for the task."
+        },
+        {
+          "text": "The firm with the highest technical score, regardless of their price",
+          "isCorrect": false,
+          "rationale": "This describes Quality-Based Selection (QBS), not the Least-Cost method."
+        },
+        {
+          "text": "The firm that offers the most significant discount on its standard rates",
+          "isCorrect": false,
+          "rationale": "Selection is based on the total evaluated price, not a comparison of discounts."
+        }
+      ],
+      "hint": "Think about a two-step process: meeting a quality bar, then looking at the cost."
+    },
+    {
+      "question": "Section 22 of the Act was amended to include which of the following as a mandatory qualification requirement for tenderers?",
+      "answerOptions": [
+        {
+          "text": "Environmental qualifications",
+          "isCorrect": true,
+          "rationale": "The amendment (Act 914) integrated sustainability into the procurement law, requiring firms to prove environmental competence where relevant."
+        },
+        {
+          "text": "Membership in a specific political party",
+          "isCorrect": false,
+          "rationale": "This would be discriminatory and violate the core principles of fairness and non-discrimination in the Act."
+        },
+        {
+          "text": "Ownership of at least five years of financial audit history",
+          "isCorrect": false,
+          "rationale": "While financial standing is required, a specific five-year requirement is not the primary new qualification added by the amendment."
+        },
+        {
+          "text": "A minimum number of employees from the local community",
+          "isCorrect": false,
+          "rationale": "While local content is an evaluation factor, it is not listed as a primary qualification criteria in the section 22 amendment."
+        }
+      ],
+      "hint": "The amendment aligns procurement with modern sustainability goals."
+    },
+    {
+      "question": "What is the primary role of the Tender Review Boards (TRB) established under Section 20?",
+      "answerOptions": [
+        {
+          "text": "To provide concurrent approvals for contract award recommendations above certain thresholds",
+          "isCorrect": true,
+          "rationale": "TRBs act as an additional layer of oversight for high-value contracts to ensure the entity followed all legal steps."
+        },
+        {
+          "text": "To conduct the technical evaluation of all bids received by the entity",
+          "isCorrect": false,
+          "rationale": "Evaluation is the responsibility of the entity's ad-hoc Tender Evaluation Panel, not the Review Board."
+        },
+        {
+          "text": "To draft the annual procurement plans for all state departments",
+          "isCorrect": false,
+          "rationale": "Planning is an internal function of the individual procurement entities."
+        },
+        {
+          "text": "To act as the first point of contact for supplier complaints",
+          "isCorrect": false,
+          "rationale": "Complaints must first be submitted to the head of the procurement entity before escalating to administrative review."
+        }
+      ],
+      "hint": "They act as a secondary check for high-value decisions."
+    },
+    {
+      "question": "In the GHANEPS (e-GP) system, how is the price of tender documents determined according to the 2016 amendment?",
+      "answerOptions": [
+        {
+          "text": "It shall be determined by the Public Procurement Board",
+          "isCorrect": true,
+          "rationale": "The amendment centralizes the pricing of electronic documents under the Board to ensure uniformity and prevent overcharging."
+        },
+        {
+          "text": "It is set automatically by the software based on file size",
+          "isCorrect": false,
+          "rationale": "File size does not dictate the legal fee; the Board sets the price based on policy."
+        },
+        {
+          "text": "It is free of charge since no printing costs are incurred",
+          "isCorrect": false,
+          "rationale": "While electronic documents may be cheaper, the Board still retains the authority to determine if a fee is applicable."
+        },
+        {
+          "text": "It is negotiated between the supplier and the entity on the portal",
+          "isCorrect": false,
+          "rationale": "Negotiating tender document prices is not permitted and would undermine the standard process."
+        }
+      ],
+      "hint": "The oversight body for all procurement in Ghana has the final say."
+    },
+    {
+      "question": "Which of the following is a valid reason for a procurement entity to reject all tenders at any time prior to acceptance?",
+      "answerOptions": [
+        {
+          "text": "If there is evidence of corruption, fraud, or collusion among tenderers",
+          "isCorrect": true,
+          "rationale": "Ensuring the integrity of the process is a mandatory ground for cancellation and rejection of all bids."
+        },
+        {
+          "text": "If the Head of Entity personally prefers a firm that did not bid",
+          "isCorrect": false,
+          "rationale": "Personal preferences are explicitly forbidden as a basis for procurement decisions."
+        },
+        {
+          "text": "If a newer model of the product is released during the evaluation period",
+          "isCorrect": false,
+          "rationale": "Rejection must be based on the grounds specified in the documents (usually economic or integrity-based) rather than simple market updates."
+        },
+        {
+          "text": "If the entity receives more than ten bids and finds them too difficult to evaluate",
+          "isCorrect": false,
+          "rationale": "Administrative difficulty is not a legal ground for rejection; the entity must evaluate all responsive bids."
+        }
+      ],
+      "hint": "Consider factors that fundamentally undermine the fairness of the competition."
+    },
+    {
+      "question": "For how long must a procurement entity maintain the record of procurement proceedings according to the Act?",
+      "answerOptions": [
+        {
+          "text": "A period specified in the Act for audit and inspection purposes",
+          "isCorrect": true,
+          "rationale": "Comprehensive records must be kept to allow the PPA and Auditor-General to verify compliance and accountability."
+        },
+        {
+          "text": "Only until the contract is signed and the performance security is received",
+          "isCorrect": false,
+          "rationale": "Records must be kept long after signing to facilitate post-procurement audits and reviews."
+        },
+        {
+          "text": "Until the goods are delivered and the final payment is made",
+          "isCorrect": false,
+          "rationale": "Post-delivery audits require the record to exist even after the transaction is completed."
+        },
+        {
+          "text": "For exactly six months after the tender opening date",
+          "isCorrect": false,
+          "rationale": "Six months is insufficient for the legal and financial cycles of state auditing."
+        }
+      ],
+      "hint": "These records are essential for the Auditor-General's oversight role."
+    },
+    {
+      "question": "What is the 'spirit' behind the enactment of Act 663 as described in the source materials?",
+      "answerOptions": [
+        {
+          "text": "To bring sanity and conformity to public procurement by harmonizing processes",
+          "isCorrect": true,
+          "rationale": "The law was designed to correct previous 'rot and anomalies' by instituting standard bodies and principles."
+        },
+        {
+          "text": "To centralize all government purchasing within a single office in Accra",
+          "isCorrect": false,
+          "rationale": "The Act actually supports decentralization while providing a central regulatory framework."
+        },
+        {
+          "text": "To eliminate the use of private sector suppliers in government projects",
+          "isCorrect": false,
+          "rationale": "The Act encourages private sector participation through fair and competitive processes."
+        },
+        {
+          "text": "To ensure that the lowest price is the only factor in every government purchase",
+          "isCorrect": false,
+          "rationale": "While price is important, the Act also emphasizes value for money and technical quality."
+        }
+      ],
+      "hint": "Look for a goal related to creating a fair, transparent, and uniform system."
+    },
+    {
+      "question": "Under the Quality and Cost Based Selection (QCBS) for consultants, why are \u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043f\u0440\u0435\u0434\u043b\u043e\u0436\u0435\u043d\u0438\u044f (technical proposals) scored individually by panel members first?",
+      "answerOptions": [
+        {
+          "text": "To ensure that the final combined recommendation is based on independent expert judgment",
+          "isCorrect": true,
+          "rationale": "Individual scoring prevents 'groupthink' and ensures that every panel member's professional opinion is recorded."
+        },
+        {
+          "text": "To see which panel member is the most lenient towards suppliers",
+          "isCorrect": false,
+          "rationale": "The purpose is accuracy and fairness, not monitoring the panel members' personalities."
+        },
+        {
+          "text": "Because it is a requirement of the Ministry of Finance's payroll system",
+          "isCorrect": false,
+          "rationale": "The requirement comes from the Procurement Regulations to safeguard the integrity of the evaluation."
+        },
+        {
+          "text": "To allow the firm with the most expensive bid to be disqualified early",
+          "isCorrect": false,
+          "rationale": "Individual technical scoring happens before financial bids are even opened, so price is not a factor at that stage."
+        }
+      ],
+      "hint": "Independent assessment is a key part of the 'Proceedings of Tender Evaluation Panels'."
+    },
+    {
+      "question": "A procurement plan updated after budget approval must be posted where, according to the 2016 amendment to Section 21?",
+      "answerOptions": [
+        {
+          "text": "The website of the Public Procurement Authority",
+          "isCorrect": true,
+          "rationale": "Mandatory online posting of updates increases transparency and allows the public to track procurement intentions."
+        },
+        {
+          "text": "The local notice board of the District Assembly",
+          "isCorrect": false,
+          "rationale": "While helpful, the legal requirement specifically mandates digital posting on the PPA's central portal."
+        },
+        {
+          "text": "A password-protected portal accessible only to registered suppliers",
+          "isCorrect": false,
+          "rationale": "The Act intends for these plans to be public to promote transparency, not restricted to a few firms."
+        },
+        {
+          "text": "The daily newspapers as a full-page advertisement",
+          "isCorrect": false,
+          "rationale": "The Act requires posting on the website; newspaper ads are for specific tender invitations, not the entire annual plan."
+        }
+      ],
+      "hint": "The goal is to make the information available on a central, digital platform."
+    }
+  ]
+}

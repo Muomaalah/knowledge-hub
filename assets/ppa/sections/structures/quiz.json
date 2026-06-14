@@ -1,0 +1,395 @@
+{
+  "title": "Procurement Quiz",
+  "questions": [
+    {
+      "question": "According to Section 15 of the Public Procurement Act, how does the concurrent approval of a contract by a Tender Review Board affect the accountability of the Head of Entity?",
+      "answerOptions": [
+        {
+          "text": "It transfers all legal accountability for the contract to the Tender Review Board members.",
+          "isCorrect": false,
+          "rationale": "Accountability remains with the procurement entity's leadership despite external approvals."
+        },
+        {
+          "text": "It does not absolve the Head of Entity from accountability if the contract was procured inconsistently with the Act.",
+          "isCorrect": true,
+          "rationale": "The Act explicitly states that concurrent approval by a higher body does not shield the head of the entity from responsibility for non-compliance."
+        },
+        {
+          "text": "It provides a legal safe harbor, protecting the Head of Entity from any future statutory audits or investigations.",
+          "isCorrect": false,
+          "rationale": "Statutory audits and investigations apply to all public procurement activities regardless of the level of approval."
+        },
+        {
+          "text": "It limits the Head of Entity's liability to only the financial portion of the contract exceeding their own threshold.",
+          "isCorrect": false,
+          "rationale": "The law does not define a partial liability based on the threshold amount."
+        }
+      ],
+      "hint": "Consider whether a 'second set of eyes' from a board removes the primary responsibility of the person in charge."
+    },
+    {
+      "question": "Which officer is designated to serve as the Secretary to the Tender Committee for a Central Management Agency or Ministry?",
+      "answerOptions": [
+        {
+          "text": "The Head of Finance or Accounts Division.",
+          "isCorrect": false,
+          "rationale": "While the head of finance is a member of the committee, they do not serve as the secretary."
+        },
+        {
+          "text": "A representative of the Ministry of Justice.",
+          "isCorrect": false,
+          "rationale": "The Ministry of Justice provides legal expertise as a member but does not manage the secretarial duties."
+        },
+        {
+          "text": "The officer heading the Procurement Unit or Department.",
+          "isCorrect": true,
+          "rationale": "The head of the procurement unit provides the necessary technical and administrative support to act as the secretary."
+        },
+        {
+          "text": "The sector Minister acting as Chairperson.",
+          "isCorrect": false,
+          "rationale": "The Chairperson leads the meetings but is distinct from the secretary who manages documentation."
+        }
+      ],
+      "hint": "Think about which unit is dedicated to providing technical procurement services to the committee."
+    },
+    {
+      "question": "To prevent a conflict of interest, the Public Procurement Regulations restrict the role of the Head of Entity in the procurement process. Which of the following is an authorized role for them?",
+      "answerOptions": [
+        {
+          "text": "Serving as the lead evaluator on an ad hoc Tender Evaluation Panel.",
+          "isCorrect": false,
+          "rationale": "Evaluating tenders is the duty of the ad hoc panel, not the head of entity, to maintain separation of powers."
+        },
+        {
+          "text": "Drafting the technical specifications for goods or works requirements.",
+          "isCorrect": false,
+          "rationale": "Technical specifications are typically coordinated by the Procurement Unit and user departments."
+        },
+        {
+          "text": "Reviewing decisions on complaints submitted by aggrieved bidders under Section 79.",
+          "isCorrect": true,
+          "rationale": "The head of entity is responsible for handling internal administrative reviews of complaints."
+        },
+        {
+          "text": "Conducting market research and vendor evaluations for the Procurement Unit.",
+          "isCorrect": false,
+          "rationale": "These are operational sourcing activities performed by procurement professionals within the unit."
+        }
+      ],
+      "hint": "The restricted roles focus on oversight, signing, and grievance handling rather than day-to-day sourcing."
+    },
+    {
+      "question": "For a Metropolitan, Municipal, or District Assembly (MMDA), which body serves as the appropriate Tender Review Committee for procurements above the entity's threshold?",
+      "answerOptions": [
+        {
+          "text": "The Central Tender Review Board.",
+          "isCorrect": false,
+          "rationale": "The Central board handles higher-level or national-level entities like Ministries."
+        },
+        {
+          "text": "The Ministerial Tender Review Board.",
+          "isCorrect": false,
+          "rationale": "Ministries have their own boards, but decentralized local assemblies fall under a different jurisdiction."
+        },
+        {
+          "text": "The Regional Tender Review Committee.",
+          "isCorrect": true,
+          "rationale": "According to Section $20$F($3$) of the amended Act, the Regional TRC serves as the review body for MMDAs."
+        },
+        {
+          "text": "The Public Procurement Authority Board.",
+          "isCorrect": false,
+          "rationale": "The PPA Board is a regulatory body, not an operational Tender Review Board for specific contract approvals."
+        }
+      ],
+      "hint": "Consider the decentralized nature of local government and which tier of administration sits directly above the district."
+    },
+    {
+      "question": "What action must a Head of Entity take if they find themselves with a conflict of interest regarding a contract submission?",
+      "answerOptions": [
+        {
+          "text": "Declare the interest and refer the submission to a formally delegated officer for a decision.",
+          "isCorrect": true,
+          "rationale": "Regulations require both the declaration of interest and the removal of the conflicted individual from the decision-making process."
+        },
+        {
+          "text": "Proceed with the review but abstain from the final vote in the Tender Committee.",
+          "isCorrect": false,
+          "rationale": "Simply abstaining from the vote is insufficient; the matter must be referred to a delegate for the entire decision."
+        },
+        {
+          "text": "Submit the matter directly to the Public Procurement Authority for an independent award.",
+          "isCorrect": false,
+          "rationale": "The PPA does not award contracts; the decision must remain within the entity's structures or its assigned review board."
+        },
+        {
+          "text": "Cancel the procurement proceedings and re-advertise the tender.",
+          "isCorrect": false,
+          "rationale": "A personal conflict does not automatically invalidate the need or the tender process, only the head's participation."
+        }
+      ],
+      "hint": "Transparency requires stepping away and allowing a designated subordinate or peer to act."
+    },
+    {
+      "question": "According to the Regulations, what is a Head of Entity prohibited from doing when considering a contract award submission made by the Procurement Unit?",
+      "answerOptions": [
+        {
+          "text": "Approving the submission subject to specific clarifications.",
+          "isCorrect": false,
+          "rationale": "The head is permitted to approve with conditions to resolve minor issues."
+        },
+        {
+          "text": "Rejecting the submission with reasons stated in writing.",
+          "isCorrect": false,
+          "rationale": "Rejection is an authorized power provided that valid reasons are documented."
+        },
+        {
+          "text": "Modifying the submission.",
+          "isCorrect": true,
+          "rationale": "To maintain the integrity of the professional procurement process, the head cannot unilaterally alter the contents of a submission."
+        },
+        {
+          "text": "Referring the submission back to the Procurement Unit for more information.",
+          "isCorrect": false,
+          "rationale": "Requesting further data is a standard part of the review and approval process."
+        }
+      ],
+      "hint": "Think about which action would allow a single official to bypass the recommendations of the technical staff."
+    },
+    {
+      "question": "A Tender Evaluation Panel is an ad hoc body established to assist the Tender Committee. What is the maximum number of members allowed on this panel?",
+      "answerOptions": [
+        {
+          "text": "$3$",
+          "isCorrect": false,
+          "rationale": "While a panel can be small, three is not the maximum limit set by the guidelines."
+        },
+        {
+          "text": "$5$",
+          "isCorrect": true,
+          "rationale": "The source material specifies that the membership of an ad hoc Tender Evaluation Panel should not exceed five members."
+        },
+        {
+          "text": "$7$",
+          "isCorrect": false,
+          "rationale": "Seven is too large for an ad hoc panel according to the specific limits in the provided text."
+        },
+        {
+          "text": "$9$",
+          "isCorrect": false,
+          "rationale": "Nine members is common for standing committees like the Board, but not for ad hoc evaluation panels."
+        }
+      ],
+      "hint": "This is a prime number often used for small, efficient workgroups in these Acts."
+    },
+    {
+      "question": "An Entity Tender Committee (ETC) has various functions. Which of the following is a primary duty of the ETC during the procurement planning phase?",
+      "answerOptions": [
+        {
+          "text": "Signing the final contract on behalf of the Government of Ghana.",
+          "isCorrect": false,
+          "rationale": "The Head of Entity is the one who signs contracts, not the committee as a whole."
+        },
+        {
+          "text": "Reviewing procurement plans to ensure they support the objectives and operations of the entity.",
+          "isCorrect": true,
+          "rationale": "One of the first functions of the ETC is to ensure that proposed procurement activities align with the organization's goals."
+        },
+        {
+          "text": "Auditing the financial statements of the Public Procurement Authority.",
+          "isCorrect": false,
+          "rationale": "Statutory audits are handled by independent officials or agents, not the internal ETC."
+        },
+        {
+          "text": "Debarring suppliers who have provided false information about their qualifications.",
+          "isCorrect": false,
+          "rationale": "Investigation and debarment are powers reserved for the Public Procurement Board."
+        }
+      ],
+      "hint": "The committee's role at the start of the year is about validation and alignment."
+    },
+    {
+      "question": "What is the minimum frequency for meetings of an Entity Tender Committee as established by Section $20$D of the amended Act?",
+      "answerOptions": [
+        {
+          "text": "At least once every month.",
+          "isCorrect": false,
+          "rationale": "Monthly meetings are not mandated; the requirement is less frequent to allow for the accumulation of submissions."
+        },
+        {
+          "text": "At least once every quarter.",
+          "isCorrect": true,
+          "rationale": "The Act requires that ETCs meet at least once every three months to review and approve procurement activities."
+        },
+        {
+          "text": "At least once every six months.",
+          "isCorrect": false,
+          "rationale": "Six months is too long a duration, potentially causing delays in procurement cycles."
+        },
+        {
+          "text": "Only when a contract exceeds the Head of Entity's personal threshold.",
+          "isCorrect": false,
+          "rationale": "The committee must also review plans and updates, necessitating a regular minimum frequency."
+        }
+      ],
+      "hint": "This frequency aligns with the standard reporting periods of the financial year."
+    },
+    {
+      "question": "How must a Chairperson or member of an Entity Tender Committee delegate their functions if they are unable to attend a meeting?",
+      "answerOptions": [
+        {
+          "text": "By verbal instruction to a subordinate officer.",
+          "isCorrect": false,
+          "rationale": "Verbal instructions lack the necessary legal evidentiary trail for delegated public authority."
+        },
+        {
+          "text": "Delegation is strictly prohibited by Schedule $1$ for all entity types.",
+          "isCorrect": false,
+          "rationale": "While the original Schedule $1$ mentioned members shall not delegate, the amended Section $20$A($2$) provides a mechanism for delegation."
+        },
+        {
+          "text": "In writing.",
+          "isCorrect": true,
+          "rationale": "The law requires that any delegation of functions by the Chairperson or members must be formally documented in writing."
+        },
+        {
+          "text": "By notifying the Public Procurement Authority at least $24$ hours in advance.",
+          "isCorrect": false,
+          "rationale": "The PPA does not need to be notified of internal committee attendance delegations."
+        }
+      ],
+      "hint": "Public financial administration requires a clear, physical audit trail for all changes in authority."
+    },
+    {
+      "question": "If a contract is below the Head of Entity's threshold but is later modified, what is the role of the Tender Committee according to the Regulations?",
+      "answerOptions": [
+        {
+          "text": "The committee has no role in contracts below the Head of Entity's threshold.",
+          "isCorrect": false,
+          "rationale": "The committee maintains oversight over all activities to ensure compliance."
+        },
+        {
+          "text": "The committee must provide retrospective verification and approval at its next meeting.",
+          "isCorrect": true,
+          "rationale": "Modifications or lower-value awards made under delegated authority must be verified by the committee afterward."
+        },
+        {
+          "text": "The committee must stop the modification and re-tender the entire project.",
+          "isCorrect": false,
+          "rationale": "Modifications are allowed if they follow the proper approval chain, and do not always require re-tendering."
+        },
+        {
+          "text": "The committee must refer the modification to the Regional Tender Review Board for audit.",
+          "isCorrect": false,
+          "rationale": "Routine modifications within threshold limits are handled internally by the ETC, not an external board."
+        }
+      ],
+      "hint": "The committee acts as a check and balance on actions taken individually by the head of the organization."
+    },
+    {
+      "question": "Which body is responsible for coordinating the preparation of specifications, terms of reference, and tender documents within a procurement entity?",
+      "answerOptions": [
+        {
+          "text": "The Tender Evaluation Panel.",
+          "isCorrect": false,
+          "rationale": "The panel focuses on judging incoming bids rather than preparing the invitation documents."
+        },
+        {
+          "text": "The Procurement Unit.",
+          "isCorrect": true,
+          "rationale": "The Procurement Unit is the operational heart of the entity, managing all detailed preparations for procurement proceedings."
+        },
+        {
+          "text": "The Public Procurement Board.",
+          "isCorrect": false,
+          "rationale": "The Board provides standard documents, but the entity-specific versions must be prepared by the entity itself."
+        },
+        {
+          "text": "The Ministry of Justice.",
+          "isCorrect": false,
+          "rationale": "The Ministry of Justice reviews the legal binding of the agreement but does not draft the technical specifications."
+        }
+      ],
+      "hint": "This is a permanent unit staffed by professionals who handle the day-to-day workflow."
+    },
+    {
+      "question": "What is the quorum for a Tender Committee meeting in a Central Management Agency or Ministry?",
+      "answerOptions": [
+        {
+          "text": "Three members, including the Chairperson.",
+          "isCorrect": false,
+          "rationale": "Three is insufficient for a committee of this size and importance."
+        },
+        {
+          "text": "Four members, including the Chairperson.",
+          "isCorrect": true,
+          "rationale": "Schedule $1$ specifically sets the quorum at four members, with the mandatory presence of the chairperson."
+        },
+        {
+          "text": "Five members, including the Secretary.",
+          "isCorrect": false,
+          "rationale": "While five is the quorum for some other entities like the Bank of Ghana, it is not the standard for Ministries."
+        },
+        {
+          "text": "A simple majority of the total membership, excluding the Secretary.",
+          "isCorrect": false,
+          "rationale": "The law defines specific numbers for the quorum rather than using a percentage or general majority."
+        }
+      ],
+      "hint": "Consider the specific number provided in Schedule $1$ for these high-level agencies."
+    },
+    {
+      "question": "An Entity Tender Committee may co-opt a person to act as a Technical Adviser. What is a key restriction on such a co-opted person?",
+      "answerOptions": [
+        {
+          "text": "They cannot participate in any discussions during the meeting.",
+          "isCorrect": false,
+          "rationale": "The purpose of a technical adviser is to participate by providing expert advice."
+        },
+        {
+          "text": "They cannot vote on any matter for decision before the committee.",
+          "isCorrect": true,
+          "rationale": "To maintain accountability, only the statutory members of the committee have voting rights."
+        },
+        {
+          "text": "They must be a public servant from a different procurement entity.",
+          "isCorrect": false,
+          "rationale": "Technical advisers can come from various backgrounds as needed by the committee."
+        },
+        {
+          "text": "They are prohibited from reviewing the procurement plan.",
+          "isCorrect": false,
+          "rationale": "A technical adviser may be co-opted specifically to help review plans or complex specifications."
+        }
+      ],
+      "hint": "Think about the difference between providing input and having the authority to make a final decision."
+    },
+    {
+      "question": "Who is considered the 'Head of Entity' for a State Owned Enterprise according to the interpretation section of the Act?",
+      "answerOptions": [
+        {
+          "text": "The Chief Executive Officer (CEO) of the enterprise.",
+          "isCorrect": false,
+          "rationale": "While the CEO is a member of the tender committee, the Act designates the political head for SOEs."
+        },
+        {
+          "text": "The sector Minister.",
+          "isCorrect": true,
+          "rationale": "The Act specifically identifies the sector Minister as the Head of Entity for State Owned Enterprises."
+        },
+        {
+          "text": "The Chairman of the Board of Directors.",
+          "isCorrect": false,
+          "rationale": "The Board of Directors oversees the SOE, but they are not defined as the Head of Entity under this specific Act."
+        },
+        {
+          "text": "The Minister for Finance.",
+          "isCorrect": false,
+          "rationale": "The Minister for Finance has broad powers over the Act, but is only the Head of Entity for the Ministry of Finance."
+        }
+      ],
+      "hint": "Look at the definition list where various types of organizations and their corresponding leaders are paired."
+    }
+  ]
+}

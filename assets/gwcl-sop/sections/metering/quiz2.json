@@ -1,0 +1,265 @@
+{
+  "title": "Meter Quiz",
+  "questions": [
+    {
+      "question": "An installer is placing a $DN80$ mechanical turbine meter. Due to vault constraints, a backflow prevention device is situated 4 pipe diameters upstream of the meter. According to international best practices, what is the most likely consequence of this configuration?",
+      "answerOptions": [
+        {
+          "text": "The meter will experience measurement errors due to distorted velocity profiles from hydraulic turbulence.",
+          "isCorrect": true,
+          "rationale": "Mechanical meters are sensitive to turbulence from upstream fittings like backflow devices, requiring a minimum of $10D$ of straight pipe to stabilize the flow profile."
+        },
+        {
+          "text": "The meter will function correctly as long as a strainer is placed at the $4D$ mark.",
+          "isCorrect": false,
+          "rationale": "While a strainer protects against debris, it does not eliminate the turbulence caused by a backflow device located too close to the meter."
+        },
+        {
+          "text": "The meter will over-register the flow because the backflow device increases the wetted perimeter to greater than 1.",
+          "isCorrect": false,
+          "rationale": "Turbulence generally causes measurement instability or errors rather than a specific over-registration based on wetted perimeter values."
+        },
+        {
+          "text": "The meter will be protected from wear because the backflow device acts as a flow straightener.",
+          "isCorrect": false,
+          "rationale": "Backflow devices are sources of turbulence, not flow straighteners; flow straighteners are separate components used when turbulence is high."
+        }
+      ],
+      "hint": "Consider the impact of upstream fittings on hydraulic stability."
+    },
+    {
+      "question": "During the installation of an electromagnetic flow meter in a horizontal pipeline, how must the electrodes be oriented to ensure accurate long-term measurement?",
+      "answerOptions": [
+        {
+          "text": "The electrodes must be positioned horizontally so they are not at the very top or bottom of the pipe.",
+          "isCorrect": true,
+          "rationale": "This orientation prevents air bubbles at the top or mud/sludge at the bottom from covering the electrodes and impacting the signal."
+        },
+        {
+          "text": "The electrodes should be at the top of the pipe to avoid interference from sediment deposits.",
+          "isCorrect": false,
+          "rationale": "Positioning electrodes at the top makes them vulnerable to air bubbles, which can disrupt the measurement."
+        },
+        {
+          "text": "The electrodes should be at the bottom of the pipe to ensure they remain fully submerged at all times.",
+          "isCorrect": false,
+          "rationale": "Bottom placement exposes the electrodes to mud and sand deposits that can coat the sensor and cause errors."
+        },
+        {
+          "text": "The orientation is irrelevant for electromagnetic meters as they use a magnetic field rather than mechanical rotation.",
+          "isCorrect": false,
+          "rationale": "Even though they are non-mechanical, the physical contact between the fluid and the electrodes must be maintained without interference from air or solids."
+        }
+      ],
+      "hint": "Think about where air bubbles and sediment typically accumulate in a pipe."
+    },
+    {
+      "question": "A commercial project has a calculated peak demand of $52\\text{ GPM}$ based on $87\\text{ WSFUs}$. The contractor wants to install a $2\\text{-inch}$ meter (safe range $8-130\\text{ GPM}$) instead of a $1\\text{ } 1/2\\text{-inch}$ meter (safe range $5-80\\text{ GPM}$). Why is the $1\\text{ } 1/2\\text{-inch}$ meter the better engineering choice?",
+      "answerOptions": [
+        {
+          "text": "The $2\\text{-inch}$ meter may fail to accurately register low-flow periods or leaks because $52\\text{ GPM}$ is near the bottom of its safe range.",
+          "isCorrect": true,
+          "rationale": "Meters should be sized so normal operating flow is in the middle of the safe range; over-sizing leads to unrecorded low flows and higher capacity fees."
+        },
+        {
+          "text": "The $2\\text{-inch}$ meter will cause a significant pressure drop because it has a higher minimum continuous flow requirement.",
+          "isCorrect": false,
+          "rationale": "A larger meter actually causes less pressure drop; the primary issue with over-sizing is accuracy at low flows, not pressure loss."
+        },
+        {
+          "text": "The $1\\text{ } 1/2\\text{-inch}$ meter is required to match a $1\\text{-inch}$ service lateral for proper scaling.",
+          "isCorrect": false,
+          "rationale": "Standard scaling rules require the meter to be smaller than or equal to the lateral, and a $1\\text{ } 1/2\\text{-inch}$ meter would actually require at least a $1\\text{ } 1/2\\text{-inch}$ lateral."
+        },
+        {
+          "text": "The $2\\text{-inch}$ meter is incompatible with the Hunter's Curve conversion for flush-tank fixtures.",
+          "isCorrect": false,
+          "rationale": "Hunter's Curve is a calculation method for demand, not a compatibility standard for physical meter hardware."
+        }
+      ],
+      "hint": "Consider the relationship between meter size and the registration of low-flow events."
+    },
+    {
+      "question": "According to international standards, when is it mandatory to increase the straight pipe run upstream of a mechanical meter from $10D$ to $15D$?",
+      "answerOptions": [
+        {
+          "text": "When the pipeline is carrying sediments and an upstream strainer has been omitted.",
+          "isCorrect": true,
+          "rationale": "Best practices dictate an increase to $15D$ to allow for flow stabilization when a strainer is not present to help condition the water."
+        },
+        {
+          "text": "When the meter is an ultrasonic type instead of a mechanical displacement type.",
+          "isCorrect": false,
+          "rationale": "Ultrasonic meters typically require $10D$ upstream, but the specific jump to $15D$ is identified for sediment-carrying lines without strainers."
+        },
+        {
+          "text": "When the meter is installed in a vertical orientation with a free outlet.",
+          "isCorrect": false,
+          "rationale": "Vertical installation with a free outlet is generally discouraged because it may prevent the pipe from staying full, rather than requiring more straight pipe."
+        },
+        {
+          "text": "When the service connection is the same size as the water main it taps into.",
+          "isCorrect": false,
+          "rationale": "Service connections should be at least one size smaller than the main, but this scaling rule does not dictate the upstream straight pipe diameter requirements."
+        }
+      ],
+      "hint": "This requirement relates to protecting the meter from debris and turbulence simultaneously."
+    },
+    {
+      "question": "In a $DN50$ and above mechanical meter installation, what is the specific purpose and placement of the $5D$ spacer?",
+      "answerOptions": [
+        {
+          "text": "It is a flanged spacer installed upstream of the meter, following the strainer, to provide unobstructed flow.",
+          "isCorrect": true,
+          "rationale": "The $5D$ spacer ensures the required straight run is maintained between the strainer/valves and the meter inlet."
+        },
+        {
+          "text": "It is a plain-end spacer installed downstream of the meter to prevent backflow from the non-return valve.",
+          "isCorrect": false,
+          "rationale": "Downstream spacers are typically $3D$ in length, while the $5D$ spacer is designated for the upstream side."
+        },
+        {
+          "text": "It is used to bridge the gap between the swan neck and the safety valve.",
+          "isCorrect": false,
+          "rationale": "The swan neck connects to the safety valve directly or via couplings; the $5D$ spacer is part of the meter assembly itself."
+        },
+        {
+          "text": "It serves as a grounding ring for electromagnetic meters to reduce stray electrical noise.",
+          "isCorrect": false,
+          "rationale": "A $5D$ spacer is a mechanical pipe component for turbine/propeller meters, not an electrical grounding component for electromagnetic sensors."
+        }
+      ],
+      "hint": "Recall the standard procedure for mechanical installations of larger diameters."
+    },
+    {
+      "question": "What is the recommended grounding procedure for an electromagnetic meter being installed in a system that utilizes a combination of metal and plastic pipes?",
+      "answerOptions": [
+        {
+          "text": "Use bonding/grounding straps for the metal pipe sections and optional grounding rings for the plastic sections.",
+          "isCorrect": true,
+          "rationale": "This hybrid approach ensures the sensor body is grounded to protect the flow signal from stray electrical noise across different materials."
+        },
+        {
+          "text": "Grounding is only required for the metal segments, as plastic is non-conductive and does not carry electrical noise.",
+          "isCorrect": false,
+          "rationale": "Even if plastic is non-conductive, grounding rings are needed to provide a path for the fluid itself to be at the same potential as the meter."
+        },
+        {
+          "text": "The sensor must be grounded using a single vertical pipe stand anchored in concrete.",
+          "isCorrect": false,
+          "rationale": "Pipe stands provide structural support, but electrical grounding requires specific straps or rings connected to the sensor body."
+        },
+        {
+          "text": "Grounding rings must be installed on both sides regardless of pipe material to ensure a wetted perimeter of 1.",
+          "isCorrect": false,
+          "rationale": "Grounding rings are for signal integrity; the wetted perimeter requirement relates to the physical filling of the pipe during flow."
+        }
+      ],
+      "hint": "The solution must address the different conductivity properties of the pipe materials."
+    },
+    {
+      "question": "When constructing a meter vault for a commercial connection, which feature is required to allow for maintenance and testing without interrupting water service to the building?",
+      "answerOptions": [
+        {
+          "text": "A bypass line equipped with a locked valve.",
+          "isCorrect": true,
+          "rationale": "Bypass lines allow water to flow around the meter during servicing, and locking the valve prevents unauthorized or unmetered use."
+        },
+        {
+          "text": "A check valve located exactly $5D$ downstream of the meter.",
+          "isCorrect": false,
+          "rationale": "While check valves are often installed downstream, their purpose is backflow prevention, not service continuity during meter replacement."
+        },
+        {
+          "text": "A non-resettable register head with a memory capability.",
+          "isCorrect": false,
+          "rationale": "These are features of the meter's electronics to ensure data integrity, not a vault feature for plumbing maintenance."
+        },
+        {
+          "text": "A $DN50$ swan neck to elevate the meter above the gravel bed.",
+          "isCorrect": false,
+          "rationale": "Swan necks help with vertical positioning and debris protection but do not provide a path for water when the meter is removed."
+        }
+      ],
+      "hint": "Look for a component that provides a secondary route for the water."
+    },
+    {
+      "question": "According to the Santa Cruz County specifications, what is the 'Preferred Flow Meter Installation Design' regarding the location of filtration systems?",
+      "answerOptions": [
+        {
+          "text": "The meter should be installed downstream of the filtration system to protect the meter from wear.",
+          "isCorrect": true,
+          "rationale": "Placing the meter after filters ensures that abrasive particles or debris are removed before they can damage the internal components of the meter."
+        },
+        {
+          "text": "The meter should be installed upstream of the filtration system to capture total raw water production.",
+          "isCorrect": false,
+          "rationale": "While it measures raw water, this placement is discouraged because it leads to accelerated meter wear from sediments."
+        },
+        {
+          "text": "The meter and filtration system must be manifolded in parallel to allow for simultaneous backwashing.",
+          "isCorrect": false,
+          "rationale": "The guidelines specify a preferred sequence (downstream), not a parallel manifold configuration for basic filtration."
+        },
+        {
+          "text": "The meter must be installed exactly $10D$ upstream of any sand filter to avoid backpressure.",
+          "isCorrect": false,
+          "rationale": "The $10D$ requirement applies to straight pipe runs for accuracy, but the preferred sequence is for the meter to follow the filter."
+        }
+      ],
+      "hint": "Consider which component is more susceptible to damage from raw, unfiltered water."
+    },
+    {
+      "question": "To be considered 'functional' under local environmental health requirements, an existing production meter must be accurate within what percentage range?",
+      "answerOptions": [
+        {
+          "text": "$\\pm 5\\%$",
+          "isCorrect": true,
+          "rationale": "This specific tolerance is the standard for determining if an existing source production meter is operational and accurate enough for use."
+        },
+        {
+          "text": "$\\pm 1.5\\%$",
+          "isCorrect": false,
+          "rationale": "This is the higher accuracy standard typically required for new community or industrial meters under international best practices."
+        },
+        {
+          "text": "$\\pm 0.375\\%$",
+          "isCorrect": false,
+          "rationale": "This very high accuracy level is more typical of laboratory settings or high-precision industrial manufacturing than field water production."
+        },
+        {
+          "text": "$\\pm 10\\%$",
+          "isCorrect": false,
+          "rationale": "A $10\\%$ error is generally considered too high for official production reporting and would likely fail functionality requirements."
+        }
+      ],
+      "hint": "This is the baseline tolerance for existing equipment rather than the ideal standard for new installations."
+    },
+    {
+      "question": "A technician is installing a mechanical meter below $DN50$. According to the step-by-step procedure, what is the final step before backfilling?",
+      "answerOptions": [
+        {
+          "text": "Running water through the meter to verify it is functioning properly.",
+          "isCorrect": true,
+          "rationale": "Verification of functionality is the final check to ensure the installation was successful and there are no leaks or obstructions."
+        },
+        {
+          "text": "Covering the safety valve with a protective kit.",
+          "isCorrect": false,
+          "rationale": "While this is done toward the end, it occurs before the final water test and backfilling process."
+        },
+        {
+          "text": "Applying thread tape to the faucet sockets.",
+          "isCorrect": false,
+          "rationale": "Thread tape application is an initial step performed during the assembly of the meter components."
+        },
+        {
+          "text": "Coupling the service line to the male adapter.",
+          "isCorrect": false,
+          "rationale": "This is a mid-process step required to physically integrate the meter into the existing service line."
+        }
+      ],
+      "hint": "This step ensures the system is actually working as intended before it is buried."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# OS / editor cruft
+.DS_Store
+**/.DS_Store
+*.swp
+*.log
+
+# Tooling
+node_modules/
+.vercel/
+__pycache__/
+*.bak.js
+
+# Raw source documents — build inputs only; the live site does NOT load these
+# (they stay on the local machine, kept out of the published repo to keep it lean)
+materials/
+assets/ppa/acttext/*.pdf
+assets/pfm/src/

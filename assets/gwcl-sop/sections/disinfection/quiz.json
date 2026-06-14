@@ -1,0 +1,515 @@
+{
+  "title": "Disinfection Quiz",
+  "questions": [
+    {
+      "question": "When using the continuous-feed method for disinfecting a new water main, what is the minimum required free chlorine residual that must remain after a 24-hour holding period?",
+      "answerOptions": [
+        {
+          "text": "$10\\ mg/L$",
+          "isCorrect": true,
+          "rationale": "For the continuous-feed method, an initial dose of at least $25\\ mg/L$ must result in a residual of no less than $10\\ mg/L$ after 24 hours."
+        },
+        {
+          "text": "$25\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "While $25\\ mg/L$ is often the target for the initial dose, the residual required after the 24-hour hold is lower."
+        },
+        {
+          "text": "$50\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "This value is typically associated with the minimum residual required during the transit of a slug in the slug method, not the 24-hour residual for continuous feed."
+        },
+        {
+          "text": "$0.5\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "This concentration is closer to the target for final flushing before returning the line to service, not the disinfection hold residual."
+        }
+      ],
+      "hint": "The residual must be high enough to ensure disinfection but is significantly less than the initial $25\\ mg/L$ dose."
+    },
+    {
+      "question": "For large-diameter mains where continuous-feed is impractical, the slug method requires all interior surfaces to be exposed to a specific chlorine concentration for at least how many hours?",
+      "answerOptions": [
+        {
+          "text": "3 hours",
+          "isCorrect": true,
+          "rationale": "The slug method is designed for a shorter, high-concentration exposure period of at least 3 hours."
+        },
+        {
+          "text": "12 hours",
+          "isCorrect": false,
+          "rationale": "This duration is not standard for the slug method; 3 hours is the minimum required for the high-concentration slug exposure."
+        },
+        {
+          "text": "24 hours",
+          "isCorrect": false,
+          "rationale": "A 24-hour hold time is standard for the continuous-feed and tablet methods, but the slug method uses a much shorter contact time."
+        },
+        {
+          "text": "16 hours",
+          "isCorrect": false,
+          "rationale": "Sixteen hours is the required rest period between bacteriological sample sets, not the contact time for slug disinfection."
+        }
+      ],
+      "hint": "This method uses a much higher concentration for a much shorter duration compared to the 24-hour methods."
+    },
+    {
+      "question": "During the slug method of disinfection, if the free chlorine residual in the slug is measured and found to have dropped below a certain threshold, the flow must be stopped and the slug re-chlorinated. What is this threshold?",
+      "answerOptions": [
+        {
+          "text": "$50\\ mg/L$",
+          "isCorrect": true,
+          "rationale": "According to both PPI and AWWA standards, the slug must maintain a residual of at least $50\\ mg/L$ as it moves through the main; if it drops below this, it must be boosted back to $100\\ mg/L$."
+        },
+        {
+          "text": "$10\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "This is the 24-hour residual requirement for the continuous-feed method, which is too low for the slug method's requirements."
+        },
+        {
+          "text": "$100\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "$100\\ mg/L$ is the target initial dose for the slug, but the threshold for stopping and re-dosing is when it drops to half that value."
+        },
+        {
+          "text": "$25\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "While $25\\ mg/L$ is a common threshold for other methods, the slug method requires a higher minimum residual of $50\\ mg/L$ during transit."
+        }
+      ],
+      "hint": "The slug method requires maintaining a residual that is at least half of the initial $100\\ mg/L$ dose."
+    },
+    {
+      "question": "What is the minimum recommended flushing velocity required to remove particulates and debris from a new main prior to the disinfection process?",
+      "answerOptions": [
+        {
+          "text": "$3.0\\ ft/sec$",
+          "isCorrect": true,
+          "rationale": "A minimum velocity of $3.0\\ ft/sec$ is generally required to effectively scour the pipe and remove debris before chlorination."
+        },
+        {
+          "text": "$1.0\\ ft/sec$",
+          "isCorrect": false,
+          "rationale": "One foot per second is insufficient to provide the necessary scouring force to remove heavier construction debris."
+        },
+        {
+          "text": "$5.0\\ ft/sec$",
+          "isCorrect": false,
+          "rationale": "While $5.0\\ ft/sec$ is often preferred if possible, $3.0\\ ft/sec$ is the minimum standard for preliminary flushing."
+        },
+        {
+          "text": "$10.0\\ ft/sec$",
+          "isCorrect": false,
+          "rationale": "Ten feet per second is excessively high and could potentially damage certain pipe appurtenances or cause significant water hammer issues."
+        }
+      ],
+      "hint": "This velocity is typically between $2.5$ and $5.0$ feet per second."
+    },
+    {
+      "question": "According to the guidelines for new water mains, how much time must pass between the collection of the first and second sets of bacteriological samples?",
+      "answerOptions": [
+        {
+          "text": "16 hours",
+          "isCorrect": true,
+          "rationale": "New main installation requires two sets of samples collected at least 16 hours apart to ensure no bacterial regrowth occurs."
+        },
+        {
+          "text": "1 hour",
+          "isCorrect": false,
+          "rationale": "A one-hour interval is too short to accurately detect bacterial regrowth that might occur after the initial flush."
+        },
+        {
+          "text": "4 hours",
+          "isCorrect": false,
+          "rationale": "While some procedures allow for shorter intervals in specific repair scenarios, new mains require a longer rest period of 16 hours."
+        },
+        {
+          "text": "48 hours",
+          "isCorrect": false,
+          "rationale": "Forty-eight hours is unnecessarily long; the standard requirement is 16 to 24 hours between sample sets."
+        }
+      ],
+      "hint": "The interval is designed to give any surviving bacteria enough time to multiply and be detected in the second sample."
+    },
+    {
+      "question": "Under what condition can a repaired water main typically be returned to service before bacteriological testing is completed?",
+      "answerOptions": [
+        {
+          "text": "If the main remained under positive pressure throughout the repair",
+          "isCorrect": true,
+          "rationale": "Maintaining positive pressure prevents contaminants from entering the pipe, allowing for a quicker return to service while testing is performed."
+        },
+        {
+          "text": "If the chlorine residual was $100\\ mg/L$ during flushing",
+          "isCorrect": false,
+          "rationale": "High chlorine during flushing does not guarantee safety if the main was depressurized and exposed to soil or groundwater."
+        },
+        {
+          "text": "If the repair was completed in under 4 hours",
+          "isCorrect": false,
+          "rationale": "The duration of the repair is less critical than the sanitary conditions and the maintenance of internal pressure."
+        },
+        {
+          "text": "Only if the main is smaller than 6 inches in diameter",
+          "isCorrect": false,
+          "rationale": "The size of the main does not determine the risk of contamination; the internal pressure and sanitary practices do."
+        }
+      ],
+      "hint": "Consider the role of internal pressure in preventing the ingress of external contaminants."
+    },
+    {
+      "question": "When performing bacteriological testing, which specific organisms must be completely absent from a $100\\ ml$ water sample for it to be considered safe?",
+      "answerOptions": [
+        {
+          "text": "Total coliform and E. coli",
+          "isCorrect": true,
+          "rationale": "Drinking water standards require the total absence of coliform bacteria and E. coli in any $100\\ ml$ sample."
+        },
+        {
+          "text": "Heterotrophic Plate Count (HPC) bacteria",
+          "isCorrect": false,
+          "rationale": "HPC bacteria are often present in low levels; the standard is to reduce them, but total coliform must be absent."
+        },
+        {
+          "text": "Legionella and Giardia",
+          "isCorrect": false,
+          "rationale": "While dangerous, these are not the standard indicator organisms used for routine water main clearance testing."
+        },
+        {
+          "text": "Ammonia and Nitrates",
+          "isCorrect": false,
+          "rationale": "These are chemical contaminants, not bacteriological organisms, and are not tested via coliform analysis."
+        }
+      ],
+      "hint": "These are the two primary indicator groups used to signal potential fecal contamination or disinfection failure."
+    },
+    {
+      "question": "For large transmission mains, if surfaces are to be disinfected using a spray method, what is the required minimum concentration of the chlorine solution?",
+      "answerOptions": [
+        {
+          "text": "$200\\ mg/L$",
+          "isCorrect": true,
+          "rationale": "Surfaces that cannot be filled must be sprayed with a high-concentration solution of at least $200\\ mg/L$ for 30 minutes."
+        },
+        {
+          "text": "$25\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "This concentration is for filling the entire volume of a pipe, not for high-concentration surface spraying."
+        },
+        {
+          "text": "$10\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "This is a residual target, not an initial spray concentration, and would be insufficient for short-duration surface contact."
+        },
+        {
+          "text": "$1000\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "One thousand $mg/L$ is excessively high and unnecessary; $200\\ mg/L$ is the standard effective concentration for spraying wetted surfaces."
+        }
+      ],
+      "hint": "The spray method uses a higher concentration than the continuous-feed method because the contact time is much shorter."
+    },
+    {
+      "question": "What is the intended outcome of final flushing after the 24-hour disinfection hold period is complete?",
+      "answerOptions": [
+        {
+          "text": "Reducing chlorine residual to between $0.2\\ mg/L$ and $4.0\\ mg/L$",
+          "isCorrect": true,
+          "rationale": "Final flushing must continue until the highly chlorinated water is replaced with potable water having a residual within the normal system range."
+        },
+        {
+          "text": "Increasing the turbidity to clear the line of particulates",
+          "isCorrect": false,
+          "rationale": "Flushing should decrease turbidity, not increase it, as the goal is to obtain clear water."
+        },
+        {
+          "text": "Maintaining a residual of exactly $10\\ mg/L$",
+          "isCorrect": false,
+          "rationale": "Ten $mg/L$ is the disinfection residual; the final residual must be lowered to safe drinking water levels."
+        },
+        {
+          "text": "Ensuring the water has a $pH$ level below 5.0",
+          "isCorrect": false,
+          "rationale": "Low $pH$ can be corrosive; the goal of flushing is to return the water to standard potable quality, not to alter the $pH$ to extremes."
+        }
+      ],
+      "hint": "The goal is to bring the chlorine levels back down to the standard range of the existing distribution system."
+    },
+    {
+      "question": "When preparing a $1\\%$ chlorine solution using calcium hypochlorite for disinfection, approximately how much chemical is required per gallon of water?",
+      "answerOptions": [
+        {
+          "text": "$1\\ pound$ in $8\\ gallons$",
+          "isCorrect": true,
+          "rationale": "The standard ratio for a $1\\%$ solution is $1\\ lb$ of calcium hypochlorite to $8\\ gallons$ of water."
+        },
+        {
+          "text": "$1\\ pound$ in $100\\ gallons$",
+          "isCorrect": false,
+          "rationale": "This would create a solution much weaker than $1\\%$, making it ineffective for the intended dosing calculations."
+        },
+        {
+          "text": "$8\\ pounds$ in $1\\ gallon$",
+          "isCorrect": false,
+          "rationale": "This would exceed the solubility limits of the chemical and create an dangerously concentrated slurry."
+        },
+        {
+          "text": "$1\\ pound$ in $1\\ gallon$",
+          "isCorrect": false,
+          "rationale": "This ratio would produce roughly a $12\\%$ solution, which is much stronger than the $1\\%$ solution used in standard dosing tables."
+        }
+      ],
+      "hint": "This ratio is specified in both the Aurora and American Water Military Services manuals for creating a standard stock solution."
+    },
+    {
+      "question": "If initial disinfection and flushing fail to produce satisfactory bacteriological samples, and subsequent check samples also show coliform presence, what is the required next step?",
+      "answerOptions": [
+        {
+          "text": "Re-chlorinate the main using the continuous-feed method",
+          "isCorrect": true,
+          "rationale": "Persistent failure requires repeating the disinfection process, specifically using the continuous-feed method until results are acceptable."
+        },
+        {
+          "text": "Replace the entire section of new pipe",
+          "isCorrect": false,
+          "rationale": "Pipe replacement is a last resort; re-disinfection is the standard procedure for bacteriological failures."
+        },
+        {
+          "text": "Apply a slug of $500\\ mg/L$ chlorine immediately",
+          "isCorrect": false,
+          "rationale": "The standard corrective action is to use the controlled continuous-feed method at the standard $25\\ mg/L$ dose, not to use extreme concentrations."
+        },
+        {
+          "text": "Continue flushing at $10\\ ft/sec$ for 48 hours",
+          "isCorrect": false,
+          "rationale": "Excessive flushing alone may not remove a established biofilm or contamination source; re-chlorination is necessary."
+        }
+      ],
+      "hint": "The procedure requires reverting to one of the primary disinfection methods to ensure total inactivation of the contaminants."
+    },
+    {
+      "question": "When disinfecting a repaired main that was depressurized or dewatered, where should the bacteriological samples be collected?",
+      "answerOptions": [
+        {
+          "text": "Downstream of the repair and at intervals of $200\\ ft$ within the isolated section",
+          "isCorrect": true,
+          "rationale": "Samples must be taken downstream and throughout the affected segment to ensure the entire disturbed area is free of bacteria."
+        },
+        {
+          "text": "Only at the exact location of the pipe repair",
+          "isCorrect": false,
+          "rationale": "Sampling only at the repair point misses potential contamination that may have migrated downstream during the repair or initial flush."
+        },
+        {
+          "text": "Only at the closest fire hydrant to the main valve",
+          "isCorrect": false,
+          "rationale": "Hydrants are not recommended for sampling if other ports are available, and a single sample is insufficient for an isolated line."
+        },
+        {
+          "text": "At the treatment plant to check system-wide impacts",
+          "isCorrect": false,
+          "rationale": "The focus of testing is the localized repair area, not the source water at the treatment plant."
+        }
+      ],
+      "hint": "Samples need to be representative of the entire length of pipe that was shut down and potentially contaminated."
+    },
+    {
+      "question": "Engineer Sally is disinfecting $100\\ ft$ of $12\\text{-inch}$ pipe to achieve a concentration of $25\\ mg/L$. Based on standard tables, how many pounds of $100\\%$ chlorine are required?",
+      "answerOptions": [
+        {
+          "text": "$0.120\\ lb$",
+          "isCorrect": true,
+          "rationale": "According to the AWWA standard tables provided in the sources, a $12\\text{-inch}$ pipe requires $0.120\\ lb$ of chlorine per $100\\ ft$."
+        },
+        {
+          "text": "$0.054\\ lb$",
+          "isCorrect": false,
+          "rationale": "This amount is for an $8\\text{-inch}$ pipe, not a $12\\text{-inch}$ pipe."
+        },
+        {
+          "text": "$0.217\\ lb$",
+          "isCorrect": false,
+          "rationale": "This amount is for a $16\\text{-inch}$ pipe."
+        },
+        {
+          "text": "$1.44\\ lb$",
+          "isCorrect": false,
+          "rationale": "$1.44$ is the number of gallons of $1\\%$ solution required, not the pounds of $100\\%$ chlorine gas."
+        }
+      ],
+      "hint": "This value is roughly double what is needed for an $8\\text{-inch}$ pipe but less than what a $16\\text{-inch}$ pipe requires."
+    },
+    {
+      "question": "What is the primary reason why it is difficult to maintain a chlorine residual in dead ends and zones with high water age?",
+      "answerOptions": [
+        {
+          "text": "Chlorine demand eventually consumes the available residual over time",
+          "isCorrect": true,
+          "rationale": "As water sits, it reacts with pipe surfaces and organics, consuming the 'residual' until it drops below the required $0.2\\ mg/L$ minimum."
+        },
+        {
+          "text": "High pressure in dead ends forces chlorine out of the water",
+          "isCorrect": false,
+          "rationale": "Pressure does not cause chlorine to leave the solution; chemical reaction and time are the primary factors."
+        },
+        {
+          "text": "Bacteria in dead ends are naturally resistant to chlorine",
+          "isCorrect": false,
+          "rationale": "While biofilms can be resistant, the primary issue is the loss of the disinfectant itself through chemical demand."
+        },
+        {
+          "text": "The $pH$ of the water increases significantly in stagnant areas",
+          "isCorrect": false,
+          "rationale": "While $pH$ can change, the main factor for residual loss is the cumulative chlorine demand over a long 'water age'."
+        }
+      ],
+      "hint": "Consider the term 'Demand' as the difference between the initial dose and what remains later."
+    },
+    {
+      "question": "Which factor makes liquid chlorine (gas) a more challenging choice for disinfection compared to calcium hypochlorite?",
+      "answerOptions": [
+        {
+          "text": "It requires special injection equipment and experienced operators",
+          "isCorrect": true,
+          "rationale": "Chlorine gas involves high-pressure cylinders and safety risks that require specialized training and regulators."
+        },
+        {
+          "text": "It is significantly more expensive than other forms",
+          "isCorrect": false,
+          "rationale": "The source material states that liquid chlorine gas is actually the least expensive form of chlorine."
+        },
+        {
+          "text": "It only contains $50\\%$ available chlorine",
+          "isCorrect": false,
+          "rationale": "Liquid chlorine is pure chlorine and has $100\\%$ available chlorine content."
+        },
+        {
+          "text": "It cannot be used for the continuous-feed method",
+          "isCorrect": false,
+          "rationale": "Gas can be used for continuous-feed by using an injector assembly to create a solution for the water main."
+        }
+      ],
+      "hint": "Think about the hardware and safety procedures needed to handle pressurized hazardous chemicals."
+    },
+    {
+      "question": "In the event of a pipe repair where the system is not depressurized, what is the requirement for bacteriological testing?",
+      "answerOptions": [
+        {
+          "text": "Testing is generally not required",
+          "isCorrect": true,
+          "rationale": "If the main is kept under positive pressure at all times, the risk of contamination is minimal and testing is usually not mandated."
+        },
+        {
+          "text": "One set of samples must be taken 16 hours apart",
+          "isCorrect": false,
+          "rationale": "This is the requirement for new mains or depressurized repairs, not for repairs under constant pressure."
+        },
+        {
+          "text": "The main must be super-chlorinated for 3 hours",
+          "isCorrect": false,
+          "rationale": "Super-chlorination is used for known contamination or new installs, not for routine repairs under pressure."
+        },
+        {
+          "text": "Samples must be taken at the treatment plant",
+          "isCorrect": false,
+          "rationale": "Localized testing is what's usually required, but if pressure was maintained, even localized testing is often waived."
+        }
+      ],
+      "hint": "Maintaining pressure serves as a 'barrier' against contamination during the repair process."
+    },
+    {
+      "question": "True or False: When disinfecting with the tablet method, the main should be filled at a high velocity to ensure the tablets dissolve as quickly as possible.",
+      "answerOptions": [
+        {
+          "text": "False",
+          "isCorrect": true,
+          "rationale": "The main should be filled at a low velocity ($< 1\\ ft/sec$) to ensure the tablets dissolve slowly and the chlorine is distributed evenly."
+        },
+        {
+          "text": "True",
+          "isCorrect": false,
+          "rationale": "High velocity would wash the tablets to one end of the pipe or dissolve them prematurely before the pipe is fully filled."
+        }
+      ],
+      "hint": "Consider what would happen to a pill if water rushed past it at high speed versus a slow trickle."
+    },
+    {
+      "question": "The difference between the chlorine dose applied to a system and the chlorine residual measured after a period of time is known as:",
+      "answerOptions": [
+        {
+          "text": "Chlorine Demand",
+          "isCorrect": true,
+          "rationale": "Demand is defined as the amount of chlorine used up by reactions with organic matter, minerals, and bacteria."
+        },
+        {
+          "text": "Free Chlorine",
+          "isCorrect": false,
+          "rationale": "Free chlorine is the portion of the residual that is still available to perform disinfection."
+        },
+        {
+          "text": "Combined Chlorine",
+          "isCorrect": false,
+          "rationale": "Combined chlorine is the portion that has reacted with ammonia; it is not the total amount 'lost' or consumed."
+        },
+        {
+          "text": "Contact Time",
+          "isCorrect": false,
+          "rationale": "Contact time is a temporal measurement of exposure, not a measurement of chemical consumption."
+        }
+      ],
+      "hint": "This term represents the 'appetite' of the water for the disinfectant."
+    },
+    {
+      "question": "What chemical is typically present in sterile sample bottles used for bacteriological analysis to neutralize any remaining chlorine?",
+      "answerOptions": [
+        {
+          "text": "Sodium thiosulfate",
+          "isCorrect": true,
+          "rationale": "Sodium thiosulfate is added to sample bottles to 'quench' the chlorine so it doesn't continue killing bacteria after the sample is taken."
+        },
+        {
+          "text": "Calcium hypochlorite",
+          "isCorrect": false,
+          "rationale": "This is a disinfectant; adding it would destroy the bacteria you are trying to detect in the sample."
+        },
+        {
+          "text": "Potable water",
+          "isCorrect": false,
+          "rationale": "Potable water is the medium being tested, not a neutralizing agent inside the sample bottle."
+        },
+        {
+          "text": "Nitric acid",
+          "isCorrect": false,
+          "rationale": "Nitric acid is used for preserving metal samples, not for bacteriological coliform tests."
+        }
+      ],
+      "hint": "This compound 'stops the clock' on disinfection the moment the sample is collected."
+    },
+    {
+      "question": "According to the Apple Valley Heights County Water District, how many volumes of water turnover are recommended for flushing a repaired main before returning it to service?",
+      "answerOptions": [
+        {
+          "text": "Three volumes",
+          "isCorrect": true,
+          "rationale": "Flushing to achieve three volumes of turnover ensures that any stagnant or potentially contaminated water is fully replaced."
+        },
+        {
+          "text": "One volume",
+          "isCorrect": false,
+          "rationale": "One volume might not be enough to ensure all 'pockets' of stagnant water are removed from dead ends or around the repair site."
+        },
+        {
+          "text": "Ten volumes",
+          "isCorrect": false,
+          "rationale": "Ten volumes is excessive and wastes a significant amount of water; three is the standard recommendation provided."
+        },
+        {
+          "text": "Half a volume",
+          "isCorrect": false,
+          "rationale": "Half a volume would leave old water in the line, potentially resulting in poor bacteriological or residual test results."
+        }
+      ],
+      "hint": "The goal is to ensure the pipe is thoroughly scoured and the water is completely fresh."
+    }
+  ]
+}

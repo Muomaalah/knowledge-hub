@@ -1,0 +1,265 @@
+{
+  "title": "Flushing Quiz",
+  "questions": [
+    {
+      "question": "A utility is preparing to flush a new $12\\text{-inch}$ water main to achieve a scouring velocity of $3.0\\text{ ft/s}$. If the system maintains a residual pressure of $40\\text{ psi}$ and uses standard $2\\,1/2\\text{-inch}$ fire hydrant outlets, what is the minimum number of hydrant outlets that must be opened to meet this requirement?",
+      "answerOptions": [
+        {
+          "text": "1 outlet",
+          "isCorrect": false,
+          "rationale": "A single $2\\,1/2\\text{-inch}$ outlet at $40\\text{ psi}$ only provides approximately $1,000\\text{ gpm}$, which is less than the $1,060\\text{ gpm}$ required for a $12\\text{-inch}$ pipe."
+        },
+        {
+          "text": "2 outlets",
+          "isCorrect": true,
+          "rationale": "For a $12\\text{-inch}$ pipe, a flow of $1,060\\text{ gpm}$ is required; since one $2\\,1/2\\text{-inch}$ outlet discharges approximately $1,000\\text{ gpm}$ at $40\\text{ psi}$, two outlets are necessary."
+        },
+        {
+          "text": "3 outlets",
+          "isCorrect": false,
+          "rationale": "Three outlets would provide approximately $3,000\\text{ gpm}$, which significantly exceeds the $1,060\\text{ gpm}$ needed and could risk damaging pipe restraints or causing excessive pressure drops."
+        },
+        {
+          "text": "5 outlets",
+          "isCorrect": false,
+          "rationale": "Five outlets are typically specified for larger $16\\text{-inch}$ mains rather than $12\\text{-inch}$ mains to reach required velocities."
+        }
+      ],
+      "hint": "Consult the standard flow requirements for a $12\\text{-inch}$ diameter pipe at the specified residual pressure."
+    },
+    {
+      "question": "During a Unidirectional Flushing (UDF) program, an operator notes that the system pressure in an adjacent zone has dropped to $18\\text{ psi}$. According to best practices, what is the immediate risk associated with this pressure level?",
+      "answerOptions": [
+        {
+          "text": "Pipe burst due to water hammer",
+          "isCorrect": false,
+          "rationale": "Water hammer is typically caused by sudden valve closures or excessive velocities rather than a drop in static or residual pressure."
+        },
+        {
+          "text": "Cavitation within the fire hydrant barrel",
+          "isCorrect": false,
+          "rationale": "While cavitation is a concern in high-velocity throttled flow, the primary regulatory and safety concern at this pressure is system integrity against external fluids."
+        },
+        {
+          "text": "Groundwater intrusion or backflow",
+          "isCorrect": true,
+          "rationale": "Pressures below $20\\text{ psi}$ can allow contaminated groundwater to enter through pipe joints or trigger backflow from private plumbing systems."
+        },
+        {
+          "text": "Permanent scouring of the pipe lining",
+          "isCorrect": false,
+          "rationale": "Scouring is a function of high velocity ($>10\\text{ ft/s}$), not the reduction of zone pressure below $20\\text{ psi}$."
+        }
+      ],
+      "hint": "Think about the minimum pressure threshold required to prevent contamination from entering the distribution network."
+    },
+    {
+      "question": "In a scenario where a water utility must remove a cohesive biological film (biofilm) from the interior walls of an aging $8\\text{-inch}$ cast iron pipe, what is the preferred minimum flushing velocity?",
+      "answerOptions": [
+        {
+          "text": "$1.0\\text{ ft/s}$",
+          "isCorrect": false,
+          "rationale": "Velocities under $1.0\\text{ ft/s}$ are considered ineffective as they waste water without providing sufficient energy to move even loose sediment."
+        },
+        {
+          "text": "$2.0\\text{ ft/s}$",
+          "isCorrect": false,
+          "rationale": "While $2.0\\text{ ft/s}$ is sometimes used for basic turnover, it lacks the scouring energy required to detach cohesive biological layers."
+        },
+        {
+          "text": "$3.0\\text{ ft/s}$",
+          "isCorrect": false,
+          "rationale": "$3.0\\text{ ft/s}$ is the minimum required for suspended sediment and mineral scouring, but not the preferred rate for biofilm removal."
+        },
+        {
+          "text": "$5.0\\text{ ft/s}$",
+          "isCorrect": true,
+          "rationale": "A velocity of $5.0\\text{ ft/s}$ is specifically cited as the preferred scouring velocity for the removal of cohesive biofilms and biomat."
+        }
+      ],
+      "hint": "Distinguish between the velocity needed for loose sediment versus the higher energy needed to strip biological growth."
+    },
+    {
+      "question": "An engineer is siting washouts for a new transmission main through a hilly region. According to standard operating procedures, where is the most effective location for these washouts?",
+      "answerOptions": [
+        {
+          "text": "At the highest elevation points to release air pockets",
+          "isCorrect": false,
+          "rationale": "High points are the location for air release valves, whereas washouts are intended to remove debris and drain water."
+        },
+        {
+          "text": "At the midpoint of every $1,500\\text{ ft}$ segment regardless of topography",
+          "isCorrect": false,
+          "rationale": "Fixed-interval siting ignores the hydraulic necessity of using gravity to assist in clearing the line."
+        },
+        {
+          "text": "At low points where they can drain water from both directions",
+          "isCorrect": true,
+          "rationale": "Washouts must be placed at low points to facilitate the removal of heavy sediments and allow gravity-assisted draining of the adjacent pipe sections."
+        },
+        {
+          "text": "Directly upstream of every check valve and backflow device",
+          "isCorrect": false,
+          "rationale": "While isolation is important, the primary siting factor for washouts is the vertical profile of the pipeline."
+        }
+      ],
+      "hint": "Consider how gravity affects the accumulation of sediment and the ability to empty a pipeline."
+    },
+    {
+      "question": "A contractor is performing preliminary flushing on a $24\\text{-inch}$ diameter main. Due to site constraints, they cannot achieve a velocity of $3.0\\text{ ft/s}$. Which alternative method is acceptable according to American Water standards for this specific pipe size?",
+      "answerOptions": [
+        {
+          "text": "Increasing the chlorine dose to $300\\text{ mg/L}$ to compensate for lack of flow",
+          "isCorrect": false,
+          "rationale": "Chemical concentration does not physically remove the debris that high-velocity flushing is intended to clear."
+        },
+        {
+          "text": "Broom-sweeping the interior of the pipe",
+          "isCorrect": true,
+          "rationale": "For pipes $24\\text{ inches}$ or larger, manually sweeping and removing sweepings is an acceptable alternative to high-velocity flushing."
+        },
+        {
+          "text": "Recirculating water using a portable pump at $1.0\\text{ ft/s}$ for $24\\text{ hours}$",
+          "isCorrect": false,
+          "rationale": "Lower velocities for longer periods do not achieve the necessary shear stress to remove caked deposits or heavy debris."
+        },
+        {
+          "text": "Flushing with compressed air (slug-flow) to increase turbulence",
+          "isCorrect": false,
+          "rationale": "Air testing and air-assisted flushing are generally discouraged due to safety risks and potential damage to the system."
+        }
+      ],
+      "hint": "Recall the specific exception provided for very large diameter pipes where mechanical cleaning is possible."
+    },
+    {
+      "question": "When performing Unidirectional Flushing, why is it critical to start the sequence at the water source or storage tank and work outward toward the system extremities?",
+      "answerOptions": [
+        {
+          "text": "To ensure that the highest available pressure is used for the first segment",
+          "isCorrect": false,
+          "rationale": "While pressure is helpful, the primary reason for the sequence is related to water quality management."
+        },
+        {
+          "text": "To prevent drawing sediment and dirty water into clean sections",
+          "isCorrect": true,
+          "rationale": "Flushing from the source outward ensures that only clean water is used to scour downstream pipes, pushing contaminants toward discharge points."
+        },
+        {
+          "text": "To minimize the use of dechlorination chemicals at the source",
+          "isCorrect": false,
+          "rationale": "Dechlorination is required at the point of discharge, which is typically at the hydrants regardless of where the sequence begins."
+        },
+        {
+          "text": "To allow the fire department to log pressures at the furthest point first",
+          "isCorrect": false,
+          "rationale": "Pressure logging is a secondary benefit; the sequence is determined by the hydraulic goal of 'pushing' rather than 'pulling' contaminants."
+        }
+      ],
+      "hint": "Think about the path of the scoured materials and how to avoid contaminating previously cleaned areas."
+    },
+    {
+      "question": "A technician is maintaining a dry-barrel fire hydrant in a cold climate. After closing the main valve and removing a nozzle cap, they observe that there is no suction at the open nozzle. What does this likely indicate?",
+      "answerOptions": [
+        {
+          "text": "The breakaway flange is improperly set too high",
+          "isCorrect": false,
+          "rationale": "Breakaway flange height affects impact safety, not the internal drainage mechanics of the hydrant."
+        },
+        {
+          "text": "A clogged drain hole which could lead to barrel freezing",
+          "isCorrect": true,
+          "rationale": "In dry-barrel hydrants, a lack of suction at the nozzle after closing the valve indicates the weep holes are blocked, preventing the water from draining."
+        },
+        {
+          "text": "The operating nut is stripped and not fully closing the valve",
+          "isCorrect": false,
+          "rationale": "A partially open valve would result in water flow or pressure at the nozzle, not a lack of drainage suction."
+        },
+        {
+          "text": "The thrust block has shifted, misaligning the duck-foot bend",
+          "isCorrect": false,
+          "rationale": "Thrust block movement would likely cause a leak or catastrophic failure, not specific drainage suction issues."
+        }
+      ],
+      "hint": "Consider the function of the internal components that prevent water from remaining in the barrel after use."
+    },
+    {
+      "question": "During the final flushing of a newly disinfected main, at what point can the flushing operation be terminated?",
+      "answerOptions": [
+        {
+          "text": "Once two full pipe volumes have been discharged",
+          "isCorrect": false,
+          "rationale": "While two volumes is a minimum for preliminary flushing, final flushing depends on chemical stabilization."
+        },
+        {
+          "text": "When the water reaches a turbidity level below $5.0\\text{ NTU}$",
+          "isCorrect": false,
+          "rationale": "Turbidity is a factor, but the specific chemical requirement for final flushing is the return of the disinfectant to normal levels."
+        },
+        {
+          "text": "When the chlorine residual matches the level of the existing distribution system",
+          "isCorrect": true,
+          "rationale": "Final flushing must continue until the highly chlorinated water is replaced by potable water with a residual typical of the rest of the system."
+        },
+        {
+          "text": "After $15\\text{ minutes}$ of continuous flow at $3.0\\text{ ft/s}$",
+          "isCorrect": false,
+          "rationale": "A time-based approach is insufficient as it does not account for the actual displacement of the chlorine slug."
+        }
+      ],
+      "hint": "Focus on the required concentration of the disinfectant in the water compared to the active system."
+    },
+    {
+      "question": "If a utility is flushing a $10\\text{-inch}$ water main and intends to use $1\\,1/2\\text{-inch}$ taps because fire hydrants are unavailable, how many taps are required to achieve a $3.0\\text{ ft/s}$ velocity, assuming a $40\\text{ psi}$ residual pressure?",
+      "answerOptions": [
+        {
+          "text": "1 tap",
+          "isCorrect": false,
+          "rationale": "A single $1\\,1/2\\text{-inch}$ tap is only sufficient for a $6\\text{-inch}$ main according to Table 5030.01."
+        },
+        {
+          "text": "2 taps",
+          "isCorrect": false,
+          "rationale": "Two $1\\,1/2\\text{-inch}$ taps are required for an $8\\text{-inch}$ main, not a $10\\text{-inch}$ main."
+        },
+        {
+          "text": "3 taps",
+          "isCorrect": true,
+          "rationale": "According to the AWWA and Iowa DOT specifications, a $10\\text{-inch}$ main requires three $1\\,1/2\\text{-inch}$ taps to reach the minimum flushing velocity."
+        },
+        {
+          "text": "5 taps",
+          "isCorrect": false,
+          "rationale": "Five taps are generally required for $16\\text{-inch}$ mains when using $2\\text{-inch}$ diameter taps."
+        }
+      ],
+      "hint": "Look for the specific tap requirements for a $10\\text{-inch}$ pipe diameter in the provided flushing rate tables."
+    },
+    {
+      "question": "What is the primary risk of exceeding a flushing velocity of $10\\text{ ft/s}$ in a water distribution system?",
+      "answerOptions": [
+        {
+          "text": "Inability to accurately measure chlorine residuals",
+          "isCorrect": false,
+          "rationale": "While turbulence can affect sampling, it is not the primary physical risk to the infrastructure at high velocities."
+        },
+        {
+          "text": "Excessive consumption of neutralizing agents during dechlorination",
+          "isCorrect": false,
+          "rationale": "Chemical consumption increases with flow, but the risk to the physical pipe structure is more critical."
+        },
+        {
+          "text": "Water hammer and potential damage to piping and thrust restraints",
+          "isCorrect": true,
+          "rationale": "Velocities above $10\\text{ ft/s}$ are dangerously high and can lead to hydraulic shocks or structural failure of bends and joints."
+        },
+        {
+          "text": "Reduction of the contact time for disinfectant solutions below the $24\\text{-hour}$ limit",
+          "isCorrect": false,
+          "rationale": "Flushing occurs *after* or *before* the hold time; it does not reduce the actual duration of the static disinfection period."
+        }
+      ],
+      "hint": "Consider the mechanical forces exerted on the pipe and its supports by rapidly moving water."
+    }
+  ]
+}

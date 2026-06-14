@@ -1,0 +1,395 @@
+{
+  "title": "Valve Quiz",
+  "questions": [
+    {
+      "question": "According to GWCL operating procedures, what is the required number of valves to be installed at a pipe junction with $n$ branches?",
+      "answerOptions": [
+        {
+          "text": "$n - 1$",
+          "isCorrect": true,
+          "rationale": "Installing $n-1$ valves ensures that any single branch can be isolated while maintaining flow to the others."
+        },
+        {
+          "text": "$n + 1$",
+          "isCorrect": false,
+          "rationale": "Adding extra valves beyond the number of branches is typically redundant and increases capital costs without improving basic isolation capability."
+        },
+        {
+          "text": "$n$",
+          "isCorrect": false,
+          "rationale": "While providing a valve for every branch is possible, the standard minimum requirement for efficient isolation is one less than the total branches."
+        },
+        {
+          "text": "$n / 2$",
+          "isCorrect": false,
+          "rationale": "Fewer valves than $n-1$ would make it impossible to isolate certain sections without shutting down the entire junction."
+        }
+      ],
+      "hint": "Think about the minimum number of shut-off points needed to isolate a single path in a multi-way connection."
+    },
+    {
+      "question": "When selecting a valve for a pipeline with a diameter of $500\\text{ mm}$, which type is recommended for effective flow modulation and throttling?",
+      "answerOptions": [
+        {
+          "text": "Butterfly valve",
+          "isCorrect": true,
+          "rationale": "For larger diameters, typically above $300\\text{ mm}$, butterfly valves are preferred for their ability to throttle flow efficiently."
+        },
+        {
+          "text": "Gate valve",
+          "isCorrect": false,
+          "rationale": "Gate valves are generally reserved for smaller diameters ($100\\text{ mm}$ to $300\\text{ mm}$) and are not ideal for throttling."
+        },
+        {
+          "text": "Air valve",
+          "isCorrect": false,
+          "rationale": "Air valves are hydromechanical devices designed to release gases, not to modulate the volumetric flow of water."
+        },
+        {
+          "text": "Non-return valve",
+          "isCorrect": false,
+          "rationale": "These valves only allow flow in one direction and cannot be adjusted to modulate flow rates."
+        }
+      ],
+      "hint": "Consider the relationship between valve mechanics and pipe size as mentioned in the GWCL standards."
+    },
+    {
+      "question": "For 'critical' valves that remain closed most of the time, such as District Metered Area (DMA) isolation valves, which seal type is required?",
+      "answerOptions": [
+        {
+          "text": "Metal-to-metal seals",
+          "isCorrect": true,
+          "rationale": "Metal-to-metal seals are specified for valves that are rarely operated to ensure long-term durability and a tight shut-off."
+        },
+        {
+          "text": "Resilient seals",
+          "isCorrect": false,
+          "rationale": "Resilient seals are recommended for valves that are opened frequently, rather than those that stay closed for long periods."
+        },
+        {
+          "text": "Caulked lead seals",
+          "isCorrect": false,
+          "rationale": "Lead seals were historically used for bell and spigot joints rather than modern valve internal seating mechanisms."
+        },
+        {
+          "text": "Braided hemp seals",
+          "isCorrect": false,
+          "rationale": "Hemp is a packing material for old pipe joints and does not provide the high-pressure seating required for critical isolation valves."
+        }
+      ],
+      "hint": "Avoid the misconception that flexible, rubber-like materials are always best for valves that must maintain a seal for years without movement."
+    },
+    {
+      "question": "In a water distribution network, where should washouts be specifically sited to ensure effective maintenance?",
+      "answerOptions": [
+        {
+          "text": "At low points of the pipeline profile",
+          "isCorrect": true,
+          "rationale": "Placing washouts at low points allows gravity to assist in draining sediment and clearing the line of 'dirty' water."
+        },
+        {
+          "text": "At the highest elevation points",
+          "isCorrect": false,
+          "rationale": "High points are the locations for air valves to release trapped gases, not for draining water and sediment."
+        },
+        {
+          "text": "Every $500\\text{ meters}$ regardless of topography",
+          "isCorrect": false,
+          "rationale": "While interval placement is used for isolation valves, washouts must be strategically placed based on the pipeline's vertical profile."
+        },
+        {
+          "text": "Directly upstream of every fire hydrant",
+          "isCorrect": false,
+          "rationale": "Hydrants can perform some flushing functions themselves, and washouts serve a broader purpose for system drainage at specific hydraulic low points."
+        }
+      ],
+      "hint": "Think about where heavy sediments and water naturally accumulate when a system is being drained."
+    },
+    {
+      "question": "What is the 'rule of thumb' for identifying a pronounced high point that requires an air valve installation?",
+      "answerOptions": [
+        {
+          "text": "It is $3\\text{ m}$ higher than the preceding or succeeding low points",
+          "isCorrect": true,
+          "rationale": "A $3\\text{ m}$ vertical difference is the standard threshold for requiring an air valve to manage trapped air pockets."
+        },
+        {
+          "text": "It is $10\\text{ m}$ higher than the surrounding terrain",
+          "isCorrect": false,
+          "rationale": "The rule is based on the relative elevation of the pipe profile's low points, not the overall terrain elevation."
+        },
+        {
+          "text": "The pipe diameter is less than $100\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "Air valve placement is determined by the vertical profile and the risk of air entrapment, regardless of small pipe diameters."
+        },
+        {
+          "text": "The pipe section exceeds $1\\text{ km}$ in length",
+          "isCorrect": false,
+          "rationale": "While air valves are placed at intervals on straight sections, the 'pronounced high point' rule specifically addresses vertical bends."
+        }
+      ],
+      "hint": "Focus on the specific measurement of elevation change mentioned in the GWCL SOP."
+    },
+    {
+      "question": "During the maintenance of a seized valve, what technique should the operator use to break up internal rust without damaging the stem?",
+      "answerOptions": [
+        {
+          "text": "A back-and-forth 'rocking' motion",
+          "isCorrect": true,
+          "rationale": "Rocking the valve helps clear tuberculation and rust incrementally without applying the excessive torque that snaps stems."
+        },
+        {
+          "text": "Applying maximum torque using a power-actuator",
+          "isCorrect": false,
+          "rationale": "Sudden high torque on a seized valve is likely to break the operating nut or the internal stem."
+        },
+        {
+          "text": "Continuous clockwise rotation until movement occurs",
+          "isCorrect": false,
+          "rationale": "Forcing rotation in one direction on a seized valve can wedge sediment further or cause mechanical failure."
+        },
+        {
+          "text": "Heating the valve box with a torch",
+          "isCorrect": false,
+          "rationale": "Thermal expansion could damage the seals or protective coatings and does not address the internal rust buildup."
+        }
+      ],
+      "hint": "Think of a method that uses repetitive, limited movement to gradually clear an obstruction."
+    },
+    {
+      "question": "A standard $6\\text{-inch}$ gate valve typically requires how many turns to reach a fully closed position?",
+      "answerOptions": [
+        {
+          "text": "$18$ to $24$ turns",
+          "isCorrect": true,
+          "rationale": "This range is the expected standard; fewer turns often suggest that sediment is trapped in the valve gate."
+        },
+        {
+          "text": "$5$ to $10$ turns",
+          "isCorrect": false,
+          "rationale": "Too few turns for a $6\\text{-inch}$ valve typically indicates the valve is not fully closing due to debris."
+        },
+        {
+          "text": "$40$ to $50$ turns",
+          "isCorrect": false,
+          "rationale": "This many turns would be expected for a much larger diameter valve, not a standard $6\\text{-inch}$ unit."
+        },
+        {
+          "text": "$1$ to $2$ turns",
+          "isCorrect": false,
+          "rationale": "Only very small service valves or specialized quick-acting valves operate with so few turns."
+        }
+      ],
+      "hint": "Consider the mechanical threading required to move a gate across a $150\\text{ mm}$ opening."
+    },
+    {
+      "question": "When exercising a valve, why is it recommended to open it a few turns after reaching the fully closed position before final closure?",
+      "answerOptions": [
+        {
+          "text": "To allow high-velocity water to flush sediment from the valve seat",
+          "isCorrect": true,
+          "rationale": "Temporarily creating a small gap increases water velocity, which scours away sediment that might prevent a tight seal."
+        },
+        {
+          "text": "To prevent the 'water hammer' effect in the adjacent zone",
+          "isCorrect": false,
+          "rationale": "Water hammer is prevented by slow operation overall, but this specific step is aimed at cleaning the valve body."
+        },
+        {
+          "text": "To verify the direction of opening",
+          "isCorrect": false,
+          "rationale": "The direction of opening should be confirmed before the exercising cycle begins, not at the end of it."
+        },
+        {
+          "text": "To relieve thermal expansion pressure on the stem",
+          "isCorrect": false,
+          "rationale": "While thermal expansion is a factor in some systems, the primary reason for this procedure is mechanical cleaning of the seating area."
+        }
+      ],
+      "hint": "Consider the effect of a narrow opening on the speed of the water passing through the valve."
+    },
+    {
+      "question": "What is the primary risk of allowing system pressure to drop below $20\\text{ psi}$ ($138\\text{ kPa}$) during a flushing or repair incident?",
+      "answerOptions": [
+        {
+          "text": "Backflow and groundwater intrusion through pipe joints",
+          "isCorrect": true,
+          "rationale": "Low pressure can create a vacuum-like effect that pulls external contaminants or groundwater into the potable water system."
+        },
+        {
+          "text": "Immediate bursting of the pipe due to vacuum forces",
+          "isCorrect": false,
+          "rationale": "While a vacuum can collapse some thin-walled pipes, the most immediate and common public health risk is contamination."
+        },
+        {
+          "text": "Permanent damage to the Pressure Reducing Valve (PRV) pilots",
+          "isCorrect": false,
+          "rationale": "PRVs are designed to handle pressure fluctuations; the primary concern is the integrity of the water quality."
+        },
+        {
+          "text": "Sudden increase in tuberculation rates",
+          "isCorrect": false,
+          "rationale": "Tuberculation is a long-term corrosion process and is not significantly accelerated by a temporary drop in pressure."
+        }
+      ],
+      "hint": "Think about what happens when the internal force of the water can no longer resist external environmental pressures."
+    },
+    {
+      "question": "Which device is used to measure the volumetric flow at theDMA inlet to help utilities manage night-time pressure hotspots?",
+      "answerOptions": [
+        {
+          "text": "Electromagnetic or Mechanical Water Meters",
+          "isCorrect": true,
+          "rationale": "These meters, often combined with data loggers, provide the necessary flow data to identify and manage leakage."
+        },
+        {
+          "text": "Air Relief Valves",
+          "isCorrect": false,
+          "rationale": "Air relief valves manage gases in the system and do not have the capability to measure or record water volume."
+        },
+        {
+          "text": "Sluice Gates",
+          "isCorrect": false,
+          "rationale": "Sluice gates are used for isolation or flow control in open channels or large pipes, not for precise volumetric metering."
+        },
+        {
+          "text": "Automatic Flushing Valves",
+          "isCorrect": false,
+          "rationale": "These valves are used to discharge water to maintain residuals and do not function as measurement devices for total system input."
+        }
+      ],
+      "hint": "This component is essential for 'District Metered Areas' as the name itself implies."
+    },
+    {
+      "question": "In the context of High-Density Polyethylene (HDPE) pipelines, what is the key difference between electrofusion and compression fittings?",
+      "answerOptions": [
+        {
+          "text": "Electrofusion melts the pipe surfaces to join them, while compression uses mechanical force",
+          "isCorrect": true,
+          "rationale": "Electrofusion uses electrical current for a thermal bond; compression fittings rely on tightening a nut to squeeze a seal against the pipe."
+        },
+        {
+          "text": "Electrofusion is for low-pressure only, while compression is for high-pressure",
+          "isCorrect": false,
+          "rationale": "Electrofusion is actually often used for high-pressure gas and water mains due to the strength of the fused joint."
+        },
+        {
+          "text": "Compression fittings require a 9V battery, while electrofusion uses a generator",
+          "isCorrect": false,
+          "rationale": "Compression fittings are strictly mechanical tools; electrofusion requires specific electric welding equipment."
+        },
+        {
+          "text": "Compression fittings are permanent, while electrofusion joints are reusable",
+          "isCorrect": false,
+          "rationale": "The opposite is true; compression fittings are often chosen for their reusability and ease of disassembly."
+        }
+      ],
+      "hint": "Focus on the physical mechanism used to create the seal between the pipe and the fitting."
+    },
+    {
+      "question": "When filling a new water main prior to testing, what is the maximum recommended filling velocity to prevent air entrapment and surge pressures?",
+      "answerOptions": [
+        {
+          "text": "$1\\text{ foot/sec}$",
+          "isCorrect": true,
+          "rationale": "A slow velocity allows air to be effectively vented through hydrants or air valves as the water rises."
+        },
+        {
+          "text": "$3\\text{ feet/sec}$",
+          "isCorrect": false,
+          "rationale": "$3\\text{ fps}$ is the target velocity for flushing/scouring, which is too fast for the initial air-expelling fill phase."
+        },
+        {
+          "text": "$10\\text{ feet/sec}$",
+          "isCorrect": false,
+          "rationale": "This is the maximum safe limit for flushing to avoid water hammer; filling at this speed would trap massive amounts of air."
+        },
+        {
+          "text": "$0.25 \\times DN$ velocity",
+          "isCorrect": false,
+          "rationale": "This formula relates to the sizing of air valves, not the velocity of the water during the pipe-filling process."
+        }
+      ],
+      "hint": "Consider the 'slow and careful' instruction provided in the installation requirements for new mains."
+    },
+    {
+      "question": "What is the specific purpose of the 2-inch automatic flushing valves recommended for dead-ends and low-usage areas?",
+      "answerOptions": [
+        {
+          "text": "To improve disinfection residuals by discharging stale water",
+          "isCorrect": true,
+          "rationale": "Automated flushing at low-demand times (like 3:00 AM) ensures fresh water with adequate chlorine enters the dead-end."
+        },
+        {
+          "text": "To act as a primary air relief point for the network",
+          "isCorrect": false,
+          "rationale": "While they discharge water, their purpose isn't air management; dedicated air valves are used for that at high points."
+        },
+        {
+          "text": "To measure the flow rate for billing purposes",
+          "isCorrect": false,
+          "rationale": "These valves are not meters; they are battery-operated discharge timers used for water quality maintenance."
+        },
+        {
+          "text": "To provide emergency fire suppression flow",
+          "isCorrect": false,
+          "rationale": "A 2-inch valve is much too small for fire fighting, which requires high-volume hydrants."
+        }
+      ],
+      "hint": "Recall the timing (3:00 AM) and the goal regarding chlorine levels mentioned in the whitepaper."
+    },
+    {
+      "question": "What phenomenon is characterized by the formation and collapse of vapor bubbles that can cause erosion and pitting on valve components?",
+      "answerOptions": [
+        {
+          "text": "Cavitation",
+          "isCorrect": true,
+          "rationale": "Cavitation occurs due to rapid pressure and velocity changes, leading to physical damage and reduced control accuracy."
+        },
+        {
+          "text": "Tuberculation",
+          "isCorrect": false,
+          "rationale": "Tuberculation is the growth of rust mounds (corrosion) on pipe walls, not the mechanical collapse of vapor bubbles."
+        },
+        {
+          "text": "Water Hammer",
+          "isCorrect": false,
+          "rationale": "Water hammer is a pressure surge caused by sudden stops in flow, which is different from the continuous bubble collapse of cavitation."
+        },
+        {
+          "text": "Nitrification",
+          "isCorrect": false,
+          "rationale": "Nitrification is a biological/chemical process involving chloramines, not a mechanical erosive force."
+        }
+      ],
+      "hint": "The term sounds like the creation of small 'cavities' or pits in the metal."
+    },
+    {
+      "question": "According to the GWA SOP, which maintenance tool is used to determine if water is still leaking through a valve gate after it has been closed?",
+      "answerOptions": [
+        {
+          "text": "A listening stick",
+          "isCorrect": true,
+          "rationale": "Listening sticks (acoustic devices) allow operators to hear the sound of water movement or vibration indicating an incomplete seal."
+        },
+        {
+          "text": "A VITALS handheld controller",
+          "isCorrect": false,
+          "rationale": "VITALS is used for logging data such as GPS and torque, not for detecting flow through a closed gate."
+        },
+        {
+          "text": "A pressure gauge at the hydrant",
+          "isCorrect": false,
+          "rationale": "Static pressure might remain the same even with a small leak; acoustic detection is a more precise way to check for 'seating'."
+        },
+        {
+          "text": "A 9V battery tester",
+          "isCorrect": false,
+          "rationale": "This would only be relevant for automatic flushing valves, not for checking the physical seal of a manual gate valve."
+        }
+      ],
+      "hint": "This tool relies on the operator's sense of hearing to detect issues within the buried pipeline."
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "title": "Pipeline Quiz",
+  "questions": [
+    {
+      "question": "According to the AWWA standard for Ductile Iron and PVC pipe installation, what is the minimum duration required for a hydrostatic pressure test?",
+      "answerOptions": [
+        {
+          "text": "2 hours",
+          "isCorrect": true,
+          "rationale": "This time frame is the industry standard for ensuring that any slow leaks or joint defects have sufficient time to manifest under sustained pressure."
+        },
+        {
+          "text": "30 minutes",
+          "isCorrect": false,
+          "rationale": "While short intervals are used for initial stabilization, this duration is insufficient to meet regulatory quality assurance requirements for long-term integrity."
+        },
+        {
+          "text": "4 hours",
+          "isCorrect": false,
+          "rationale": "This longer period is typically only required if initial pressure drops are marginal or if specific viscoelastic materials like HDPE are being tested via certain methods."
+        },
+        {
+          "text": "12 hours",
+          "isCorrect": false,
+          "rationale": "This length of time is generally reserved for the preliminary stabilization or 'soaking' phase rather than the active pressure test itself."
+        }
+      ],
+      "hint": "Consider the standard timeframe specified for monitoring calibrated gauges in both AWWA C600 and C605."
+    },
+    {
+      "question": "When preparing a pipeline for testing, why must a section consisting of cement-mortar lined or concrete pipe be filled with water 24 hours in advance?",
+      "answerOptions": [
+        {
+          "text": "To allow for water absorption by the pipe lining",
+          "isCorrect": true,
+          "rationale": "Absorbent materials will take in water initially, which could be mistaken for a leak if the test begins before the material is fully saturated."
+        },
+        {
+          "text": "To increase the temperature of the pipe walls",
+          "isCorrect": false,
+          "rationale": "Temperature changes actually complicate testing by causing pressure fluctuations, so stabilization is the goal rather than a specific increase."
+        },
+        {
+          "text": "To prevent the pipe from floating in the trench",
+          "isCorrect": false,
+          "rationale": "Pipe buoyancy is managed through proper backfilling and dewatering of the trench, not by pre-filling the internal volume."
+        },
+        {
+          "text": "To chemically disinfect the interior surface",
+          "isCorrect": false,
+          "rationale": "Disinfection is a separate procedural step that typically occurs after or during final flushing, not as part of the structural pressure test preparation."
+        }
+      ],
+      "hint": "Think about how porous materials react when they first come into contact with a liquid."
+    },
+    {
+      "question": "During the filling of a new water main, what is the recommended maximum velocity of the water to prevent trapped air and surge pressures?",
+      "answerOptions": [
+        {
+          "text": "$1.0\\text{ ft/s}$",
+          "isCorrect": true,
+          "rationale": "A slow filling rate ensures that air is effectively pushed to high-point vents rather than being entrained as bubbles within the water column."
+        },
+        {
+          "text": "$3.0\\text{ ft/s}$",
+          "isCorrect": false,
+          "rationale": "This higher velocity is often used for scouring and flushing debris, but it is too fast for the initial air-purging phase."
+        },
+        {
+          "text": "$5.0\\text{ ft/s}$",
+          "isCorrect": false,
+          "rationale": "This is considered a scouring velocity used to remove biofilm and sediment, which can cause damaging pressure surges if used during filling."
+        },
+        {
+          "text": "$10.0\\text{ ft/s}$",
+          "isCorrect": false,
+          "rationale": "Velocities in this range are excessively high and can permanently damage the pipeline or its appurtenances."
+        }
+      ],
+      "hint": "The goal is a slow, controlled entry that allows air to escape through vents."
+    },
+    {
+      "question": "If a pipeline system has an operating pressure of $100\\text{ psi}$, what is the minimum hydrostatic test pressure required by standard AWWA specifications?",
+      "answerOptions": [
+        {
+          "text": "$150\\text{ psi}$",
+          "isCorrect": true,
+          "rationale": "Standard protocols require testing at $1.5 \\times$ the working pressure or a minimum floor of $150\\text{ psi}$."
+        },
+        {
+          "text": "$100\\text{ psi}$",
+          "isCorrect": false,
+          "rationale": "Testing at exactly the operating pressure does not provide a safety margin to reveal sub-critical flaws that might fail during future surges."
+        },
+        {
+          "text": "$125\\text{ psi}$",
+          "isCorrect": false,
+          "rationale": "While this is $1.25 \\times$ the operating pressure, it fails to meet the common minimum threshold of $150\\text{ psi}$ set by many districts."
+        },
+        {
+          "text": "$200\\text{ psi}$",
+          "isCorrect": false,
+          "rationale": "This would be double the operating pressure, which might exceed the design rating of certain valves or fittings unnecessarily."
+        }
+      ],
+      "hint": "Recall the formula $1.5 \\times$ working pressure and its associated minimum threshold."
+    },
+    {
+      "question": "Why does High-Density Polyethylene (HDPE) pipe often show a pressure decline during the initial phase of a hydrostatic test even if there are no leaks?",
+      "answerOptions": [
+        {
+          "text": "The material undergoes viscoelastic creep expansion",
+          "isCorrect": true,
+          "rationale": "As pressure is applied, the polymer chains align and the pipe diameter slightly increases, creating more volume and lowering the internal pressure."
+        },
+        {
+          "text": "The pipe joints are self-sealing",
+          "isCorrect": false,
+          "rationale": "While joints must be watertight, the drop in pressure is a characteristic of the pipe wall itself, not a function of joint seating."
+        },
+        {
+          "text": "Water is being absorbed into the plastic",
+          "isCorrect": false,
+          "rationale": "Unlike cement or concrete, HDPE is non-porous and does not absorb significant amounts of water."
+        },
+        {
+          "text": "The air in the line is being compressed",
+          "isCorrect": false,
+          "rationale": "Compressed air would resist a pressure drop; the decline is specifically due to the expansion of the pipe's physical boundaries."
+        }
+      ],
+      "hint": "Focus on the unique physical properties of flexible plastic materials under stress."
+    },
+    {
+      "question": "In the Modified Rebound Method for testing HDPE, what observation during Phase 3 indicates that the pipeline is leak-free?",
+      "answerOptions": [
+        {
+          "text": "The pressure rises or remains static",
+          "isCorrect": true,
+          "rationale": "Because the pipe was previously stretched, lowering the pressure slightly allows the pipe to contract, which should compress the water and cause a 'rebound' in pressure."
+        },
+        {
+          "text": "The pressure drops by at least $10\\%$",
+          "isCorrect": false,
+          "rationale": "A continuous drop in pressure during this final phase is the primary indicator of a physical leak in the system."
+        },
+        {
+          "text": "The water temperature increases significantly",
+          "isCorrect": false,
+          "rationale": "Temperature changes are a factor to control for, but they are not the criteria used to judge the success of the rebound test."
+        },
+        {
+          "text": "The makeup water volume exceeds the air allowance",
+          "isCorrect": false,
+          "rationale": "Exceeding the air allowance in Phase 2 is a reason to abort the test and vent more air, not a sign of a successful pressure test."
+        }
+      ],
+      "hint": "Consider the elastic 'memory' of the material after it has been pressurized and then slightly relieved."
+    },
+    {
+      "question": "Where should the test pump and pressure gauge be connected to the pipeline to ensure the most accurate recording of the maximum test pressure?",
+      "answerOptions": [
+        {
+          "text": "The lowest point in the test section",
+          "isCorrect": true,
+          "rationale": "This location accounts for the additional head pressure provided by the weight of the water column in the rest of the pipe."
+        },
+        {
+          "text": "The highest point in the test section",
+          "isCorrect": false,
+          "rationale": "Gauges at the high point will read the lowest pressure in the system, which may not satisfy the requirement to test the system at its maximum stress point."
+        },
+        {
+          "text": "Directly at the source water connection",
+          "isCorrect": false,
+          "rationale": "The source connection may be far from the actual test section and is typically isolated from the test via cross-connection controls."
+        },
+        {
+          "text": "At every hydrant lead simultaneously",
+          "isCorrect": false,
+          "rationale": "While multiple gauges can be used for cross-checking, the primary measurement for the 'test pressure' is taken at the point of highest hydrostatic head."
+        }
+      ],
+      "hint": "Think about how gravity affects the pressure reading in a water-filled pipe."
+    },
+    {
+      "question": "According to ECWA specifications, what is the maximum allowable increment marking for a pressure gauge used during a hydrostatic test?",
+      "answerOptions": [
+        {
+          "text": "$2\\text{ psi}$",
+          "isCorrect": true,
+          "rationale": "Fine increments are necessary to allow the Engineer to accurately distinguish small changes, such as the maximum allowable $5\\text{ psi}$ drop."
+        },
+        {
+          "text": "$5\\text{ psi}$",
+          "isCorrect": false,
+          "rationale": "If the total allowable drop is $5\\text{ psi}$, a gauge marked in $5\\text{ psi}$ increments would be too coarse to read precise intermediate results."
+        },
+        {
+          "text": "$10\\text{ psi}$",
+          "isCorrect": false,
+          "rationale": "Large increments prevent the detection of stabilization or minor leaks, leading to unreliable test data."
+        },
+        {
+          "text": "$1\\text{ bar}$",
+          "isCorrect": false,
+          "rationale": "$1\\text{ bar}$ is approximately $14.5\\text{ psi}$, which is far too large an increment for sensitive leakage detection in standard domestic mains."
+        }
+      ],
+      "hint": "The increments must be small enough to accurately measure a total allowable fluctuation of $5\\text{ psi}$."
+    },
+    {
+      "question": "What is the primary purpose of performing a 'leakage test' concurrently with the hydrostatic pressure test?",
+      "answerOptions": [
+        {
+          "text": "To measure the volume of makeup water needed to maintain pressure",
+          "isCorrect": true,
+          "rationale": "The amount of water required to return the system to the test pressure represents the total loss through joints, gaskets, or small defects."
+        },
+        {
+          "text": "To verify the chlorine concentration in the pipe",
+          "isCorrect": false,
+          "rationale": "Chlorine residual testing is part of the disinfection process, which is distinct from the mechanical integrity verified by the leakage test."
+        },
+        {
+          "text": "To ensure all air has been dissolved into the water",
+          "isCorrect": false,
+          "rationale": "Air should be removed via venting prior to the test; its presence during the leakage test actually produces erroneous results."
+        },
+        {
+          "text": "To check for external contamination of the trench",
+          "isCorrect": false,
+          "rationale": "The leakage test is internal to the pipe; trench safety and contamination are managed through dewatering and proper backfilling."
+        }
+      ],
+      "hint": "Consider what is physically measured when the pressure gauge shows a slight drop."
+    },
+    {
+      "question": "Prior to testing, which of the following must be done to ensure concrete thrust blocks do not fail under test pressure?",
+      "answerOptions": [
+        {
+          "text": "Allow the concrete to cure for at least 5 to 7 days",
+          "isCorrect": true,
+          "rationale": "Concrete requires time to reach its design strength to resist the axial thrust forces generated when the pipe is pressurized."
+        },
+        {
+          "text": "Keep the trench completely empty of water",
+          "isCorrect": false,
+          "rationale": "While dewatering is important for visibility and safety, it does not affect the structural curing or strength of the thrust block itself."
+        },
+        {
+          "text": "Install temporary foam pigs at every bend",
+          "isCorrect": false,
+          "rationale": "Pigs are used for air removal and cleaning, but they provide no structural support for fittings against internal pressure."
+        },
+        {
+          "text": "Apply a secondary layer of asphalt over the blocks",
+          "isCorrect": false,
+          "rationale": "Asphalt provides no structural reinforcement for thrust resistance and is typically a surface restoration material."
+        }
+      ],
+      "hint": "Think about the necessary timeframe for structural materials to reach their required load-bearing capacity."
+    },
+    {
+      "question": "In the AWWA leakage formula $L = \\frac{SD\\sqrt{P}}{148,000}$, what does the variable $D$ represent?",
+      "answerOptions": [
+        {
+          "text": "Nominal pipe diameter in inches",
+          "isCorrect": true,
+          "rationale": "Leakage is proportional to the diameter of the pipe, as larger pipes have larger joint perimeters where leaks can occur."
+        },
+        {
+          "text": "Depth of the trench in feet",
+          "isCorrect": false,
+          "rationale": "Trench depth does not factor into the calculation for allowable internal water loss."
+        },
+        {
+          "text": "Density of the water",
+          "isCorrect": false,
+          "rationale": "The formula assumes the use of potable water at standard density and does not require a variable for it."
+        },
+        {
+          "text": "Duration of the test in hours",
+          "isCorrect": false,
+          "rationale": "The formula calculates a rate per hour ($gph$), so duration is the time over which the result is applied, not a variable within the rate formula itself."
+        }
+      ],
+      "hint": "This variable accounts for the size of the pipeline being tested."
+    },
+    {
+      "question": "A contractor finds that a pressure test fails because trapped air is compressing in the line. Where is the most logical place to check for and release this air?",
+      "answerOptions": [
+        {
+          "text": "Corporation cocks at the highest points of the section",
+          "isCorrect": true,
+          "rationale": "Air is lighter than water and naturally migrates to high-elevation points in the pipeline profile."
+        },
+        {
+          "text": "Drain ports at the lowest points of the section",
+          "isCorrect": false,
+          "rationale": "Low-point ports are used for draining water, not for releasing the air pockets that collect at the top of the pipe."
+        },
+        {
+          "text": "The test pump inlet valve",
+          "isCorrect": false,
+          "rationale": "While the pump must be purged of air, the majority of trapped air will be located in the main pipeline's high spots."
+        },
+        {
+          "text": "The center of the thrust blocks",
+          "isCorrect": false,
+          "rationale": "Thrust blocks are external concrete supports and have no interaction with the internal air pockets of the pipeline."
+        }
+      ],
+      "hint": "Air in a water-filled system always seeks the path of least resistance toward the sky."
+    },
+    {
+      "question": "What is the consequence if the calculated 'Air Volume Assessment' ($\\Delta V$) exceeds the maximum allowable limit ($\\Delta V_{max}$) during an HDPE test?",
+      "answerOptions": [
+        {
+          "text": "The test must be aborted to vent additional air",
+          "isCorrect": true,
+          "rationale": "Excessive air is highly compressible and will distort the results of the rebound test, potentially masking a real leak."
+        },
+        {
+          "text": "The pipeline is immediately certified as leaking",
+          "isCorrect": false,
+          "rationale": "A high air volume indicates a procedural error in filling, not necessarily a structural failure of the pipe."
+        },
+        {
+          "text": "The test pressure must be doubled to compensate",
+          "isCorrect": false,
+          "rationale": "Increasing pressure would only further compress the air and could lead to a dangerous rupture."
+        },
+        {
+          "text": "The hold duration must be reduced to 30 minutes",
+          "isCorrect": false,
+          "rationale": "Test durations should never be reduced when the integrity of the test data is in question."
+        }
+      ],
+      "hint": "Consider how the compressibility of air might affect the accuracy of a pressure-based integrity test."
+    },
+    {
+      "question": "Scenario: A 2,000-foot section of pipe is being tested. The starting pressure is $150\\text{ psi}$. After 2 hours, the pressure is $143\\text{ psi}$. What is the next step for a standard ECWA test?",
+      "answerOptions": [
+        {
+          "text": "The test fails and the contractor must locate the leak",
+          "isCorrect": true,
+          "rationale": "A drop of $7\\text{ psi}$ exceeds the maximum allowable fluctuation of $5\\text{ psi}$ for a standard 2-hour test period."
+        },
+        {
+          "text": "The test passes because the drop is less than $10\\text{ psi}$",
+          "isCorrect": false,
+          "rationale": "$10\\text{ psi}$ is too high a threshold for most municipal standards, which typically cap the drop at $5\\text{ psi}$."
+        },
+        {
+          "text": "Continue the test for another 2 hours without repairs",
+          "isCorrect": false,
+          "rationale": "While extension is sometimes allowed for $3\\text{--}5\\text{ psi}$ drops, a $7\\text{ psi}$ drop is an automatic failure requiring investigation."
+        },
+        {
+          "text": "Immediately connect the line to the active distribution system",
+          "isCorrect": false,
+          "rationale": "Lines must never be connected until a successful pressure test and disinfection have been confirmed."
+        }
+      ],
+      "hint": "Compare the $7\\text{ psi}$ drop to the standard $5\\text{ psi}$ limit."
+    },
+    {
+      "question": "True or False: The pressure maintained at the test pump should be adjusted to account for the difference in elevation between the pump and the lowest point of the pipe section.",
+      "answerOptions": [
+        {
+          "text": "True",
+          "isCorrect": true,
+          "rationale": "If the pump is at a different elevation than the lowest point (where the test pressure is specified), the pump gauge must be adjusted to ensure the pipe actually reaches the required pressure."
+        },
+        {
+          "text": "False",
+          "isCorrect": false,
+          "rationale": "Ignoring elevation differences would lead to under-pressurizing low points or over-pressurizing high points, violating the test plan."
+        }
+      ],
+      "hint": "Think about the vertical distance and how it adds or subtracts from the gauge reading."
+    }
+  ]
+}

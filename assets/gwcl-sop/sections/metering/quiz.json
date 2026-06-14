@@ -1,0 +1,395 @@
+{
+  "title": "Water Meter Quiz",
+  "questions": [
+    {
+      "question": "According to international best practices for mechanical water meters, what is the standard minimum straight run of unobstructed pipe required upstream and downstream of the meter?",
+      "answerOptions": [
+        {
+          "text": "$10D$ upstream and $5D$ downstream",
+          "isCorrect": true,
+          "rationale": "This standard configuration ensures that hydraulic turbulence from fittings is minimized, allowing for a stabilized velocity profile as water enters the meter."
+        },
+        {
+          "text": "$5D$ upstream and $10D$ downstream",
+          "isCorrect": false,
+          "rationale": "The requirement is typically stricter on the inlet side because upstream turbulence has a greater impact on measurement accuracy than downstream flow."
+        },
+        {
+          "text": "$15D$ upstream and $10D$ downstream",
+          "isCorrect": false,
+          "rationale": "While longer runs are always better, this specific ratio is not the standard minimum unless a strainer is completely omitted in sediment-heavy lines."
+        },
+        {
+          "text": "$3D$ upstream and $3D$ downstream",
+          "isCorrect": false,
+          "rationale": "This length is generally insufficient to eliminate the velocity profile distortions caused by elbows or valves."
+        }
+      ],
+      "hint": "Consider the ratio of pipe diameters ($D$) needed to stabilize flow before and after the measurement device."
+    },
+    {
+      "question": "When installing an electromagnetic water meter, why is it recommended to avoid the highest point in a pipe system?",
+      "answerOptions": [
+        {
+          "text": "To prevent air bubbles from collecting and impacting electrode measurement",
+          "isCorrect": true,
+          "rationale": "Air bubbles tend to migrate to high points, and their presence at the electrodes can cause measurement errors or signal loss."
+        },
+        {
+          "text": "To reduce the risk of sediment and sludge covering the electrodes",
+          "isCorrect": false,
+          "rationale": "Sediment typically settles at low points or along the bottom of horizontal pipes, rather than at the highest point."
+        },
+        {
+          "text": "To ensure the meter is grounded to metal pipes correctly",
+          "isCorrect": false,
+          "rationale": "Grounding is independent of the pipe elevation and depends on the connection of straps or rings to the sensor body."
+        },
+        {
+          "text": "To maintain a wetted perimeter of exactly $0.5$",
+          "isCorrect": false,
+          "rationale": "Optimal meter accuracy requires a wetted perimeter of $1$, meaning the pipe must be completely full, which is harder to guarantee at high points."
+        }
+      ],
+      "hint": "Think about what tends to gather at the crest of a pressurized water system and how it might affect an electrical sensor."
+    },
+    {
+      "question": "If a strainer is not installed ahead of a meter on a line known to carry sediments, how should the upstream straight pipe requirement be adjusted?",
+      "answerOptions": [
+        {
+          "text": "Increase the upstream requirement to $15D$",
+          "isCorrect": true,
+          "rationale": "In the absence of a strainer to break up turbulence and manage debris, a longer straight run is necessary to ensure flow stability."
+        },
+        {
+          "text": "Decrease the upstream requirement to $5D$",
+          "isCorrect": false,
+          "rationale": "Reducing the straight run would increase measurement error by allowing more turbulence to reach the meter."
+        },
+        {
+          "text": "Keep the requirement at $10D$ but double the downstream run",
+          "isCorrect": false,
+          "rationale": "Downstream adjustments do not compensate for the hydraulic instability entering the meter from the inlet side."
+        },
+        {
+          "text": "Install an air relief valve exactly $2D$ upstream instead",
+          "isCorrect": false,
+          "rationale": "Air relief valves do not replace the need for straight pipe runs and could actually introduce more turbulence if placed too close."
+        }
+      ],
+      "hint": "Absence of protective fittings typically necessitates a more conservative approach to hydraulic stabilization lengths."
+    },
+    {
+      "question": "In the GWCL Standard Operating Procedures, what is the recommended installation height for a water meter above ground level to prevent it from being buried?",
+      "answerOptions": [
+        {
+          "text": "At least $100\\text{ mm}$",
+          "isCorrect": true,
+          "rationale": "Maintaining this minimum height ensures the meter remains visible and accessible for reading and maintenance while avoiding soil accumulation."
+        },
+        {
+          "text": "Exactly $500\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "While a higher installation is possible, $100\\text{ mm}$ is the specific minimum threshold mentioned to avoid burial."
+        },
+        {
+          "text": "At least $18\\text{ inches}$",
+          "isCorrect": false,
+          "rationale": "This measurement is more commonly associated with the depth requirements for underground service lines rather than above-ground height."
+        },
+        {
+          "text": "Between $200\\text{ mm}$ and $300\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "This range is not specified as a requirement; the standard focuses on a single minimum baseline to ensure the device is not covered by earth."
+        }
+      ],
+      "hint": "This value is given in millimeters as a baseline to ensure the meter doesn't disappear under accumulating debris or dirt."
+    },
+    {
+      "question": "When sizing a meter for a new service connection, what is the standard 'scaling rule' used to maintain pressure gradients?",
+      "answerOptions": [
+        {
+          "text": "The meter must be at least one standard size smaller than the service lateral",
+          "isCorrect": true,
+          "rationale": "This rule prevents bottlenecking and ensures that the meter operates within a range that maintains proper system pressure."
+        },
+        {
+          "text": "The meter must be the exact same size as the main it taps into",
+          "isCorrect": false,
+          "rationale": "Tapping a main with an identical-sized meter would cause significant hydraulic interference and pressure drops in the distribution network."
+        },
+        {
+          "text": "The service lateral must be at least two sizes smaller than the meter",
+          "isCorrect": false,
+          "rationale": "The lateral must be at least the same size as or larger than the meter to prevent excessive friction losses."
+        },
+        {
+          "text": "The meter must be $1.5$ times the diameter of the service lateral",
+          "isCorrect": false,
+          "rationale": "Meters are generally sized down from the pipe size, not up, to ensure they can accurately capture low flow rates."
+        }
+      ],
+      "hint": "Consider the relationship between the diameters of the main, the lateral, and the final measurement device."
+    },
+    {
+      "question": "What is the primary function of a bypass meter installed on a fire service detector check valve assembly (DCVA)?",
+      "answerOptions": [
+        {
+          "text": "To detect unauthorized domestic water use through the fire line",
+          "isCorrect": true,
+          "rationale": "Since fire lines are not normally metered for high flows to avoid discouraging sprinkler use, a small bypass meter is used to catch low-flow domestic draw."
+        },
+        {
+          "text": "To measure the high-volume fire flow during an emergency",
+          "isCorrect": false,
+          "rationale": "Standard bypass meters are too small for high-volume fire flows and are intended only for detecting small, continuous usage."
+        },
+        {
+          "text": "To regulate the pressure of the water entering the building's sprinklers",
+          "isCorrect": false,
+          "rationale": "Pressure regulation is handled by PRVs, whereas the bypass meter's role is strictly for volume detection and monitoring."
+        },
+        {
+          "text": "To provide a backup source of water if the domestic meter fails",
+          "isCorrect": false,
+          "rationale": "Fire and domestic lines are independent connections; one is not designed to serve as a backup for the other's meter."
+        }
+      ],
+      "hint": "These meters are not intended for emergency flow, but rather for monitoring the line when it should be inactive."
+    },
+    {
+      "question": "For a 'Mechanical Meter Installation (DN50 and Above)', what specific component is required immediately upstream of the $5D$ spacer?",
+      "answerOptions": [
+        {
+          "text": "Strainer",
+          "isCorrect": true,
+          "rationale": "A strainer protects the mechanical turbine or piston components from damage by debris, which is critical for larger, expensive meters."
+        },
+        {
+          "text": "Pressure Reducing Valve",
+          "isCorrect": false,
+          "rationale": "PRVs should be located at least $5D$ downstream of a meter, not immediately upstream, to avoid creating measurement-distorting turbulence."
+        },
+        {
+          "text": "Air Relief Valve",
+          "isCorrect": false,
+          "rationale": "While air valves are used in the system, they are not part of the standard sequential stack specifically defined for DN50 mechanical meter spacers."
+        },
+        {
+          "text": "Non-return valve",
+          "isCorrect": false,
+          "rationale": "Non-return valves are typically placed on the downstream side (after the meter) to prevent backflow."
+        }
+      ],
+      "hint": "This component is essential for protecting the moving parts of large mechanical meters from physical debris."
+    },
+    {
+      "question": "When installing an electromagnetic meter on a plastic or lined metal pipe, what additional equipment is required for proper operation?",
+      "answerOptions": [
+        {
+          "text": "Grounding rings at both ends",
+          "isCorrect": true,
+          "rationale": "Since plastic is non-conductive, grounding rings are necessary to provide an electrical path that protects the flow signal from stray noise."
+        },
+        {
+          "text": "Bonding straps pre-mounted to the pipe",
+          "isCorrect": false,
+          "rationale": "Bonding straps are used specifically for metal pipes where the pipe itself can be used for the ground path."
+        },
+        {
+          "text": "A steel swanneck reducer",
+          "isCorrect": false,
+          "rationale": "A reducer might be used for sizing, but it does not address the electrical requirements of an electromagnetic sensor in a non-conductive pipe."
+        },
+        {
+          "text": "An upstream air relief valve",
+          "isCorrect": false,
+          "rationale": "Air relief is a hydraulic requirement, but electromagnetic meters specifically require electrical stabilization through grounding."
+        }
+      ],
+      "hint": "Think about the electrical conductivity of the pipe material and how it relates to the meter's need for a noise-free measuring area."
+    },
+    {
+      "question": "According to the Santa Cruz County guidelines, what should be placed at the bottom of an outdoor meter pit to assist with drainage?",
+      "answerOptions": [
+        {
+          "text": "$6$ to $12\\text{ inches}$ of gravel",
+          "isCorrect": true,
+          "rationale": "Gravel facilitates drainage and prevents the meter and its register from becoming submerged in standing water."
+        },
+        {
+          "text": "A $400\\text{ mm}$ thick concrete slab",
+          "isCorrect": false,
+          "rationale": "A solid concrete slab without drainage holes would actually encourage standing water rather than facilitate drainage."
+        },
+        {
+          "text": "A waterproof insertion rubber sheet",
+          "isCorrect": false,
+          "rationale": "Insertion rubber is used for gaskets and sealing joints, not for providing bulk drainage at the base of a vault."
+        },
+        {
+          "text": "Fine sand and topsoil",
+          "isCorrect": false,
+          "rationale": "Sand and soil can wash into the meter components or the drain, leading to clogging and potential burial of the meter."
+        }
+      ],
+      "hint": "The material must be porous enough to allow water to seep away from the meter assembly."
+    },
+    {
+      "question": "Which sizing method involves converting plumbing fixtures into units that are then translated to a flow rate via Hunter's Curve?",
+      "answerOptions": [
+        {
+          "text": "Water Supply Fixture Unit (WSFU) Method",
+          "isCorrect": true,
+          "rationale": "This common method assigns values to each fixture type to estimate peak demand for accurate meter selection."
+        },
+        {
+          "text": "Direct Demand Estimation",
+          "isCorrect": false,
+          "rationale": "This method relies on occupancy and specific usage patterns (like cooling towers) rather than individual fixture unit counts."
+        },
+        {
+          "text": "Full Pipe Velocity Scaling",
+          "isCorrect": false,
+          "rationale": "This refers to flushing procedures (like keeping flow under $1\\text{ ft/s}$ during filling) rather than meter sizing for commercial buildings."
+        },
+        {
+          "text": "Nominal Diameter Ratioing",
+          "isCorrect": false,
+          "rationale": "This is a rule of thumb for physical connection sizes, not a calculated methodology for determining peak GPM demand."
+        }
+      ],
+      "hint": "This method relies on standardized tables found in the Uniform or International Plumbing Codes."
+    },
+    {
+      "question": "In a 'Mechanical Meter Installation (Below DN50)', what is the purpose of the swanneck component?",
+      "answerOptions": [
+        {
+          "text": "To elevate the meter assembly and facilitate connection to the service line",
+          "isCorrect": true,
+          "rationale": "The swanneck allows the meter to be positioned correctly relative to the stopcock and the customer's internal plumbing."
+        },
+        {
+          "text": "To serve as a $10D$ upstream straight run",
+          "isCorrect": false,
+          "rationale": "A swanneck includes bends, which create turbulence; it does not function as a straight pipe run."
+        },
+        {
+          "text": "To ground the meter to the plastic service pipe",
+          "isCorrect": false,
+          "rationale": "Grounding is an electrical requirement for electromagnetic meters, whereas mechanical meters below DN50 use the swanneck for hydraulic routing."
+        },
+        {
+          "text": "To house the upstream strainer",
+          "isCorrect": false,
+          "rationale": "The strainer is a separate fitting installed in the line, not a component housed within the swanneck itself."
+        }
+      ],
+      "hint": "Focus on the physical geometry of the piping and how it connects various parts of the service assembly."
+    },
+    {
+      "question": "What is the recommended range for the vertical distance between the face of a meter and the vault lid in an outdoor pit?",
+      "answerOptions": [
+        {
+          "text": "$18$ to $24\\text{ inches}$",
+          "isCorrect": true,
+          "rationale": "This depth protects the meter from frost while ensuring it remains shallow enough for easy reading and maintenance."
+        },
+        {
+          "text": "$10$ to $15\\text{ pipe diameters}$",
+          "isCorrect": false,
+          "rationale": "This ratio refers to the horizontal straight pipe length required for flow stabilization, not vertical depth in a vault."
+        },
+        {
+          "text": "$1200\\text{ mm}$ minimum",
+          "isCorrect": false,
+          "rationale": "This is the recommended horizontal chamber size for access, not the vertical depth to the meter face."
+        },
+        {
+          "text": "$3$ to $5\\text{ feet}$",
+          "isCorrect": false,
+          "rationale": "Depths greater than $2$ feet may make reading difficult and increase the risk of the vault being classified as a confined space."
+        }
+      ],
+      "hint": "This depth balances protection from ambient weather conditions with manual accessibility."
+    },
+    {
+      "question": "When applying gaskets to an electromagnetic meter, what is the maximum recommended thickness to ensure a proper seal without damaging the sensor?",
+      "answerOptions": [
+        {
+          "text": "$6\\text{ mm}$",
+          "isCorrect": true,
+          "rationale": "The guidelines specify a thickness range of $1$ to $6\\text{ mm}$ depending on gaps and tolerances to ensure a smooth, leak-free connection."
+        },
+        {
+          "text": "$1\\text{ inch}$",
+          "isCorrect": false,
+          "rationale": "An inch-thick gasket is excessively large and would likely cause alignment issues or prevent a proper seal at the flange."
+        },
+        {
+          "text": "$10D$",
+          "isCorrect": false,
+          "rationale": "This is a notation for pipe diameter used for straight runs, not a measurement for gasket thickness."
+        },
+        {
+          "text": "$0.5\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "This is below the minimum recommended thickness of $1\\text{ mm}$ and might not sufficiently account for flange surface irregularities."
+        }
+      ],
+      "hint": "The allowable range is between $1\\text{ mm}$ and this value, depending on the gap being bridged."
+    },
+    {
+      "question": "What is the consequence of 'oversizing' a water meter for a commercial building?",
+      "answerOptions": [
+        {
+          "text": "The meter will fail to accurately register low-flow periods and leaks",
+          "isCorrect": true,
+          "rationale": "Large meters have higher minimum flow thresholds; flows below these thresholds (like minor leaks) are not captured by the register."
+        },
+        {
+          "text": "The building will experience significant pressure drops at peak demand",
+          "isCorrect": false,
+          "rationale": "Oversizing reduces pressure drop; it is undersizing that leads to flow restrictions and pressure loss."
+        },
+        {
+          "text": "The water district will be unable to install a backflow preventer",
+          "isCorrect": false,
+          "rationale": "Backflow preventer installation is independent of meter sizing, though the devices themselves must be sized for the flow."
+        },
+        {
+          "text": "The meter will require maintenance every $10$ years instead of $5$",
+          "isCorrect": false,
+          "rationale": "Testing frequency is typically determined by meter size and type, but the primary technical drawback of oversizing is accuracy, not maintenance schedule."
+        }
+      ],
+      "hint": "Think about the meter's ability to 'pick up' small amounts of movement when the device is designed for high capacity."
+    },
+    {
+      "question": "According to GWCL procedures, if a pipe size is $50\\text{ mm}$ ($2\\text{ inches}$), what size meter should be installed?",
+      "answerOptions": [
+        {
+          "text": "$40\\text{ mm}$",
+          "isCorrect": true,
+          "rationale": "The procedural table indicates that the meter size should be one step smaller than the pipe size for this diameter."
+        },
+        {
+          "text": "$50\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "The standards explicitly suggest sizing down to ensure the meter operates within its most accurate range for the expected flow."
+        },
+        {
+          "text": "$32\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "This is two sizes smaller than the pipe; the standard recommendation is to drop only one nominal size."
+        },
+        {
+          "text": "$75\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "Installing a meter larger than the pipe would result in poor accuracy at low flows and is contrary to sizing guidelines."
+        }
+      ],
+      "hint": "The guidelines recommend selecting a meter diameter slightly smaller than the pipe diameter."
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "title": "Procurement Quiz",
+  "questions": [
+    {
+      "question": "According to Section 34 of Act 663, what is the default method a procurement entity must use for the procurement of goods, works, and services?",
+      "answerOptions": [
+        {
+          "text": "Competitive Tendering",
+          "isCorrect": true,
+          "rationale": "The Act mandates this method as the standard procedure unless specific conditions for alternative methods are satisfied."
+        },
+        {
+          "text": "Restricted Tendering",
+          "isCorrect": false,
+          "rationale": "While a valid method, it requires specific conditions like limited suppliers and prior Board approval, making it an exception rather than the default."
+        },
+        {
+          "text": "Single-source Procurement",
+          "isCorrect": false,
+          "rationale": "This is an exceptional method used only in specific circumstances like urgency or exclusivity, and it requires Board approval."
+        },
+        {
+          "text": "Request for Quotations",
+          "isCorrect": false,
+          "rationale": "This method is limited to readily available goods below certain value thresholds and is not the primary default for all procurement."
+        }
+      ],
+      "hint": "Consider the primary method intended to foster maximum competition and transparency."
+    },
+    {
+      "question": "Which condition must be met for a procurement entity to legally engage in Restricted Tendering under Section 38?",
+      "answerOptions": [
+        {
+          "text": "The goods are available only from a limited number of suppliers.",
+          "isCorrect": true,
+          "rationale": "Restricted tendering is permitted when the specific nature of the requirement limits the pool of capable contractors or when evaluating a large pool is inefficient."
+        },
+        {
+          "text": "There is a catastrophic event requiring immediate action.",
+          "isCorrect": false,
+          "rationale": "Catastrophic events typically justify single-source procurement rather than the restricted tendering process."
+        },
+        {
+          "text": "The procurement involves research or experimental study.",
+          "isCorrect": false,
+          "rationale": "Research and development are specific grounds for two-stage tendering or single-source procurement."
+        },
+        {
+          "text": "The entity wants to support a specific domestic policy.",
+          "isCorrect": false,
+          "rationale": "Supporting specific policies often relates to single-source procurement or margin of preference in competitive bidding."
+        }
+      ],
+      "hint": "Think about situations where the number of available market participants is naturally constrained."
+    },
+    {
+      "question": "In International Competitive Tendering (ICT), what is the minimum period allowed for the submission of tenders to ensure sufficient time for foreign candidates?",
+      "answerOptions": [
+        {
+          "text": "Six weeks",
+          "isCorrect": true,
+          "rationale": "Section 45(2)(c) specifies this timeframe to accommodate the logistical needs of international bidders to prepare and submit their tenders."
+        },
+        {
+          "text": "Two weeks",
+          "isCorrect": false,
+          "rationale": "This is the minimum period often associated with domestic procedures, but it is insufficient for the requirements of international competition."
+        },
+        {
+          "text": "Four weeks",
+          "isCorrect": false,
+          "rationale": "While longer than domestic minimums, it falls short of the specific six-week legal requirement for ICT."
+        },
+        {
+          "text": "Three months",
+          "isCorrect": false,
+          "rationale": "Although a generous timeframe, the Act specifies a minimum of six weeks, not three months."
+        }
+      ],
+      "hint": "Consider the time necessary for an invitation to reach a global audience and allow for complex proposal preparation."
+    },
+    {
+      "question": "During the first stage of Two-stage Tendering, what is a key requirement regarding the submission of tenders?",
+      "answerOptions": [
+        {
+          "text": "Tenders must contain proposals without a tender price.",
+          "isCorrect": true,
+          "rationale": "The first stage focuses on technical solutions and specifications, allowing the entity to refine its needs before price is considered."
+        },
+        {
+          "text": "Tenders must include a fixed price quotation.",
+          "isCorrect": false,
+          "rationale": "Pricing is only requested in the second stage once the final technical specifications have been established."
+        },
+        {
+          "text": "Tenders must be accompanied by a performance bond.",
+          "isCorrect": false,
+          "rationale": "Performance bonds are typically required upon contract award, not during the initial technical exploration stage."
+        },
+        {
+          "text": "Tenders must be submitted in the local currency only.",
+          "isCorrect": false,
+          "rationale": "Currency requirements are more relevant to the final bidding stage and the type of competitive tender being used."
+        }
+      ],
+      "hint": "This stage is used when an entity cannot initially formulate detailed technical specifications."
+    },
+    {
+      "question": "Under what circumstance is a procurement entity permitted to engage in Single-source Procurement related to 'standardization'?",
+      "answerOptions": [
+        {
+          "text": "When there is a need for compatibility with existing goods or services.",
+          "isCorrect": true,
+          "rationale": "Section 40(1)(d) allows for single-sourcing to ensure new procurement is compatible with the effectiveness of previous equipment or technology."
+        },
+        {
+          "text": "When the original supplier offers a discount of at least $10\\%$.",
+          "isCorrect": false,
+          "rationale": "The Act prioritizes technical compatibility and effectiveness over simple percentage-based discounts for single-source justification."
+        },
+        {
+          "text": "When the procurement entity is dissatisfied with previous competitive bids.",
+          "isCorrect": false,
+          "rationale": "Dissatisfaction with bids might lead to re-tendering, but standardization refers specifically to the technical harmony of assets."
+        },
+        {
+          "text": "When the value of the new procurement is higher than the original.",
+          "isCorrect": false,
+          "rationale": "Standardization is actually easier to justify when the proposed procurement is limited in size relative to the original."
+        }
+      ],
+      "hint": "Focus on the technical relationship between new purchases and the equipment already in use."
+    },
+    {
+      "question": "For a Request for Quotations (RFQ) to be valid, what is the minimum number of different sources the procurement entity must request quotations from?",
+      "answerOptions": [
+        {
+          "text": "Three",
+          "isCorrect": true,
+          "rationale": "Section 43(1) mandates requesting from at least three different sources to ensure a baseline level of competition."
+        },
+        {
+          "text": "Two",
+          "isCorrect": false,
+          "rationale": "A minimum of three is required by law to ensure the process remains competitive and transparent."
+        },
+        {
+          "text": "Five",
+          "isCorrect": false,
+          "rationale": "While more sources can be invited, the statutory minimum required to proceed is three."
+        },
+        {
+          "text": "One",
+          "isCorrect": false,
+          "rationale": "Inviting only one source would constitute single-source procurement, which follows a different set of approval rules."
+        }
+      ],
+      "hint": "Think of the smallest odd number greater than one used to ensure comparative pricing."
+    },
+    {
+      "question": "A procurement entity needs to procure repetitive or common services and wishes to save time and costs. According to the Amendment Act 914, which method is specifically introduced for this purpose?",
+      "answerOptions": [
+        {
+          "text": "Framework Contracting",
+          "isCorrect": true,
+          "rationale": "Section 34A allows for framework agreements to streamline the procurement of common-use items or services over a period."
+        },
+        {
+          "text": "Two-stage Tendering",
+          "isCorrect": false,
+          "rationale": "This method is used for complex or technologically advancing goods, not necessarily for repetitive, common services."
+        },
+        {
+          "text": "Restricted Tendering",
+          "isCorrect": false,
+          "rationale": "Restricted tendering limits the number of bidders but does not specifically address the repetitive nature of procurement like a framework does."
+        },
+        {
+          "text": "Direct Selection",
+          "isCorrect": false,
+          "rationale": "Direct selection is an alternative term for single-source and is reserved for exceptional cases, not standard repetitive needs."
+        }
+      ],
+      "hint": "Look for a term that suggests a structured, multi-transaction arrangement."
+    },
+    {
+      "question": "Under Section 40(2), if an entity uses single-source procurement to promote a specific socio-economic policy, what transparency measure is required?",
+      "answerOptions": [
+        {
+          "text": "Public notice and time for comment",
+          "isCorrect": true,
+          "rationale": "This allows stakeholders to provide feedback or challenge the exclusivity if another supplier can promote the same policy."
+        },
+        {
+          "text": "Approval from the Minister of Justice",
+          "isCorrect": false,
+          "rationale": "While the Minister of Finance and the PPA Board are involved in procurement oversight, the Minister of Justice is not the primary approving authority for these methods."
+        },
+        {
+          "text": "A mandatory 30-day waiting period",
+          "isCorrect": false,
+          "rationale": "The Regulations specify a shorter period of seven days for comments following the publication in the Bulletin."
+        },
+        {
+          "text": "Submission of the supplier's tax records to Parliament",
+          "isCorrect": false,
+          "rationale": "The Act requires standard qualifications, but socio-economic policy promotion focuses on public notice rather than Parliamentary tax review."
+        }
+      ],
+      "hint": "Consider how the public is informed and given a chance to weigh in on non-competitive decisions."
+    },
+    {
+      "question": "A procurement entity finds that the lowest evaluated responsive tender exceeds its budget by a substantial margin. What is the entity permitted to do under Section 63?",
+      "answerOptions": [
+        {
+          "text": "Negotiate with the lowest evaluated tenderer to obtain a satisfactory contract.",
+          "isCorrect": true,
+          "rationale": "This is a specific exception to the general prohibition on negotiations, subject to approval by the Tender Review Board."
+        },
+        {
+          "text": "Automatically award the contract to the second lowest bidder.",
+          "isCorrect": false,
+          "rationale": "The second lowest bidder would be even further over budget, which does not solve the underlying cost issue."
+        },
+        {
+          "text": "Force the bidder to accept the original budget price without changes to the scope.",
+          "isCorrect": false,
+          "rationale": "Negotiations are meant to be mutual and often involve investigating the causes of high costs or adjusting the scope."
+        },
+        {
+          "text": "Increase the budget unilaterally without notifying the PPA Board.",
+          "isCorrect": false,
+          "rationale": "The Act requires the entity to investigate the cause and follow specific procedures, including potential negotiation or re-tendering."
+        }
+      ],
+      "hint": "Think about the rare circumstance where the law allows the entity to discuss price and terms with a bidder."
+    },
+    {
+      "question": "What is the primary condition that distinguishes National Competitive Tendering (NCT) from International Competitive Tendering (ICT)?",
+      "answerOptions": [
+        {
+          "text": "The decision that only domestic suppliers can provide the required items.",
+          "isCorrect": true,
+          "rationale": "NCT is employed when the entity believes domestic competition is sufficient to achieve value for money."
+        },
+        {
+          "text": "The total value of the contract being above GHC 15 billion.",
+          "isCorrect": false,
+          "rationale": "While thresholds exist, the core distinction is the scope of the invitation (domestic vs. international)."
+        },
+        {
+          "text": "The requirement to use the English language for all documents.",
+          "isCorrect": false,
+          "rationale": "English is required for ICT, but the core distinction is the target market, not just the language of the documents."
+        },
+        {
+          "text": "The involvement of the World Bank in financing the project.",
+          "isCorrect": false,
+          "rationale": "Donor rules may apply, but Act 663 defines NCT and ICT based on the reach of competition within the public procurement framework."
+        }
+      ],
+      "hint": "Consider whether the entity is seeking local or global participation."
+    },
+    {
+      "question": "Which of the following is NOT a valid reason for single-source procurement under the exceptional circumstances of Section 40?",
+      "answerOptions": [
+        {
+          "text": "The procurement entity failed to plan and now needs the items immediately.",
+          "isCorrect": true,
+          "rationale": "Urgency cannot justify single-sourcing if it is the result of dilatory conduct (poor planning or delays) by the entity."
+        },
+        {
+          "text": "The goods are available from only one supplier with exclusive rights.",
+          "isCorrect": false,
+          "rationale": "Exclusivity is a primary and valid reason for single-source procurement because no alternative exists."
+        },
+        {
+          "text": "The procurement concerns matters of national security.",
+          "isCorrect": false,
+          "rationale": "National security allows for single-sourcing if it is determined to be the most appropriate method."
+        },
+        {
+          "text": "There is a need for research, experiment, or development.",
+          "isCorrect": false,
+          "rationale": "The Act specifically includes R&D as a valid category for single-source procurement."
+        }
+      ],
+      "hint": "One of these options reflects a procedural failure by the entity rather than an external necessity."
+    },
+    {
+      "question": "In the procedure for Restricted Tendering, what is the required range for the number of suppliers on the shortlist, as per the Regulations?",
+      "answerOptions": [
+        {
+          "text": "Minimum of three and a maximum of six.",
+          "isCorrect": true,
+          "rationale": "The Regulations specify this range to ensure enough competition while keeping the administrative burden manageable."
+        },
+        {
+          "text": "Exactly five suppliers.",
+          "isCorrect": false,
+          "rationale": "The law provides a range (3-6) rather than a fixed number."
+        },
+        {
+          "text": "A minimum of ten to ensure maximum competition.",
+          "isCorrect": false,
+          "rationale": "Restricted tendering is specifically used when a smaller, more efficient pool is needed, making ten excessive for this method."
+        },
+        {
+          "text": "Between two and four.",
+          "isCorrect": false,
+          "rationale": "The minimum is three (unless only two exist), and the maximum is six."
+        }
+      ],
+      "hint": "Think of a range starting with the number required for RFQs and ending with double that number."
+    },
+    {
+      "question": "When using the 'Request for Quotations' method, what is the rule regarding negotiations between the entity and the supplier?",
+      "answerOptions": [
+        {
+          "text": "No negotiations shall take place with respect to a quotation.",
+          "isCorrect": true,
+          "rationale": "Section 43(4) prohibits negotiations to maintain the integrity of the simple price-comparison process."
+        },
+        {
+          "text": "Negotiations are allowed only if the price is above the threshold.",
+          "isCorrect": false,
+          "rationale": "If the value is above the threshold, RFQ might not be the correct method, and the prohibition on negotiation remains."
+        },
+        {
+          "text": "Negotiations are mandatory to ensure the lowest price.",
+          "isCorrect": false,
+          "rationale": "The RFQ process relies on the initial 'one price' rule rather than back-and-forth negotiation."
+        },
+        {
+          "text": "Negotiations can occur but only regarding delivery dates.",
+          "isCorrect": false,
+          "rationale": "The Act states 'no negotiations' generally, emphasizing that the quotation must be responsive as submitted."
+        }
+      ],
+      "hint": "Consider the strictness of the 'one price' rule in simple procurement methods."
+    },
+    {
+      "question": "A procurement entity is selecting a consultant where price is not the primary factor. What is the correct procedure for the evaluation of proposals under Section 75?",
+      "answerOptions": [
+        {
+          "text": "Evaluate the quality first, then open the financial proposals of those above the threshold.",
+          "isCorrect": true,
+          "rationale": "The two-stage evaluation ensures that only technically qualified firms are considered for the financial comparison."
+        },
+        {
+          "text": "Open both technical and financial proposals at the same time.",
+          "isCorrect": false,
+          "rationale": "Opening both simultaneously would risk price influencing the technical evaluation, which is prohibited in quality-based selection."
+        },
+        {
+          "text": "Only evaluate the financial proposal of the firm with the highest local content.",
+          "isCorrect": false,
+          "rationale": "While local content is a factor, the standard procedure requires a full technical evaluation of all candidates first."
+        },
+        {
+          "text": "Select the consultant based on their history with the entity alone.",
+          "isCorrect": false,
+          "rationale": "Selection must be based on the specific criteria set out in the current invitation for proposals."
+        }
+      ],
+      "hint": "Focus on the logical sequence that prevents financial data from biasing technical ratings."
+    }
+  ]
+}

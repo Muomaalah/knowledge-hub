@@ -1,0 +1,380 @@
+{
+  "title": "Hydrostatic Quiz",
+  "questions": [
+    {
+      "question": "A contractor is testing a $1,500$-foot section of $12$-inch ductile iron pipe. The pump is located at an elevation of $120$ feet, while the highest point in the test section is at $185$ feet. If the required test pressure at the high point is $150$ psi, what is the minimum pressure that must be maintained at the pump to satisfy this requirement?",
+      "answerOptions": [
+        {
+          "text": "$178.1$ psi",
+          "isCorrect": true,
+          "rationale": "The pressure at the pump must account for the head difference; $65$ feet of elevation head is approximately $28.1$ psi ($65 / 2.31$), which must be added to the $150$ psi target."
+        },
+        {
+          "text": "$150.0$ psi",
+          "isCorrect": false,
+          "rationale": "Maintaining only $150$ psi at the pump would result in a high-point pressure significantly lower than required due to elevation head loss."
+        },
+        {
+          "text": "$215.0$ psi",
+          "isCorrect": false,
+          "rationale": "This value incorrectly treats the elevation difference in feet as a direct addition to the pressure in psi."
+        },
+        {
+          "text": "$121.9$ psi",
+          "isCorrect": false,
+          "rationale": "This calculation incorrectly subtracts the elevation head from the target pressure rather than adding it."
+        }
+      ],
+      "hint": "Consider the relationship between vertical elevation head in feet and pressure in pounds per square inch."
+    },
+    {
+      "question": "During a hydrostatic test on a PVC pipeline, the pressure drops $4$ psi during the initial $2$-hour monitoring period. According to the ECWA specifications provided, what is the required next step for the contractor?",
+      "answerOptions": [
+        {
+          "text": "Continue the test for an additional $2$ hours.",
+          "isCorrect": true,
+          "rationale": "Specifications state that if the drop is $3$ psi or greater but less than $5$ psi in $2$ hours, the test must be extended to a $4$-hour total duration."
+        },
+        {
+          "text": "Immediately fail the test and begin leak detection.",
+          "isCorrect": false,
+          "rationale": "A $4$ psi drop is within the range that triggers a test extension rather than an immediate failure."
+        },
+        {
+          "text": "Repressurize the line and restart the $2$-hour test.",
+          "isCorrect": false,
+          "rationale": "The standard requires continuing the current test to a $4$-hour mark to see if the total drop exceeds $5$ psi, rather than simply restarting."
+        },
+        {
+          "text": "Record the test as a pass since it is under $5$ psi.",
+          "isCorrect": false,
+          "rationale": "A drop between $3$ and $5$ psi requires further verification through an extended test duration to ensure stability."
+        }
+      ],
+      "hint": "Look for specific procedural instructions regarding marginal pressure drops between 3 and 5 psi."
+    },
+    {
+      "question": "When performing the Modified Rebound Method on HDPE pipe, the Preliminary Phase I requires that if the residual pressure at $T=90$ minutes ($P_{90}$) is less than $70\\%$ of the Specified Test Pressure (STP), the test is considered a failure. What are the two primary causes for this specific failure mode?",
+      "answerOptions": [
+        {
+          "text": "A physical leak or excessive trapped air dissolving into the water.",
+          "isCorrect": true,
+          "rationale": "A rapid decay in pressure during the expansion phase of HDPE testing indicates either the loss of volume through a leak or the compression/dissolution of air pockets."
+        },
+        {
+          "text": "Thermal expansion of the pipe wall or gauge inaccuracies.",
+          "isCorrect": false,
+          "rationale": "Thermal expansion would generally cause a pressure rise, and while gauges can be inaccurate, they are not cited as the primary cause for a $30\\%$ drop."
+        },
+        {
+          "text": "Viscoelastic creep or improper backfill compaction.",
+          "isCorrect": false,
+          "rationale": "Normal viscoelastic creep is expected and accounted for in the $70\\%$ threshold; drops below that suggest more severe issues."
+        },
+        {
+          "text": "Thrust block movement or joint over-insertion.",
+          "isCorrect": false,
+          "rationale": "While thrust block movement causes drops, joint over-insertion typically does not result in pressure loss unless the gasket is damaged."
+        }
+      ],
+      "hint": "Think about what factors besides a hole in the pipe can consume pressure in a closed system."
+    },
+    {
+      "question": "According to the PPI guidelines for HDPE pipelines, what is the maximum recommended axial filling velocity to avoid air entrainment and potential pressure surges?",
+      "answerOptions": [
+        {
+          "text": "$10$ feet per minute",
+          "isCorrect": true,
+          "rationale": "Maintaining a velocity below $10$ ft/min prevents frothing and air being dissolved into the test water, especially on downward slopes."
+        },
+        {
+          "text": "$1.0$ foot per second",
+          "isCorrect": false,
+          "rationale": "$1.0$ ft/sec is equal to $60$ ft/min, which significantly exceeds the recommended slow-fill rate for air management."
+        },
+        {
+          "text": "$3.0$ feet per second",
+          "isCorrect": false,
+          "rationale": "This velocity is the minimum required for flushing debris, not the maximum recommended for filling to avoid air entrapment."
+        },
+        {
+          "text": "$5$ feet per minute",
+          "isCorrect": false,
+          "rationale": "While safer, $5$ ft/min is half of the specific maximum threshold of $10$ ft/min defined in the HDPE guidance."
+        }
+      ],
+      "hint": "Check the specific axial velocity limit mentioned in the PPI guidance for filling sections."
+    },
+    {
+      "question": "A water district utilizes the AWWA formula $L = \\frac{SD\\sqrt{P}}{148,000}$ for allowable leakage. If a contractor is testing a $1,000$-foot section of $8$-inch pipe at an average pressure of $150$ psi, what is the allowable makeup water for a $2$-hour test?",
+      "answerOptions": [
+        {
+          "text": "$1.32$ gallons",
+          "isCorrect": true,
+          "rationale": "The calculation ($1,000 \\times 8 \\times \\sqrt{150} / 148,000$) results in $0.66$ gallons per hour, which must be multiplied by $2$ hours."
+        },
+        {
+          "text": "$0.66$ gallons",
+          "isCorrect": false,
+          "rationale": "This represents the allowable leakage for only $1$ hour, whereas the test duration is $2$ hours."
+        },
+        {
+          "text": "$1.52$ gallons",
+          "isCorrect": false,
+          "rationale": "This result stems from using a divisor of $133,200$, which is sometimes used for ductile iron but not the specific divisor asked for here."
+        },
+        {
+          "text": "$2.64$ gallons",
+          "isCorrect": false,
+          "rationale": "This incorrectly doubles the $2$-hour result or uses incorrect units in the square root calculation."
+        }
+      ],
+      "hint": "Remember to apply the hourly rate to the full duration of the test period."
+    },
+    {
+      "question": "If a hydrostatic test fails due to excessive pressure drop and the cause is found to be equipment failure rather than a leak, what is the 'rest and relaxation' requirement before the next test sequence for HDPE pipe?",
+      "answerOptions": [
+        {
+          "text": "The test section must relax for $8$ hours.",
+          "isCorrect": true,
+          "rationale": "Standard operating procedures for PE materials require an $8$-hour relaxation period to allow for elastic recovery after a failed or aborted test."
+        },
+        {
+          "text": "The test section must relax for $24$ hours.",
+          "isCorrect": false,
+          "rationale": "While $24$ hours is used for initial thermal stabilization, the specific requirement for re-testing relaxation is $8$ hours."
+        },
+        {
+          "text": "The pipe must be drained and refilled immediately.",
+          "isCorrect": false,
+          "rationale": "Refilling immediately does not allow the material's molecular chains to recover from the stress of the previous pressurization."
+        },
+        {
+          "text": "Testing can resume as soon as the equipment is repaired.",
+          "isCorrect": false,
+          "rationale": "Resuming without a relaxation period can lead to inaccurate results due to the 'memory' and stress history of the visco-elastic material."
+        }
+      ],
+      "hint": "HDPE is a visco-elastic material that requires time to recover from internal stress."
+    },
+    {
+      "question": "In the context of the Air Volume Assessment (Phase II) of the Modified Rebound Method, what does it signify if the measured volume of water bled out ($\\Delta V$) is significantly greater than the calculated maximum allowable volume ($\\Delta V_{max}$)?",
+      "answerOptions": [
+        {
+          "text": "There is an unacceptable volume of trapped air in the pipeline.",
+          "isCorrect": true,
+          "rationale": "Because air is highly compressible, a large volume of water must be removed to achieve a small pressure drop if significant air is present."
+        },
+        {
+          "text": "The pipe material is stiffer than the modulus $E_R$ suggests.",
+          "isCorrect": false,
+          "rationale": "Stiffer materials would actually result in a smaller bleed volume for the same pressure drop, the opposite of the scenario described."
+        },
+        {
+          "text": "There is a high-pressure leak occurring simultaneously.",
+          "isCorrect": false,
+          "rationale": "A leak would cause the pressure to drop without any water being intentionally bled out, which is not what the assessment measures."
+        },
+        {
+          "text": "The water temperature is lower than the thermal equilibrium point.",
+          "isCorrect": false,
+          "rationale": "While temperature affects pressure, the air volume assessment specifically tests the relationship between volume change and pressure change to identify trapped gas."
+        }
+      ],
+      "hint": "Consider how the compressibility of air differs from the compressibility of water."
+    },
+    {
+      "question": "When testing pipelines that include double-disc gate valves, why is it critical to reduce line pressure to the rated valve working pressure before opening them at the conclusion of a test?",
+      "answerOptions": [
+        {
+          "text": "To prevent trapping excessive pressure between the gates.",
+          "isCorrect": true,
+          "rationale": "Testing above the rated working pressure can trap high pressure in the valve body, potentially damaging the internal components if not equalized properly."
+        },
+        {
+          "text": "To avoid causing a vacuum inside the valve bonnet.",
+          "isCorrect": false,
+          "rationale": "Vacuums are typically a concern during draining, not during the high-pressure equalization phase of a test."
+        },
+        {
+          "text": "To ensure the resilient seat does not detach from the gate.",
+          "isCorrect": false,
+          "rationale": "Detachment is usually a concern of velocity or improper manufacturing, whereas the pressure concern for double-disc valves is the trapped volume."
+        },
+        {
+          "text": "To prevent the valve from 'spinning' during operation.",
+          "isCorrect": false,
+          "rationale": "Valve spinning is not a standard failure mode associated with hydrostatic pressure differentials."
+        }
+      ],
+      "hint": "Focus on the mechanical design of valves with two discs and an internal cavity."
+    },
+    {
+      "question": "Under Illinois American Water specifications, if a system's normal operating pressure is $120$ psi, what is the required hydrostatic test pressure?",
+      "answerOptions": [
+        {
+          "text": "$220$ psi",
+          "isCorrect": true,
+          "rationale": "For systems $200$ psi or less, the requirement is $100$ psi above normal operating pressure, provided it does not exceed appurtenance ratings."
+        },
+        {
+          "text": "$180$ psi",
+          "isCorrect": false,
+          "rationale": "This would be $1.5$ times the operating pressure, which is the rule for systems over $200$ psi, not those under."
+        },
+        {
+          "text": "$150$ psi",
+          "isCorrect": false,
+          "rationale": "While $150$ psi is a common minimum, the '$100$ psi over' rule governs here as it results in a higher value ($220$)."
+        },
+        {
+          "text": "$195$ psi",
+          "isCorrect": false,
+          "rationale": "This represents $75$ psi over working pressure, which is a specification from a different source material in the text."
+        }
+      ],
+      "hint": "Check the specific rule for system pressures that are $200$ psi or less."
+    },
+    {
+      "question": "A contractor is preparing to test a pipeline that includes cast concrete thrust blocks. According to the majority of provided sources, what is the minimum required curing time for the concrete before applying pressure?",
+      "answerOptions": [
+        {
+          "text": "$5$ to $7$ days",
+          "isCorrect": true,
+          "rationale": "Different sources specify minimums of $5$ days (IAW/Iowa DOT) or $7$ days (PPI/GWCL) to ensure sufficient strength to resist test forces."
+        },
+        {
+          "text": "$24$ hours",
+          "isCorrect": false,
+          "rationale": "$24$ hours is the standard for filling the pipe with water to allow for absorption, but insufficient for concrete to cure."
+        },
+        {
+          "text": "$14$ days",
+          "isCorrect": false,
+          "rationale": "While $14$ days would provide high strength, the industry standards cited in the sources allow testing to begin after $5-7$ days."
+        },
+        {
+          "text": "$48$ hours",
+          "isCorrect": false,
+          "rationale": "Concrete requires significantly longer than $2$ days to reach the structural integrity needed to serve as a pressure restraint."
+        }
+      ],
+      "hint": "Look for the timeframes associated with structural components like anchors and blocks."
+    },
+    {
+      "question": "If a test section contains $500$ feet of $6$-inch pipe and $500$ feet of $10$-inch pipe, how should the allowable leakage be determined for the total $1,000$-foot run?",
+      "answerOptions": [
+        {
+          "text": "Calculate the allowable leakage for each diameter separately and sum the results.",
+          "isCorrect": true,
+          "rationale": "Standard AWWA procedures and local specifications require that sections with multiple diameters sum the individual calculated allowables."
+        },
+        {
+          "text": "Use the formula based on the largest diameter for the entire length.",
+          "isCorrect": false,
+          "rationale": "Using only the largest diameter would provide an artificially high and incorrect allowable leakage limit."
+        },
+        {
+          "text": "Use the formula based on the average diameter ($8$ inches) for the entire length.",
+          "isCorrect": false,
+          "rationale": "Averaging diameters is not an engineering standard and does not accurately reflect the joint characteristics of the differing pipe sizes."
+        },
+        {
+          "text": "The test section must be physically isolated into two separate tests by diameter.",
+          "isCorrect": false,
+          "rationale": "While isolation is possible, it is not required; the standards allow for testing mixed diameters if the calculations are summed."
+        }
+      ],
+      "hint": "Think about how to mathematically combine the leakage limits of two different pipe sizes in one system."
+    },
+    {
+      "question": "What is the primary reason for allowing a pipeline to sit full of water for $24$ hours prior to beginning a pressure test on materials like cement-lined or concrete pipe?",
+      "answerOptions": [
+        {
+          "text": "To allow for water absorption by the pipe lining.",
+          "isCorrect": true,
+          "rationale": "Absorbent materials like cement or concrete will 'consume' water during initial saturation, which would be misinterpreted as a leak if the test began immediately."
+        }
+      ],
+      "hint": "Consider the absorption properties of certain pipe materials."
+    },
+    {
+      "question": "During Phase III (Main Test Phase) of the Modified Rebound Method for HDPE, what pressure trend indicates that the system is verified as leak-free?",
+      "answerOptions": [
+        {
+          "text": "The pressure rises (rebounds) or remains static.",
+          "isCorrect": true,
+          "rationale": "After the initial expansion and a subsequent small pressure drop, a leak-free HDPE pipe will show a slight pressure rise due to viscoelastic contraction."
+        },
+        {
+          "text": "The pressure continues to decline at a constant, linear rate.",
+          "isCorrect": false,
+          "rationale": "A continuous falling pressure indicates a physical leak rather than the expected viscoelastic response."
+        },
+        {
+          "text": "The pressure fluctuates rapidly within $\\pm 10\\%$ of the STP.",
+          "isCorrect": false,
+          "rationale": "Rapid fluctuations typically suggest gauge failure or extreme thermal instability, not a successful integrity test."
+        },
+        {
+          "text": "The pressure drops to exactly zero and stabilizes.",
+          "isCorrect": false,
+          "rationale": "Stabilizing at zero would indicate a catastrophic failure or a completely unpressurized system."
+        }
+      ],
+      "hint": "Recall the unique behavioral property of HDPE that gives the 'Rebound Method' its name."
+    },
+    {
+      "question": "For a tapping sleeve and valve assembly, what is the typical pass/fail criteria when pressure testing the assembly prior to making the actual tap into the main?",
+      "answerOptions": [
+        {
+          "text": "No pressure drop allowed in $15$ minutes at the required test pressure.",
+          "isCorrect": true,
+          "rationale": "Assembly testing for tapping components requires a short, high-stability test where any drop is unacceptable before proceeding with the tap."
+        },
+        {
+          "text": "Less than $5$ psi drop over $2$ hours.",
+          "isCorrect": false,
+          "rationale": "This is the criteria for the completed pipeline system, not the preliminary test of a tapping sleeve assembly."
+        },
+        {
+          "text": "Leakage must be less than $0.1$ gallons per hour.",
+          "isCorrect": false,
+          "rationale": "Tapping sleeve tests focus on pressure stability (zero drop) rather than calculated volumetric leakage rates."
+        },
+        {
+          "text": "Pressure must rise slightly due to the seal compression.",
+          "isCorrect": false,
+          "rationale": "While seals compress, the criteria for passing is the absence of a drop, not a required rise."
+        }
+      ],
+      "hint": "This is a short-duration pre-test for a specific fitting before it is used to breach the main."
+    },
+    {
+      "question": "A field engineer notices that the pressure in a shallow, newly-installed pipeline is rising during the middle of the day despite no additional water being pumped in. What is the most likely 'field' cause for this phenomenon?",
+      "answerOptions": [
+        {
+          "text": "Thermal expansion of the water due to rising ambient temperatures.",
+          "isCorrect": true,
+          "rationale": "Water in pipes, especially in shallow or exposed trenches, will expand as it heats up, causing a rise in internal pressure."
+        },
+        {
+          "text": "The pipe material is undergoing 'negative creep'.",
+          "isCorrect": false,
+          "rationale": "Creep in plastic pipes under pressure always results in expansion (volume increase), which causes pressure to fall, not rise."
+        },
+        {
+          "text": "Trapped air is finally dissolving into the water column.",
+          "isCorrect": false,
+          "rationale": "Air dissolving into water would reduce the total volume of the gas/liquid mixture, leading to a pressure drop."
+        },
+        {
+          "text": "A check valve upstream has failed and is allowing backflow.",
+          "isCorrect": false,
+          "rationale": "Backflow into a higher-pressure test section would generally equalize or lower the pressure, not cause it to rise above the pump's input."
+        }
+      ],
+      "hint": "Consider how environmental conditions like sunlight affect the temperature of water in a closed loop."
+    }
+  ]
+}

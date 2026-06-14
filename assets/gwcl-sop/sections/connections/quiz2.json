@@ -1,0 +1,265 @@
+{
+  "title": "Water Connection Quiz",
+  "questions": [
+    {
+      "question": "A developer submits a site plan for a new commercial property where the required connection point is $145\\text{ m}$ from the existing water main. Based on the New Service Connection (NSC) standards, how should the utility proceed?",
+      "answerOptions": [
+        {
+          "text": "The utility must first carry out a mains extension to reduce the connection distance to the $120\\text{ m}$ limit.",
+          "isCorrect": true,
+          "rationale": "SOP states that the maximum length of an NSC is $120\\text{ m}$, and it is the utility's responsibility to extend the mains to adhere to this distance."
+        },
+        {
+          "text": "The developer is responsible for laying the entire length as an internal service line since it exceeds standard limits.",
+          "isCorrect": false,
+          "rationale": "While consumers are responsible for internal lines to their boundary, the link pipeline between the main and premises remains the utility's infrastructure responsibility."
+        },
+        {
+          "text": "The NSC Estimator should apply a distance surcharge to the invoice to cover the extra $25\\text{ m}$ of piping.",
+          "isCorrect": false,
+          "rationale": "The procedural guideline mandates a mains extension rather than simply charging for a longer service connection pipe."
+        },
+        {
+          "text": "A larger diameter pipe must be specified for the service connection to compensate for the friction loss over $145\\text{ m}$.",
+          "isCorrect": false,
+          "rationale": "Pipe sizing is based on demand, but the primary constraint in this scenario is the maximum distance allowed for a link pipeline."
+        }
+      ],
+      "hint": "Evaluate the specific length limitations established for a link pipeline between a main and a consumer's premises."
+    },
+    {
+      "question": "During the installation of a new service connection, a field technician identifies an existing tapping point on the main. To maintain structural integrity and follow SOP, what is the minimum distance required from the existing tap to the new connection?",
+      "answerOptions": [
+        {
+          "text": "$2.0\\text{ m}$",
+          "isCorrect": true,
+          "rationale": "The operating procedure for water connections specifically requires maintaining a minimum distance of $2.0\\text{ m}$ from any existing tapping point."
+        },
+        {
+          "text": "$1.0\\text{ m}$",
+          "isCorrect": false,
+          "rationale": "This distance is commonly used for pipe clearance from ground level but is insufficient for the spacing between two pressurized taps."
+        },
+        {
+          "text": "$5.0\\text{ m}$",
+          "isCorrect": false,
+          "rationale": "While a larger distance is safer, the SOP defines a specific lower threshold that must be met."
+        },
+        {
+          "text": "$0.45\\text{ m}$",
+          "isCorrect": false,
+          "rationale": "This value represents the minimum depth of a service pipe, not the horizontal spacing between main taps."
+        }
+      ],
+      "hint": "Consider the spatial separation required between two independent penetration points on a pressurized distribution line."
+    },
+    {
+      "question": "A plumbing engineer calculates a total of $87$ Water Supply Fixture Units (WSFU) for an office building using the Uniform Plumbing Code. Hunter's Curve converts this to approximately $52\\text{ GPM}$. Which domestic water meter size is the most appropriate according to AWWA standards and cost-efficiency guidelines?",
+      "answerOptions": [
+        {
+          "text": "$1\\text{-}1/2\\text{ inch}$",
+          "isCorrect": true,
+          "rationale": "A $1\\text{-}1/2\\text{ inch}$ meter has a safe operating range of $5\\text{ to }80\\text{ GPM}$, which comfortably covers the $52\\text{ GPM}$ peak without being excessively oversized."
+        },
+        {
+          "text": "$1\\text{ inch}$",
+          "isCorrect": false,
+          "rationale": "The typical maximum continuous flow for a $1\\text{ inch}$ meter is only $50\\text{ GPM}$, making it undersized for a $52\\text{ GPM}$ demand."
+        },
+        {
+          "text": "$2\\text{ inch}$",
+          "isCorrect": false,
+          "rationale": "While it could handle the flow, it is larger than necessary and leads to higher capacity fees and potentially inaccurate low-flow registration."
+        },
+        {
+          "text": "$3/4\\text{ inch}$",
+          "isCorrect": false,
+          "rationale": "A $3/4\\text{ inch}$ meter has a safe operating range maxing out at $25\\text{ GPM}$, which is less than half of the required capacity."
+        }
+      ],
+      "hint": "Look for the meter size where the peak demand falls squarely within the 'Safe Operating Range' rather than at its extreme limits."
+    },
+    {
+      "question": "A prospective customer pays for their NSC invoice on a Monday. If there are no public holidays, by which day should the connection be completed to adhere to the GWCL standard procedure?",
+      "answerOptions": [
+        {
+          "text": "The Monday two weeks after payment.",
+          "isCorrect": true,
+          "rationale": "The procedure specifies that the service connection must be carried out within $10$ working days from the date of payment."
+        },
+        {
+          "text": "The Friday of the same week.",
+          "isCorrect": false,
+          "rationale": "This would only allow for $5$ working days, which is the timeline for the initial inspection, not the final installation."
+        },
+        {
+          "text": "The Wednesday of the following week.",
+          "isCorrect": false,
+          "rationale": "This represents $8$ working days, which is within the limit but does not define the final deadline according to the $10$-day rule."
+        },
+        {
+          "text": "$30$ days from the date of payment.",
+          "isCorrect": false,
+          "rationale": "The utility standards for service connections are much stricter than a $30$-day window to ensure customer satisfaction."
+        }
+      ],
+      "hint": "Calculate the timeline based on the specified number of 'working days' allotted for installation after a payment is secured."
+    },
+    {
+      "question": "When completing a water connection that involves a road crossing, which of the following describes the correct distribution of responsibility for permitting and installation?",
+      "answerOptions": [
+        {
+          "text": "The customer must acquire the permit from the Department of Urban Roads, while the District office facilitates the process.",
+          "isCorrect": true,
+          "rationale": "According to the procedure, the District ensures the customer acquires the permit and may facilitate it, but the primary permit acquisition lies with the customer."
+        },
+        {
+          "text": "The utility is solely responsible for obtaining the road crossing permit as it is part of the public infrastructure work.",
+          "isCorrect": false,
+          "rationale": "The SOP specifically places the requirement on the customer to acquire the permit for the crossing."
+        },
+        {
+          "text": "The pre-qualified private contractor must obtain the permit as a condition of their registration with the utility.",
+          "isCorrect": false,
+          "rationale": "The contractor's role is laying pipes and excavation; the legal permit for the specific road disruption is a customer requirement."
+        },
+        {
+          "text": "No permit is required if the connection is made using trenchless technology like horizontal directional drilling.",
+          "isCorrect": false,
+          "rationale": "While trenchless methods reduce disruption, a permit from the relevant road agency (like DUR) is still necessary for working within the right-of-way."
+        }
+      ],
+      "hint": "Identify which party is tasked with securing legal authorization from road agencies during a new service installation."
+    },
+    {
+      "question": "In the sequence of operating procedures for a water connection, at which point should the technician flush the service line to remove debris before final assembly?",
+      "answerOptions": [
+        {
+          "text": "After fixing the male coupling and opening the stalk of the ferrule, but before fixing the stop cork.",
+          "isCorrect": true,
+          "rationale": "The sequence is: male coupling -> couple to service line -> open ferrule stalk to flush -> fix stop cork."
+        },
+        {
+          "text": "Immediately after tapping the main and before attaching the male coupling.",
+          "isCorrect": false,
+          "rationale": "The coupling and a section of the service line should be in place so the water can be directed properly during the flush."
+        },
+        {
+          "text": "Only after the water meter and safety valve are installed to verify the complete system.",
+          "isCorrect": false,
+          "rationale": "Flushing should occur before meter installation to prevent debris from clogging or damaging the sensitive meter components."
+        },
+        {
+          "text": "After the internal pipe network is joined to the swan neck to ensure the entire house line is clean.",
+          "isCorrect": false,
+          "rationale": "While the internal network may need cleaning, the utility procedure focuses on flushing the service line from the main before finalizing the meter connection."
+        }
+      ],
+      "hint": "Determine the optimal step to expel contaminants without risking damage to downstream components like meters or safety valves."
+    },
+    {
+      "question": "A new service connection is being made to a building in an area known to contain legacy lead service lines. According to international best practices (AWWA C810), what is the utility's specific obligation in this scenario?",
+      "answerOptions": [
+        {
+          "text": "The utility must manage the replacement and subsequent flushing of the lead service lines to protect public health.",
+          "isCorrect": true,
+          "rationale": "AWWA C810 mandates that utilities manage the replacement of lead infrastructure when interfacing with new connections to ensure water safety."
+        },
+        {
+          "text": "The utility must install a specialized lead-filter at the meter to mitigate potential leaching.",
+          "isCorrect": false,
+          "rationale": "The standard emphasizes removal and flushing of the lead infrastructure rather than point-of-entry filtration."
+        },
+        {
+          "text": "The customer is responsible for lead abatement as it falls within the 'internal service line' category.",
+          "isCorrect": false,
+          "rationale": "The best practice specifically identifies the utility's role in managing these replacements when they interface with utility infrastructure."
+        },
+        {
+          "text": "The new connection must be deferred until the city completes a comprehensive lead-service-line replacement program for the entire district.",
+          "isCorrect": false,
+          "rationale": "Connections can proceed, but they must be coupled with specific lead management and flushing protocols as part of the work."
+        }
+      ],
+      "hint": "Think about the utility's mandate regarding public health when existing hazardous materials are disturbed by new work."
+    },
+    {
+      "question": "When installing a new service lateral for a $2\\text{ inch}$ domestic meter, what is the critical requirement regarding the service lateral diameter?",
+      "answerOptions": [
+        {
+          "text": "The service lateral must be at least $2\\text{ inches}$ to match the meter diameter.",
+          "isCorrect": true,
+          "rationale": "Industry standards require the service lateral from the main to the meter to be sized to match or exceed the meter size."
+        },
+        {
+          "text": "The lateral should be $1\\text{ inch}$ smaller than the meter to increase velocity for better registration.",
+          "isCorrect": false,
+          "rationale": "Undersizing the lateral would cause excessive pressure drop and flow restriction."
+        },
+        {
+          "text": "The lateral size is irrelevant as long as the tapping point on the main is $2\\text{ inches}$.",
+          "isCorrect": false,
+          "rationale": "The entire pipe run from the main to the meter must sustain the required flow capacity without excessive friction loss."
+        },
+        {
+          "text": "The lateral must be exactly $0.45\\text{ m}$ in diameter to comply with depth-to-width ratio safety rules.",
+          "isCorrect": false,
+          "rationale": "This confuses pipe diameter with the minimum required burial depth of $0.45\\text{ m}$ for the service connection."
+        }
+      ],
+      "hint": "Recall the relationship between the supply pipe size and the final metering equipment to ensure adequate pressure and flow."
+    },
+    {
+      "question": "A utility technician is selecting a material for a corporation stop on a new pressurized main tap. Which materials are identified as industry standard for this application?",
+      "answerOptions": [
+        {
+          "text": "Brass or bronze",
+          "isCorrect": true,
+          "rationale": "International best practices specify the use of brass or bronze for corporation stops due to their corrosion resistance and durability in underground service."
+        },
+        {
+          "text": "Carbon steel",
+          "isCorrect": false,
+          "rationale": "Carbon steel is susceptible to corrosion and is generally not used for small-diameter tapping components like corporation stops."
+        },
+        {
+          "text": "High-density polyethylene (HDPE)",
+          "isCorrect": false,
+          "rationale": "While HDPE is used for the pipes, the threaded corporation stop itself is typically metallic for structural strength and compatibility with standard tapping machines."
+        },
+        {
+          "text": "Ductile iron with Sch. 5 thickness",
+          "isCorrect": false,
+          "rationale": "Ductile iron is used for mains and large fittings, but corporation stops for service connections are specifically brass or bronze."
+        }
+      ],
+      "hint": "Select the alloy commonly used in plumbing for its excellent corrosion resistance in direct contact with soil and water."
+    },
+    {
+      "question": "For a large commercial meter located in an outdoor concrete vault, where must the meter face be positioned to ensure both frost protection and accessibility?",
+      "answerOptions": [
+        {
+          "text": "$18\\text{ to }24\\text{ inches}$ below the vault lid.",
+          "isCorrect": true,
+          "rationale": "Best practices for outdoor settings require the meter face to be $18\\text{ to }24\\text{ inches}$ deep to prevent frost damage while remaining readable."
+        },
+        {
+          "text": "At a minimum depth of $0.45\\text{ m}$ to match the pipe burial depth.",
+          "isCorrect": false,
+          "rationale": "While the pipe is at this depth, the meter face specifically needs to be positioned for reading and frost protection relative to the vault lid."
+        },
+        {
+          "text": "Flush with the ground level for easiest readability.",
+          "isCorrect": false,
+          "rationale": "Meters placed at ground level are susceptible to mechanical damage and freezing in many climates."
+        },
+        {
+          "text": "Exactly $1\\text{ meter}$ below the lowest profile grade to match stream crossing standards.",
+          "isCorrect": false,
+          "rationale": "This depth is excessive for a meter vault and would make reading the meter extremely difficult without entering a confined space."
+        }
+      ],
+      "hint": "Consider the specific range of inches used to balance the need for visibility with the need for insulation against cold weather."
+    }
+  ]
+}

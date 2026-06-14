@@ -1,0 +1,395 @@
+{
+  "title": "Connection Quiz",
+  "questions": [
+    {
+      "question": "What is the maximum allowable length for a New Service Connection (NSC) before a mains extension is required?",
+      "answerOptions": [
+        {
+          "text": "120 meters",
+          "isCorrect": true,
+          "rationale": "The standard specifies that the maximum length of an NSC should be 120m to ensure service standards are met through necessary mains extensions."
+        },
+        {
+          "text": "50 meters",
+          "isCorrect": false,
+          "rationale": "While shorter distances are easier to manage, this value is significantly less than the 120m maximum permitted by the guidelines."
+        },
+        {
+          "text": "180 meters",
+          "isCorrect": false,
+          "rationale": "Exceeding 120m would require a mains extension rather than a standard service connection to maintain adequate pressure and flow."
+        },
+        {
+          "text": "200 meters",
+          "isCorrect": false,
+          "rationale": "This distance exceeds the maximum limit set for standard service lines, necessitating infrastructure reinforcement."
+        }
+      ],
+      "hint": "Consider the distance threshold that triggers a requirement for the utility to extend its primary distribution network."
+    },
+    {
+      "question": "Who is responsible for the installation and maintenance of internal service lines up to the property boundary?",
+      "answerOptions": [
+        {
+          "text": "The utility provider (GWCL)",
+          "isCorrect": false,
+          "rationale": "The utility's responsibility typically ends at the connection point or property boundary where the meter is located."
+        },
+        {
+          "text": "The consumer",
+          "isCorrect": true,
+          "rationale": "Guidelines state that consumers are responsible for laying and maintaining the internal service lines within their own premises up to the boundary."
+        },
+        {
+          "text": "The municipal government",
+          "isCorrect": false,
+          "rationale": "Local government bodies may oversee permits, but they do not handle the physical installation of private internal plumbing."
+        },
+        {
+          "text": "Pre-qualified private contractors only",
+          "isCorrect": false,
+          "rationale": "While contractors may perform the work, the ultimate responsibility and cost lie with the property owner."
+        }
+      ],
+      "hint": "Think about which party is defined as being responsible for plumbing 'up to the boundary of their premises'."
+    },
+    {
+      "question": "What is the minimum required depth for a New Service Connection pipe installation?",
+      "answerOptions": [
+        {
+          "text": "0.30 meters",
+          "isCorrect": false,
+          "rationale": "This depth is likely insufficient to protect the pipe from surface pressure or environmental damage."
+        },
+        {
+          "text": "0.45 meters ($18$ inches)",
+          "isCorrect": true,
+          "rationale": "The standard operating procedure requires a minimum depth of 0.45m ($18$ inches) to protect the service line, depending on diameter."
+        },
+        {
+          "text": "1.00 meter",
+          "isCorrect": false,
+          "rationale": "While deeper pipes provide more protection, 1.00m is the standard for main distribution lines rather than the minimum for service connections."
+        },
+        {
+          "text": "1.50 meters",
+          "isCorrect": false,
+          "rationale": "This depth is typically reserved for major water mains or areas with extreme frost line considerations, exceeding NSC requirements."
+        }
+      ],
+      "hint": "The required depth is equivalent to a common foot-and-a-half measurement in imperial units."
+    },
+    {
+      "question": "Within how many working days must the NSC Estimator conduct an inspection after the completion of Form A?",
+      "answerOptions": [
+        {
+          "text": "2 working days",
+          "isCorrect": false,
+          "rationale": "This timeframe is likely too short for administrative scheduling and field logistics."
+        },
+        {
+          "text": "5 working days",
+          "isCorrect": true,
+          "rationale": "The procedure dictates that the NSC Estimator must follow up with an inspection within 5 working days of the application completion."
+        },
+        {
+          "text": "10 working days",
+          "isCorrect": false,
+          "rationale": "This is the timeframe for the actual connection to be carried out after payment, not for the initial inspection."
+        },
+        {
+          "text": "15 working days",
+          "isCorrect": false,
+          "rationale": "Waiting three weeks for an inspection exceeds the service delivery standards outlined in the procedures."
+        }
+      ],
+      "hint": "This administrative milestone is expected to occur within a single standard work week."
+    },
+    {
+      "question": "According to the procedure, how many working days does the utility have to carry out the physical service connection after the customer has made payment?",
+      "answerOptions": [
+        {
+          "text": "5 working days",
+          "isCorrect": false,
+          "rationale": "This is the timeframe for issuing an invoice following an inspection, not for completing the physical work."
+        },
+        {
+          "text": "10 working days",
+          "isCorrect": true,
+          "rationale": "The standard timeline for effecting a service connection is within 10 working days from the date the customer pays the invoice."
+        },
+        {
+          "text": "20 working days",
+          "isCorrect": false,
+          "rationale": "A one-month window for connection is outside the efficiency targets set by the utility's operating procedures."
+        },
+        {
+          "text": "30 working days",
+          "isCorrect": false,
+          "rationale": "The procedural guidelines aim for a much faster turnaround to ensure customer satisfaction and revenue generation."
+        }
+      ],
+      "hint": "The utility aims to complete the connection within two standard work weeks following payment."
+    },
+    {
+      "question": "When tapping a water main for a new connection, what is the minimum distance required from an existing tapping point?",
+      "answerOptions": [
+        {
+          "text": "1 meter",
+          "isCorrect": false,
+          "rationale": "Tapping too closely can compromise the structural integrity of the main pipe."
+        },
+        {
+          "text": "2 meters",
+          "isCorrect": true,
+          "rationale": "The operating procedure requires maintaining a minimum distance of 2m from existing tapping points to prevent pipe weakness."
+        },
+        {
+          "text": "5 meters",
+          "isCorrect": false,
+          "rationale": "While safe, this distance is significantly larger than the minimum requirement specified in the operating manual."
+        },
+        {
+          "text": "0.5 meters",
+          "isCorrect": false,
+          "rationale": "Placing taps this close together poses a high risk of causing a longitudinal split in the water main."
+        }
+      ],
+      "hint": "The spacing is designed to ensure the main pipe is not weakened by clustered perforations."
+    },
+    {
+      "question": "What critical step must be performed immediately after coupling the male coupling to the service line but before installing the meter?",
+      "answerOptions": [
+        {
+          "text": "Apply a second layer of backfill",
+          "isCorrect": false,
+          "rationale": "Backfilling before finishing the assembly would bury components that still need to be connected and inspected."
+        },
+        {
+          "text": "Flush the service line",
+          "isCorrect": true,
+          "rationale": "The stalk of the ferrule must be opened to flush the service line to remove debris that could damage the water meter."
+        },
+        {
+          "text": "Seal the pipe with insertion rubber",
+          "isCorrect": false,
+          "rationale": "While gaskets are used, 'sealing the pipe' at this stage would prevent the necessary step of clearing the line of air and debris."
+        },
+        {
+          "text": "Install the 6-inch guard pipe",
+          "isCorrect": false,
+          "rationale": "The guard pipe is a protective housing installed at the very end of the process, not during assembly."
+        }
+      ],
+      "hint": "This step ensures that any dirt or grit trapped during construction is washed out of the line."
+    },
+    {
+      "question": "In the event that a service connection requires a road crossing, which entity's permit must the district ensure the customer acquires?",
+      "answerOptions": [
+        {
+          "text": "Department of Urban Roads (DUR)",
+          "isCorrect": true,
+          "rationale": "Road crossings involve public infrastructure, requiring a specific permit from the DUR to ensure safety and proper restoration."
+        },
+        {
+          "text": "Environmental Protection Agency (EPA)",
+          "isCorrect": false,
+          "rationale": "While the EPA handles environmental impact, the specific permit for cutting or crossing a road is managed by transport authorities."
+        },
+        {
+          "text": "Local Police Department",
+          "isCorrect": false,
+          "rationale": "Police may assist with traffic control, but they do not issue the structural permits for road excavation."
+        },
+        {
+          "text": "Ministry of Water Resources",
+          "isCorrect": false,
+          "rationale": "The Ministry sets high-level policy, but operational permits for local road crossings are handled by urban road departments."
+        }
+      ],
+      "hint": "The permit comes from the agency responsible for the maintenance and management of urban street infrastructure."
+    },
+    {
+      "question": "Which component is specified to be installed with 6-inch caps to protect the safety valve and water meter?",
+      "answerOptions": [
+        {
+          "text": "HDPE sleeves",
+          "isCorrect": false,
+          "rationale": "HDPE sleeves are mentioned for stream crossings or general protection, but not specifically with 6-inch caps for meters."
+        },
+        {
+          "text": "Guard pipes",
+          "isCorrect": true,
+          "rationale": "The procedure requires fixing 6-inch guard pipes with caps over the safety valve and meter to provide physical protection."
+        },
+        {
+          "text": "Sluice valves",
+          "isCorrect": false,
+          "rationale": "Sluice valves are part of the flow control mechanism but are not protective caps themselves."
+        },
+        {
+          "text": "Split sleeves",
+          "isCorrect": false,
+          "rationale": "Split sleeves are repair fittings for broken pipes, not protective covers for new meter installations."
+        }
+      ],
+      "hint": "This material functions as a protective housing or vertical shaft around the final connection components."
+    },
+    {
+      "question": "If a region uses casual labor for a new service connection, what are they strictly limited to performing?",
+      "answerOptions": [
+        {
+          "text": "Tapping the mains",
+          "isCorrect": false,
+          "rationale": "Tapping the pressurized mains is a technical task that must be performed by authorized GWCL staff to prevent leaks."
+        },
+        {
+          "text": "Meter installation and calibration",
+          "isCorrect": false,
+          "rationale": "Meters are revenue-critical instruments and must be installed by trained utility personnel."
+        },
+        {
+          "text": "Excavation and backfilling only",
+          "isCorrect": true,
+          "rationale": "The guidelines allow casual labor for non-technical tasks like excavation and backfilling, while authorized staff handle the plumbing."
+        },
+        {
+          "text": "Laying the service pipe and joints",
+          "isCorrect": false,
+          "rationale": "Pipe laying and jointing require technical adherence to standards to avoid future bursts, requiring qualified staff."
+        }
+      ],
+      "hint": "The labor is restricted to the physical digging and soil replacement portions of the job."
+    },
+    {
+      "question": "What is the standard vertical distance range between the face of a water meter and the top of the meter pit lid in an outdoor setting?",
+      "answerOptions": [
+        {
+          "text": "6 to 12 inches",
+          "isCorrect": false,
+          "rationale": "This depth might be too shallow, exposing the meter to potential surface damage or frost in some climates."
+        },
+        {
+          "text": "18 to 24 inches",
+          "isCorrect": true,
+          "rationale": "Best practices dictate that the face of the meter should be 18 to 24 inches from the ground surface or lid for accessibility and protection."
+        },
+        {
+          "text": "36 to 48 inches",
+          "isCorrect": false,
+          "rationale": "This depth is unnecessarily deep, making manual meter reading and maintenance extremely difficult."
+        },
+        {
+          "text": "exactly 12 inches",
+          "isCorrect": false,
+          "rationale": "The standard provides a flexible range to account for different pit designs rather than a single fixed value."
+        }
+      ],
+      "hint": "This range is chosen to balance ease of access for reading with protection from the elements."
+    },
+    {
+      "question": "When a prospective customer applies for an NSC, which of the following must be submitted alongside the application to the district office?",
+      "answerOptions": [
+        {
+          "text": "A certified bank statement",
+          "isCorrect": false,
+          "rationale": "Financial status is typically not a requirement for the initial technical application for service."
+        },
+        {
+          "text": "A copy of an approved site plan",
+          "isCorrect": true,
+          "rationale": "An approved site plan is required to help the utility locate the property and plan the connection route."
+        },
+        {
+          "text": "A list of all plumbing fixtures in the building",
+          "isCorrect": false,
+          "rationale": "While sizing depends on demand, the initial application specifically requests a site plan and building permit."
+        },
+        {
+          "text": "The previous owner's water bill",
+          "isCorrect": false,
+          "rationale": "An NSC is for a 'new' connection, implying there is no existing service or previous bill for the premises."
+        }
+      ],
+      "hint": "The utility needs this document to understand the physical layout and location of the property."
+    },
+    {
+      "question": "During the connection of an NSC, what tool must be used for tightening the nipples, sockets, and stopcocks?",
+      "answerOptions": [
+        {
+          "text": "Adjustable crescent wrench",
+          "isCorrect": false,
+          "rationale": "While versatile, it may not provide the necessary grip for round pipe components compared to specialized tools."
+        },
+        {
+          "text": "Pipe wrench",
+          "isCorrect": true,
+          "rationale": "The standard procedure explicitly states that all tightening of nipples and stopcocks shall be done using a pipe wrench."
+        },
+        {
+          "text": "Impact driver",
+          "isCorrect": false,
+          "rationale": "High-torque power tools can easily damage brass or plastic plumbing components used in service connections."
+        },
+        {
+          "text": "Hand tightening only",
+          "isCorrect": false,
+          "rationale": "Hand tightening is insufficient to create a pressurized seal for a water service connection."
+        }
+      ],
+      "hint": "This is a heavy-duty wrench designed to turn threaded pipe and pipe fittings."
+    },
+    {
+      "question": "Which component is used to connect the internal pipe network to the safety valve/meter assembly?",
+      "answerOptions": [
+        {
+          "text": "Swan neck",
+          "isCorrect": true,
+          "rationale": "The swan neck is the standard fitting used to bridge the connection between the utility's meter assembly and the customer's internal line."
+        },
+        {
+          "text": "VJ Coupling",
+          "isCorrect": false,
+          "rationale": "VJ couplings are typically used for larger pipe connections or repairs rather than the final customer link."
+        },
+        {
+          "text": "Sluice valve",
+          "isCorrect": false,
+          "rationale": "The sluice valve is used for isolation at the start of the meter assembly, not for the final internal connection."
+        },
+        {
+          "text": "Strainer",
+          "isCorrect": false,
+          "rationale": "A strainer is placed before the meter to catch debris, not to act as the final connecting pipe."
+        }
+      ],
+      "hint": "This uniquely named pipe fitting connects to the stopcock on one side and the internal network on the other."
+    },
+    {
+      "question": "What is the primary factor used to determine the specific size of a New Service Connection?",
+      "answerOptions": [
+        {
+          "text": "The width of the road being crossed",
+          "isCorrect": false,
+          "rationale": "Road width affects the length and cost of the connection, but not the diameter of the pipe itself."
+        },
+        {
+          "text": "The estimated demand of the consumer",
+          "isCorrect": true,
+          "rationale": "The guidelines state the size of the NSC is dependent on the estimated water demand to ensure adequate flow for the customer."
+        },
+        {
+          "text": "The distance from the nearest fire hydrant",
+          "isCorrect": false,
+          "rationale": "Hydrant location is a network design factor, but individual service sizing is based on the building's usage requirements."
+        },
+        {
+          "text": "The total square footage of the lot",
+          "isCorrect": false,
+          "rationale": "Lot size does not always correlate with water usage; a large empty lot requires less water than a small industrial plant."
+        }
+      ],
+      "hint": "The pipe diameter must be sufficient to supply the volume of water the customer is expected to use at peak times."
+    }
+  ]
+}

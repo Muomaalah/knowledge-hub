@@ -1,0 +1,153 @@
+{
+  "name": "Ghana Public Procurement (SOCO Project)",
+  "children": [
+    {
+      "name": "Legal Framework",
+      "children": [
+        {
+          "name": "Constitution of Ghana"
+        },
+        {
+          "name": "Public Procurement Act (Act 663)"
+        },
+        {
+          "name": "Amendment Act (Act 914)"
+        },
+        {
+          "name": "Public Financial Management Act (Act 921)"
+        },
+        {
+          "name": "Internal Audit Agency Act (Act 658)"
+        },
+        {
+          "name": "Donor Procurement Regimes"
+        }
+      ]
+    },
+    {
+      "name": "Procurement Structures",
+      "children": [
+        {
+          "name": "Public Procurement Authority (PPA)",
+          "children": [
+            {
+              "name": "Set procurement policy"
+            },
+            {
+              "name": "Monitor compliance"
+            },
+            {
+              "name": "Manage bidder appeals"
+            }
+          ]
+        },
+        {
+          "name": "Entity Level",
+          "children": [
+            {
+              "name": "Head of Entity"
+            },
+            {
+              "name": "Entity Tender Committee (ETC)"
+            },
+            {
+              "name": "Procurement Unit"
+            },
+            {
+              "name": "Tender Evaluation Panel"
+            }
+          ]
+        },
+        {
+          "name": "Tender Review Boards"
+        },
+        {
+          "name": "Minister for Finance"
+        }
+      ]
+    },
+    {
+      "name": "Procurement Methods",
+      "children": [
+        {
+          "name": "Competitive Tendering (NCT/ICT)"
+        },
+        {
+          "name": "Two-Stage Tendering"
+        },
+        {
+          "name": "Restricted Tendering"
+        },
+        {
+          "name": "Single Source Procurement"
+        },
+        {
+          "name": "Request for Quotation (RFQ)"
+        },
+        {
+          "name": "Request for Proposal (RFP)"
+        },
+        {
+          "name": "Framework Contracting"
+        },
+        {
+          "name": "E-Procurement"
+        }
+      ]
+    },
+    {
+      "name": "Procurement Planning (Section 21)",
+      "children": [
+        {
+          "name": "Contract packages"
+        },
+        {
+          "name": "Estimated costs"
+        },
+        {
+          "name": "Processing timelines"
+        },
+        {
+          "name": "ETC approval"
+        }
+      ]
+    },
+    {
+      "name": "Key Reforms (Act 914)",
+      "children": [
+        {
+          "name": "Sustainability objectives"
+        },
+        {
+          "name": "Increased thresholds"
+        },
+        {
+          "name": "Re-categorization of entities"
+        },
+        {
+          "name": "Electronic procedures"
+        },
+        {
+          "name": "Vehicle disposal guidelines"
+        }
+      ]
+    },
+    {
+      "name": "Compliance and Ethics",
+      "children": [
+        {
+          "name": "Offences and penalties"
+        },
+        {
+          "name": "Confidentiality rules"
+        },
+        {
+          "name": "Supplier suspension/debarment"
+        },
+        {
+          "name": "Anti-fragmentation (No dividing orders)"
+        }
+      ]
+    }
+  ]
+}

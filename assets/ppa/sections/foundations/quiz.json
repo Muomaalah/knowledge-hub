@@ -1,0 +1,525 @@
+{
+  "title": "Procurement Quiz",
+  "questions": [
+    {
+      "question": "The reform of Ghana's Public Procurement System began in 1996 as part of which larger initiative?",
+      "answerOptions": [
+        {
+          "text": "The Public Financial Management Reform Programme (PUFMARP)",
+          "isCorrect": true,
+          "rationale": "This program aimed to improve overall financial management by addressing institutional weaknesses and the lack of a comprehensive legal regime in procurement."
+        },
+        {
+          "text": "The Ghana National Procurement Agency Decree",
+          "isCorrect": false,
+          "rationale": "This was an older piece of legislation that was eventually repealed, rather than the name of the overarching reform program."
+        },
+        {
+          "text": "The District Tender Board Regulations",
+          "isCorrect": false,
+          "rationale": "These regulations represented part of the fragmented system that existed before the comprehensive reform began."
+        },
+        {
+          "text": "The National Policy on Public Private Partnerships",
+          "isCorrect": false,
+          "rationale": "While related to procurement, this policy focuses specifically on leveraging private resources for public infrastructure, which was not the primary 1996 reform framework."
+        }
+      ],
+      "hint": "Focus on the acronym for the broader financial management reforms of the mid-1990s."
+    },
+    {
+      "question": "According to Section 2 of the Public Procurement Act, what is the primary object of the Public Procurement Board?",
+      "answerOptions": [
+        {
+          "text": "To harmonize the processes of public procurement to secure judicious use of state resources",
+          "isCorrect": true,
+          "rationale": "The Act explicitly states the object is to ensure fairness, transparency, and non-discrimination while securing economic and efficient resource use."
+        },
+        {
+          "text": "To act as the sole purchasing agent for all government ministries and agencies",
+          "isCorrect": false,
+          "rationale": "The Board is a regulatory and oversight body rather than a centralized purchasing agent for every individual transaction."
+        },
+        {
+          "text": "To maximize the profits of local suppliers through guaranteed government contracts",
+          "isCorrect": false,
+          "rationale": "The objective is to promote a competitive local industry, but the core focus is on the efficient and judicious use of public funds."
+        },
+        {
+          "text": "To eliminate the need for competitive tendering in emergency national situations",
+          "isCorrect": false,
+          "rationale": "The Act seeks to harmonize and bring sanity to processes; while it provides for different methods, its object is not to bypass competition."
+        }
+      ],
+      "hint": "Consider the balance between harmonizing processes and ensuring the efficient use of taxpayer money."
+    },
+    {
+      "question": "Under Section 14, who has the authority to decide that it is in the national interest to use a different procurement procedure than those stipulated in the Act?",
+      "answerOptions": [
+        {
+          "text": "The Minister responsible for Finance",
+          "isCorrect": true,
+          "rationale": "The Act grants the Minister the power to define and publish different procedures in the Gazette if it serves the national interest of economy."
+        },
+        {
+          "text": "The Chief Executive of the Public Procurement Authority",
+          "isCorrect": false,
+          "rationale": "The CEO manages the secretariat, but the legal authority for national interest exceptions lies with the sector Minister."
+        },
+        {
+          "text": "The Chairperson of the Tender Review Board",
+          "isCorrect": false,
+          "rationale": "Tender Review Boards provide concurrent approvals for contract awards but do not set aside the Act's procedures for national interest."
+        },
+        {
+          "text": "The Head of the Procurement Entity",
+          "isCorrect": false,
+          "rationale": "Individual heads of entities must comply with the Act and cannot unilaterally decide to use different procedures for national interest."
+        }
+      ],
+      "hint": "This individual is responsible for the overall fiscal policy and management of the country's finances."
+    },
+    {
+      "question": "Which of the following entities is specifically mentioned as falling under the scope of the Public Procurement Act, 2003?",
+      "answerOptions": [
+        {
+          "text": "Public universities, schools, and hospitals",
+          "isCorrect": true,
+          "rationale": "The Act applies to all institutions established by Government for the general welfare of the public and those utilizing public funds."
+        },
+        {
+          "text": "Private corporations with no government shareholding",
+          "isCorrect": false,
+          "rationale": "The Act is designed for public financial administration and applies to entities utilizing public funds or state-owned enterprises."
+        },
+        {
+          "text": "Foreign non-governmental organizations operating in Ghana",
+          "isCorrect": false,
+          "rationale": "NGOs generally follow their own internal or donor procurement rules unless they are specifically managing public funds of the Republic of Ghana."
+        },
+        {
+          "text": "The private sector arm of a Public-Private Partnership",
+          "isCorrect": false,
+          "rationale": "While the project itself is competitively tendered, the internal operations of the private party are generally governed by commercial law."
+        }
+      ],
+      "hint": "Look for institutions that are funded by the state to provide essential community services."
+    },
+    {
+      "question": "As amended by Act 914 of 2016, how many persons constitute the governing body (the Board) of the Authority?",
+      "answerOptions": [
+        {
+          "text": "Nine persons",
+          "isCorrect": true,
+          "rationale": "The 2016 amendment substituted the governing body structure, reducing it from the original eleven members to nine."
+        },
+        {
+          "text": "Eleven persons",
+          "isCorrect": false,
+          "rationale": "This was the composition size under the original 2003 Act before the 2016 amendment."
+        },
+        {
+          "text": "Seven persons",
+          "isCorrect": false,
+          "rationale": "This number is lower than the statutory requirement for the governing body defined in the 2016 amendment."
+        },
+        {
+          "text": "Fifteen persons",
+          "isCorrect": false,
+          "rationale": "The governing body was streamlined rather than expanded to such a large size in the reform."
+        }
+      ],
+      "hint": "The number was revised downward from the original 2003 requirement."
+    },
+    {
+      "question": "Which PPA function involves the 'investigation and debarment' of certain suppliers or contractors?",
+      "answerOptions": [
+        {
+          "text": "Debarring firms that provide false information or neglect contract obligations",
+          "isCorrect": true,
+          "rationale": "Section 3 empowers the Board to maintain the integrity of the system by removing untrustworthy or non-performing participants."
+        },
+        {
+          "text": "Debarring any supplier who offers a lower price than a local industry leader",
+          "isCorrect": false,
+          "rationale": "Competition is encouraged; debarment is a penalty for misconduct, not for offering competitive pricing."
+        },
+        {
+          "text": "Debarring entities that fail to submit their annual procurement plans on time",
+          "isCorrect": false,
+          "rationale": "Late submission of plans by entities is a compliance issue for the institution, but debarment is specifically used for misconduct by suppliers/contractors."
+        },
+        {
+          "text": "Debarring foreign firms to ensure only local citizens can participate",
+          "isCorrect": false,
+          "rationale": "While the Act may grant preferences to local businesses, debarment is reserved for ethical breaches and serious neglect of duties."
+        }
+      ],
+      "hint": "This function is a disciplinary measure against firms that violate the rules of the procurement process."
+    },
+    {
+      "question": "What is the official 'PPA Theme 2026' as indicated in the Authority's communications?",
+      "answerOptions": [
+        {
+          "text": "Achieving Greater Efficiency in Public Expenditure: Using Procurement",
+          "isCorrect": true,
+          "rationale": "This theme highlights the role of procurement as a strategic tool for maximizing the impact of government spending."
+        },
+        {
+          "text": "Promoting Local Industry through Global Competition",
+          "isCorrect": false,
+          "rationale": "While the Act promotes local industry, this specific wording is not the designated theme for 2026."
+        },
+        {
+          "text": "Digitizing Procurement for a Greener Ghana",
+          "isCorrect": false,
+          "rationale": "The Authority is moving toward electronic systems (GHANEPS), but this is not the overarching theme for the year 2026."
+        },
+        {
+          "text": "Ensuring Zero Corruption in Public Financial Management",
+          "isCorrect": false,
+          "rationale": "Reducing corruption is a core goal of the Act, but the 2026 theme focuses specifically on 'Efficiency in Public Expenditure'."
+        }
+      ],
+      "hint": "The theme links the quality of public spending directly to the procurement process."
+    },
+    {
+      "question": "Which part of the original Public Procurement Act, 2003 was entirely substituted by Section 6 of Act 914 of 2016?",
+      "answerOptions": [
+        {
+          "text": "Part Two (Procurement Structures)",
+          "isCorrect": true,
+          "rationale": "The 2016 amendment focused heavily on restructuring the institutional arrangements like Tender Committees and Review Boards."
+        },
+        {
+          "text": "Part One (Establishment of the Authority)",
+          "isCorrect": false,
+          "rationale": "While the Board size changed, the entirety of Part One was not substituted in the same way as the structures in Part Two."
+        },
+        {
+          "text": "Part Seven (Complaints and Administrative Review)",
+          "isCorrect": false,
+          "rationale": "The review process remained largely intact, though some minor amendments may have occurred elsewhere."
+        },
+        {
+          "text": "Part Eight (Disposal of Stores)",
+          "isCorrect": false,
+          "rationale": "Disposal procedures were not the primary target of the substitution made by Section 6 of the 2016 Amendment."
+        }
+      ],
+      "hint": "This part deals with internal bodies like Tender Committees and Tender Evaluation Panels."
+    },
+    {
+      "question": "In the context of the Act, how are 'goods' defined regarding incidental services?",
+      "answerOptions": [
+        {
+          "text": "Objects of every kind including services if their value does not exceed that of the goods",
+          "isCorrect": true,
+          "rationale": "The legal definition ensures that incidental services, like installation, are treated as part of the goods procurement if they are secondary in value."
+        },
+        {
+          "text": "Physical items only, excluding all forms of intellectual or manual labor",
+          "isCorrect": false,
+          "rationale": "The definition is broad and specifically includes electricity and incidental services."
+        },
+        {
+          "text": "Any item that is exclusively manufactured within the borders of Ghana",
+          "isCorrect": false,
+          "rationale": "This describes 'local content' rather than the general definition of 'goods' under the Act."
+        },
+        {
+          "text": "Only those items categorized as 'common use items' by the Minister of Finance",
+          "isCorrect": false,
+          "rationale": "The definition of goods is universal to the Act and not limited to specific categories set by the Minister."
+        }
+      ],
+      "hint": "Consider the relationship between the physical item and the service required to make it functional."
+    },
+    {
+      "question": "According to the tendering procedures, what is the default method for selecting consultants?",
+      "answerOptions": [
+        {
+          "text": "Quality and Cost Based Selection",
+          "isCorrect": true,
+          "rationale": "The Act and Regulations confirm that for consultancy services, the preferred method balances technical quality with the proposed price."
+        },
+        {
+          "text": "Least Cost Selection",
+          "isCorrect": false,
+          "rationale": "Least Cost is typically reserved for routine or standard assignments rather than the default for all consultancy."
+        },
+        {
+          "text": "Selection based solely on technical quality without considering price",
+          "isCorrect": false,
+          "rationale": "This is a specific procedure used only when price is not a factor; it is not the default method."
+        },
+        {
+          "text": "Single Source Selection",
+          "isCorrect": false,
+          "rationale": "Single sourcing consultants is an exceptional method requiring specific justification and approval."
+        }
+      ],
+      "hint": "The default method looks at both the brilliance of the proposal and the impact on the budget."
+    },
+    {
+      "question": "Which Schedule of the Public Procurement (Amendment) Act, 2016 contains the thresholds for different procurement methods?",
+      "answerOptions": [
+        {
+          "text": "Fifth Schedule",
+          "isCorrect": true,
+          "rationale": "The 2016 amendment re-organized the schedules, placing method-specific thresholds in the Fifth Schedule."
+        },
+        {
+          "text": "First Schedule",
+          "isCorrect": false,
+          "rationale": "The First Schedule generally defines categories of entity tender committees."
+        },
+        {
+          "text": "Third Schedule",
+          "isCorrect": false,
+          "rationale": "Under the amended Act, the Third Schedule focuses on thresholds for Regional Coordinating Councils and Assemblies."
+        },
+        {
+          "text": "Sixth Schedule",
+          "isCorrect": false,
+          "rationale": "The Sixth Schedule lists the standard tender documents and requests for proposals."
+        }
+      ],
+      "hint": "The thresholds for methods were shifted toward the end of the list of schedules in the 2016 update."
+    },
+    {
+      "question": "A procurement entity wants to use 'Single-Source Procurement' for a contract. Under Section 40, which scenario would most likely justify this?",
+      "answerOptions": [
+        {
+          "text": "The goods are available from only one particular supplier for technical reasons",
+          "isCorrect": true,
+          "rationale": "Exclusivity or the need for compatibility with existing equipment is a primary legal justification for single-sourcing."
+        },
+        {
+          "text": "The procurement officer has a personal preference for a specific local brand",
+          "isCorrect": false,
+          "rationale": "Personal preference is not a legal justification and violates the principles of fairness and non-discrimination."
+        },
+        {
+          "text": "The entity failed to plan in advance and now needs the items immediately",
+          "isCorrect": false,
+          "rationale": "Poor planning is not a valid ground for bypassing competitive tendering, as the Act emphasizes advanced planning and scheduling."
+        },
+        {
+          "text": "Multiple suppliers are available, but one has offered a significant discount",
+          "isCorrect": false,
+          "rationale": "If multiple suppliers exist, the entity must use competitive methods to determine the best value rather than single-sourcing based on one offer."
+        }
+      ],
+      "hint": "Think about situations where competition is physically or technically impossible."
+    },
+    {
+      "question": "Who is responsible for convening a 'Board of Survey' to recommend the disposal of obsolete or surplus public stores?",
+      "answerOptions": [
+        {
+          "text": "The Head of the Procurement Entity",
+          "isCorrect": true,
+          "rationale": "The Act places the responsibility for initiating the disposal process on the person in charge of the specific entity."
+        },
+        {
+          "text": "The Chief Executive of the Public Procurement Authority",
+          "isCorrect": false,
+          "rationale": "The PPA sets the guidelines for disposal, but the internal Board of Survey is convened at the entity level."
+        },
+        {
+          "text": "The Minister of Finance",
+          "isCorrect": false,
+          "rationale": "The Minister issues regulations regarding disposal, but the act of convening the specific survey board is an entity-level function."
+        },
+        {
+          "text": "The Auditor General",
+          "isCorrect": false,
+          "rationale": "The Auditor General reviews the accounts and records of disposals but does not convene the initial survey board."
+        }
+      ],
+      "hint": "This is an internal management responsibility within the organization that owns the equipment."
+    },
+    {
+      "question": "Which document is the Public Procurement Authority required to publish monthly to ensure transparency in invitations to tender?",
+      "answerOptions": [
+        {
+          "text": "The Public Procurement Bulletin",
+          "isCorrect": true,
+          "rationale": "Section 3(g) mandates the publication of this bulletin to contain proposed notices, invitations, and award information."
+        },
+        {
+          "text": "The Annual Assessment Report",
+          "isCorrect": false,
+          "rationale": "Assessments are generally conducted and reported annually rather than monthly."
+        },
+        {
+          "text": "The National Budget Statement",
+          "isCorrect": false,
+          "rationale": "The budget is a yearly financial plan presented by the Minister, not a monthly procurement document from the PPA."
+        },
+        {
+          "text": "The Register of Debarred Firms",
+          "isCorrect": false,
+          "rationale": "While the PPA maintains a list of debarred firms, it is communicated regularly but is not the primary monthly bulletin for invitations to tender."
+        }
+      ],
+      "hint": "This publication shares the name of a common type of periodic official news report."
+    },
+    {
+      "question": "Under the 2016 Amendment (Act 914), which category in the First Schedule includes 'Special Constitutional Bodies' like the Legislature and Judiciary?",
+      "answerOptions": [
+        {
+          "text": "Category A",
+          "isCorrect": true,
+          "rationale": "Category A is reserved for high-level constitutional bodies and the Bank of Ghana to distinguish their procurement structures."
+        },
+        {
+          "text": "Category B",
+          "isCorrect": false,
+          "rationale": "Category B includes Ministries, State Owned Enterprises, and Regional Coordinating Councils."
+        },
+        {
+          "text": "Category C",
+          "isCorrect": false,
+          "rationale": "Category C focuses on subvented agencies, teaching hospitals, and tertiary institutions."
+        },
+        {
+          "text": "Category F",
+          "isCorrect": false,
+          "rationale": "Category F is assigned to Metropolitan, Municipal, and District Assemblies."
+        }
+      ],
+      "hint": "These are the highest-ranking state institutions in the schedule's hierarchy."
+    },
+    {
+      "question": "What is the primary function of a 'Tender Review Board' within the procurement structures?",
+      "answerOptions": [
+        {
+          "text": "To provide concurrent approval for contract award recommendations",
+          "isCorrect": true,
+          "rationale": "Tender Review Boards act as an oversight layer to verify that the selection process complied with the Act before the contract is finalized."
+        },
+        {
+          "text": "To conduct the actual technical evaluation of all submitted bids",
+          "isCorrect": false,
+          "rationale": "Technical evaluation is performed by a separate Tender Evaluation Panel, not the Review Board."
+        },
+        {
+          "text": "To draft the standard tender documents used by the entity",
+          "isCorrect": false,
+          "rationale": "The PPA drafts standard documents; the Review Board only reviews specific award recommendations."
+        },
+        {
+          "text": "To serve as the final court of appeal for all criminal procurement offences",
+          "isCorrect": false,
+          "rationale": "Procurement offences are handled by the legal system; the Review Board handles administrative approvals."
+        }
+      ],
+      "hint": "They act as a secondary check on the decisions made by an entity's tender committee."
+    },
+    {
+      "question": "A supplier is found to have offered an inducement to a procurement officer. Which action can the Board take under Section 3 of the Act?",
+      "answerOptions": [
+        {
+          "text": "Investigate and debar the supplier from future procurement practice",
+          "isCorrect": true,
+          "rationale": "The Board has the power to protect the public fund by banning unethical firms from participating in government contracts."
+        },
+        {
+          "text": "Unilaterally increase the supplier's contract price as a penalty",
+          "isCorrect": false,
+          "rationale": "Increasing a contract price would waste public funds; the penalty for inducements is disqualification or debarment."
+        },
+        {
+          "text": "Require the supplier to hire only government-appointed consultants",
+          "isCorrect": false,
+          "rationale": "The Act does not provide for forced hiring; it focuses on ethical conduct and fair competition."
+        },
+        {
+          "text": "Directly imprison the supplier's CEO for a minimum of ten years",
+          "isCorrect": false,
+          "rationale": "While the Act defines offences, the Board itself lacks the judicial power to imprison; it uses administrative penalties like debarment."
+        }
+      ],
+      "hint": "Think about the Board's authority to exclude certain actors from the marketplace."
+    },
+    {
+      "question": "The 'Rule of Necessity' mentioned in PPA literature is often applied in which specific context?",
+      "answerOptions": [
+        {
+          "text": "Dispute resolution and administrative reviews",
+          "isCorrect": true,
+          "rationale": "This rule allows for decisions to be made even when some procedural stalemates occur, ensuring the system continues to function."
+        },
+        {
+          "text": "Establishing the annual threshold for restricted tendering",
+          "isCorrect": false,
+          "rationale": "Thresholds are established by Schedules and Legislative Instruments, not the 'Rule of Necessity'."
+        },
+        {
+          "text": "Exempting a foreign aid project from all local taxes",
+          "isCorrect": false,
+          "rationale": "Tax exemptions for foreign aid are typically governed by international agreements, not this specific procurement rule."
+        },
+        {
+          "text": "Deciding which political party members sit on the PPA Board",
+          "isCorrect": false,
+          "rationale": "Board membership is based on specific qualifications and presidential nomination defined in the Act, not a 'necessity' rule."
+        }
+      ],
+      "hint": "This concept helps prevent a 'stalemate' in critical administrative tasks."
+    },
+    {
+      "question": "What is required of a procurement entity if they seek to use 'Two-Stage Tendering'?",
+      "answerOptions": [
+        {
+          "text": "The entity cannot prepare a complete set of technical specifications initially",
+          "isCorrect": true,
+          "rationale": "Two-stage tendering is used when an entity needs to discuss requirements with tenderers to reach a final technical solution."
+        },
+        {
+          "text": "The contract value must be below the national competitive threshold",
+          "isCorrect": false,
+          "rationale": "Two-stage tendering is a method based on technical complexity, not just the monetary value of the contract."
+        },
+        {
+          "text": "The entity must only invite suppliers that have previously won contracts",
+          "isCorrect": false,
+          "rationale": "This would violate the principles of fairness and open competition."
+        },
+        {
+          "text": "A minimum of ten different stages must be completed before award",
+          "isCorrect": false,
+          "rationale": "The method is specifically called 'Two-Stage' because it involves an initial technical proposal followed by a final bid."
+        }
+      ],
+      "hint": "This method is useful for complex projects where the 'how' is not yet fully determined."
+    },
+    {
+      "question": "According to the Public Financial Management Act, 2016, a 'multi-year contract' is defined as a purchase of goods or services for a period of more than...",
+      "answerOptions": [
+        {
+          "text": "One program year",
+          "isCorrect": true,
+          "rationale": "PFM law defines multi-year commitments based on whether they span beyond a single financial or program cycle."
+        },
+        {
+          "text": "Six months",
+          "isCorrect": false,
+          "rationale": "Short-term contracts are typically handled within a single budget cycle and are not considered multi-year."
+        },
+        {
+          "text": "Ten years",
+          "isCorrect": false,
+          "rationale": "While some contracts are that long, the legal definition of 'multi-year' begins much earlier, at anything exceeding one year."
+        },
+        {
+          "text": "The term of the current Parliament",
+          "isCorrect": false,
+          "rationale": "Procurement definitions are based on fiscal/program years rather than political election cycles."
+        }
+      ],
+      "hint": "The definition depends on the standard length of a single budget or program cycle."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "Public Procurement Authority (PPA) Ghana",
+  "children": [
+    {
+      "name": "About Us",
+      "children": [
+        {
+          "name": "Mission Statement"
+        },
+        {
+          "name": "Functions and Regulatory Role"
+        },
+        {
+          "name": "PPA Board and Secretariat"
+        },
+        {
+          "name": "History of Procurement Reform"
+        }
+      ]
+    },
+    {
+      "name": "Procurement Structures",
+      "children": [
+        {
+          "name": "Procurement Entities"
+        },
+        {
+          "name": "Tender Committees"
+        },
+        {
+          "name": "Tender Evaluation Panels"
+        },
+        {
+          "name": "Tender Review Boards"
+        }
+      ]
+    },
+    {
+      "name": "Methods of Procurement",
+      "children": [
+        {
+          "name": "Competitive Tendering"
+        },
+        {
+          "name": "Two-stage Tendering"
+        },
+        {
+          "name": "Restricted Tendering"
+        },
+        {
+          "name": "Single Source Procurement"
+        },
+        {
+          "name": "Request for Quotations"
+        },
+        {
+          "name": "Selection of Consultants"
+        }
+      ]
+    },
+    {
+      "name": "Procurement Rules",
+      "children": [
+        {
+          "name": "Annual Procurement Planning"
+        },
+        {
+          "name": "Qualification of Tenderers"
+        },
+        {
+          "name": "Description of Goods and Services"
+        },
+        {
+          "name": "Record of Proceedings"
+        },
+        {
+          "name": "Language and Communications"
+        }
+      ]
+    },
+    {
+      "name": "Tendering Procedures",
+      "children": [
+        {
+          "name": "Invitation and Prequalification"
+        },
+        {
+          "name": "Submission of Tenders"
+        },
+        {
+          "name": "Tender Securities"
+        },
+        {
+          "name": "Opening and Examination"
+        },
+        {
+          "name": "Evaluation and Comparison"
+        }
+      ]
+    },
+    {
+      "name": "Review and Complaints",
+      "children": [
+        {
+          "name": "Right to Review"
+        },
+        {
+          "name": "Administrative Review by Board"
+        },
+        {
+          "name": "Suspension of Proceedings"
+        },
+        {
+          "name": "Appeals and Complaints Portal"
+        }
+      ]
+    },
+    {
+      "name": "Disposal of Public Assets",
+      "children": [
+        {
+          "name": "Authority to Dispose"
+        },
+        {
+          "name": "Public Auction"
+        },
+        {
+          "name": "Public Tender Sale"
+        },
+        {
+          "name": "Destruction or Transfer"
+        }
+      ]
+    },
+    {
+      "name": "Special Initiatives",
+      "children": [
+        {
+          "name": "GHANEPS (e-GP)"
+        },
+        {
+          "name": "Capacity Building and Training"
+        },
+        {
+          "name": "Margin of Preference"
+        },
+        {
+          "name": "Environmental Protection"
+        }
+      ]
+    }
+  ]
+}

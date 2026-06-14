@@ -1,0 +1,252 @@
+{
+  "name": "GWCL Distribution Operations SOP",
+  "children": [
+    {
+      "name": "Bursts and Leakages",
+      "children": [
+        {
+          "name": "Types",
+          "children": [
+            {
+              "name": "Mains failures"
+            },
+            {
+              "name": "Storage tank overflows"
+            },
+            {
+              "name": "Service connection leaks"
+            },
+            {
+              "name": "Appurtenance failures"
+            }
+          ]
+        },
+        {
+          "name": "Causes",
+          "children": [
+            {
+              "name": "Aged pipes"
+            },
+            {
+              "name": "Corrosion"
+            },
+            {
+              "name": "Water hammer"
+            },
+            {
+              "name": "Vandalism"
+            }
+          ]
+        },
+        {
+          "name": "Repair Procedure",
+          "children": [
+            {
+              "name": "Rapid response & Mapping"
+            },
+            {
+              "name": "Mobilization"
+            },
+            {
+              "name": "Site protection"
+            },
+            {
+              "name": "Excavation"
+            },
+            {
+              "name": "Repair work execution"
+            },
+            {
+              "name": "Testing & Completion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pipe Laying Works",
+      "children": [
+        {
+          "name": "Mains Extension Guidelines",
+          "children": [
+            {
+              "name": "Funding sources"
+            },
+            {
+              "name": "Hydraulic modeling"
+            },
+            {
+              "name": "Design approval"
+            }
+          ]
+        },
+        {
+          "name": "Excavation & Bedding",
+          "children": [
+            {
+              "name": "Agency permits"
+            },
+            {
+              "name": "Right of Way alignment"
+            },
+            {
+              "name": "Sand bedding specs"
+            }
+          ]
+        },
+        {
+          "name": "Handling & Storage",
+          "children": [
+            {
+              "name": "Transport restraints"
+            },
+            {
+              "name": "Stack height limits"
+            },
+            {
+              "name": "Sunlight protection"
+            }
+          ]
+        },
+        {
+          "name": "Installation",
+          "children": [
+            {
+              "name": "Joining uPVC/HDPE/DI"
+            },
+            {
+              "name": "Thrust blocks"
+            },
+            {
+              "name": "Backfilling & Compaction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Valves and Hydrants",
+      "children": [
+        {
+          "name": "Gate & Sluice Valves",
+          "children": [
+            {
+              "name": "Isolation application"
+            },
+            {
+              "name": "uPVC/HDPE/Steel procedures"
+            },
+            {
+              "name": "Operational requirements"
+            }
+          ]
+        },
+        {
+          "name": "Air Valves",
+          "children": [
+            {
+              "name": "High point siting"
+            },
+            {
+              "name": "Negative pressure control"
+            }
+          ]
+        },
+        {
+          "name": "Fire Hydrants",
+          "children": [
+            {
+              "name": "Fire Service coordination"
+            },
+            {
+              "name": "Duck foot bend installation"
+            },
+            {
+              "name": "Maintenance schedule"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quality & Maintenance",
+      "children": [
+        {
+          "name": "Flushing",
+          "children": [
+            {
+              "name": "Debris removal"
+            },
+            {
+              "name": "Biofilm elimination"
+            },
+            {
+              "name": "Pre-flushing plan"
+            }
+          ]
+        },
+        {
+          "name": "Disinfection",
+          "children": [
+            {
+              "name": "Chlorine dosage (50mg/L)"
+            },
+            {
+              "name": "24hr contact time"
+            },
+            {
+              "name": "Bacteriological analysis"
+            }
+          ]
+        },
+        {
+          "name": "Pressure Testing",
+          "children": [
+            {
+              "name": "Hydrostatic testing"
+            },
+            {
+              "name": "1.5x design pressure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meter Installation & NSC",
+      "children": [
+        {
+          "name": "Water Meters",
+          "children": [
+            {
+              "name": "Mechanical meters"
+            },
+            {
+              "name": "Electromagnetic sensors"
+            },
+            {
+              "name": "Strainer requirements"
+            }
+          ]
+        },
+        {
+          "name": "New Service Connection",
+          "children": [
+            {
+              "name": "Application process"
+            },
+            {
+              "name": "Premises inspection"
+            },
+            {
+              "name": "Tapping procedures"
+            },
+            {
+              "name": "Road crossing permits"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

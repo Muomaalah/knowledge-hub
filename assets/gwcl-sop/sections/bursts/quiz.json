@@ -1,0 +1,265 @@
+{
+  "title": "Water Main Quiz",
+  "questions": [
+    {
+      "question": "According to AWWA C651-14 standards, which category of repair describes a situation where a leak clamp is installed on a fully charged pipe while maintaining positive pressure?",
+      "answerOptions": [
+        {
+          "text": "Category 1",
+          "isCorrect": true,
+          "rationale": "This category applies to controlled repairs where positive pressure prevents groundwater from entering the pipe, thus requiring no bacteriological sampling."
+        },
+        {
+          "text": "Category 2",
+          "isCorrect": false,
+          "rationale": "This classification involves depressurizing the main after the trench is dewatered but does not involve cutting the pipe open."
+        },
+        {
+          "text": "Category 3",
+          "isCorrect": false,
+          "rationale": "This refers to uncontrolled breaks where the interior of the pipe is exposed to trench water or soil, posing a high risk to public health."
+        },
+        {
+          "text": "Category 4",
+          "isCorrect": false,
+          "rationale": "The standard risk-based system for water main repairs typically utilizes three distinct categories rather than four."
+        }
+      ],
+      "hint": "Consider the risk level associated with repairs conducted while the system remains fully pressurized."
+    },
+    {
+      "question": "What is the recommended minimum scouring velocity when flushing a water main that has been depressurized for repairs?",
+      "answerOptions": [
+        {
+          "text": "$1.5\\text{ fps}$",
+          "isCorrect": false,
+          "rationale": "While this velocity moves water, it is generally insufficient to provide the necessary scouring force to remove particulates and biofilm."
+        },
+        {
+          "text": "$3.0\\text{ fps}$",
+          "isCorrect": true,
+          "rationale": "This velocity, equivalent to approximately $0.91\\text{ m/s}$, is the standard requirement to effectively scour out debris and contaminants introduced during an uncontrolled break."
+        },
+        {
+          "text": "$5.0\\text{ fps}$",
+          "isCorrect": false,
+          "rationale": "This higher velocity is often targeted for unidirectional flushing (UDF) programs rather than the minimum requirement for post-repair recovery."
+        },
+        {
+          "text": "$10.0\\text{ fps}$",
+          "isCorrect": false,
+          "rationale": "Velocities this high can cause excessive system stress or water hammer and are far beyond the standard scouring guidelines."
+        }
+      ],
+      "hint": "The required velocity is measured in feet per second and is intended to ensure particulates are moved out of the system."
+    },
+    {
+      "question": "What concentration of chlorine solution is specified for spraying or swabbing the interior surfaces of existing pipes and repair materials?",
+      "answerOptions": [
+        {
+          "text": "$0.1\\%$",
+          "isCorrect": false,
+          "rationale": "This concentration is too low to ensure rapid disinfection of exposed tools and pipe surfaces in a trench environment."
+        },
+        {
+          "text": "$1\\%$",
+          "isCorrect": true,
+          "rationale": "A $1\\%$ solution (approximately $10,000\\text{ mg/L}$) is the standard concentration for localized disinfection of fittings, tools, and pipe interiors before assembly."
+        },
+        {
+          "text": "$5\\%$",
+          "isCorrect": false,
+          "rationale": "This concentration is unnecessarily high for swabbing and may pose handling hazards for maintenance crews."
+        },
+        {
+          "text": "$10\\%$",
+          "isCorrect": false,
+          "rationale": "This exceeds the standard recommendations for surface disinfection and is typically reserved for extreme decontamination scenarios or as a concentrate."
+        }
+      ],
+      "hint": "This percentage corresponds to a common strength used for localized disinfection of tools and fittings."
+    },
+    {
+      "question": "Why is air testing specifically NOT recommended for use in water distribution pipelines?",
+      "answerOptions": [
+        {
+          "text": "Air molecules are too small to detect leaks",
+          "isCorrect": false,
+          "rationale": "Air is actually very sensitive to pressure drops; the restriction is based on safety rather than sensitivity."
+        },
+        {
+          "text": "Additional safety precautions are required due to the hazards of compressed gas",
+          "isCorrect": true,
+          "rationale": "Compressed air stores significantly more energy than water, making a pipe failure during testing much more dangerous and potentially explosive."
+        },
+        {
+          "text": "Air reacts with PVC pipe causing it to become brittle",
+          "isCorrect": false,
+          "rationale": "The restriction is primarily an operational safety concern regarding stored energy rather than a chemical reaction with the pipe material."
+        },
+        {
+          "text": "Air cannot accurately measure the scouring velocity",
+          "isCorrect": false,
+          "rationale": "Scouring velocity is a flushing concept, whereas air testing is a leakage assessment concept, making this comparison irrelevant."
+        }
+      ],
+      "hint": "Think about the physical differences in stored energy between compressed air and pressurized water."
+    },
+    {
+      "question": "In the allowable leakage formula $L = \\frac{S \\cdot D \\cdot P^{1/2}}{148,000}$, what does the variable $P$ represent?",
+      "answerOptions": [
+        {
+          "text": "The pipe material coefficient",
+          "isCorrect": false,
+          "rationale": "Material properties are usually accounted for in the constant divisor or separate standards, not the $P$ variable."
+        },
+        {
+          "text": "The test pressure in $\\text{psig}$",
+          "isCorrect": true,
+          "rationale": "The allowable leakage is proportional to the square root of the average test pressure maintained during the evaluation period."
+        },
+        {
+          "text": "The total volume of the pipe segment",
+          "isCorrect": false,
+          "rationale": "Pipe volume relates to the diameter and length but is not the specific value substituted for $P$ in this leakage calculation."
+        },
+        {
+          "text": "The number of joints in the segment",
+          "isCorrect": false,
+          "rationale": "While joints are critical for leakage, they are represented by the variable $N$ in alternative versions of the formula, such as the AWWA C600 standard."
+        }
+      ],
+      "hint": "This variable accounts for the force driving water through any potential defects or joints."
+    },
+    {
+      "question": "Which of the following is considered a primary cause of bursts in otherwise structurally sound water mains?",
+      "answerOptions": [
+        {
+          "text": "Low system pressure",
+          "isCorrect": false,
+          "rationale": "Low pressure typically reduces the stress on pipes, whereas high or fluctuating pressure is a more common cause of failure."
+        },
+        {
+          "text": "Improper installation",
+          "isCorrect": true,
+          "rationale": "Research indicates that even healthy pipes often fail due to errors in bedding, jointing, or installation techniques."
+        },
+        {
+          "text": "Use of cement-mortar linings",
+          "isCorrect": false,
+          "rationale": "Cement-mortar linings are a protective feature used to prevent internal corrosion, not a cause of structural failure."
+        },
+        {
+          "text": "Presence of a disinfectant residual",
+          "isCorrect": false,
+          "rationale": "Chlorine residuals protect public health and do not cause the mechanical failures associated with pipe bursts."
+        }
+      ],
+      "hint": "Consider the human factors and procedural steps that occur before a pipe is even put into service."
+    },
+    {
+      "question": "To prevent contamination during a repair, how far should a trench be dewatered before a shutdown occurs?",
+      "answerOptions": [
+        {
+          "text": "To the level of the pipe crown",
+          "isCorrect": false,
+          "rationale": "Maintaining water at the top of the pipe still allows for potential contamination of the joints and bottom of the pipe if pressure is lost."
+        },
+        {
+          "text": "Below the pipe invert",
+          "isCorrect": true,
+          "rationale": "Dewatering below the bottom of the pipe (the invert) ensures that no trench water can enter the main once it is depressurized and opened."
+        },
+        {
+          "text": "To the ground surface level",
+          "isCorrect": false,
+          "rationale": "This level is insufficient as the pipe remains submerged in the trench water, allowing for immediate contamination upon depressurization."
+        },
+        {
+          "text": "At least 5 feet away from the repair site",
+          "isCorrect": false,
+          "rationale": "Dewatering refers to the vertical water level within the excavation rather than the horizontal distance from the break."
+        }
+      ],
+      "hint": "Consider the vertical point that must be reached to ensure the entire pipe exterior is dry."
+    },
+    {
+      "question": "What is the primary purpose of pressure management in a water distribution system regarding Non-Revenue Water (NRW)?",
+      "answerOptions": [
+        {
+          "text": "To increase the registration accuracy of old water meters",
+          "isCorrect": false,
+          "rationale": "Meter accuracy is typically related to flow profiles and sizing rather than the general reduction of system pressure."
+        },
+        {
+          "text": "To reduce the volume of water lost through existing leaks and decrease the frequency of new bursts",
+          "isCorrect": true,
+          "rationale": "Lowering excess pressure reduces the stress on aging infrastructure and decreases the flow rate through any holes or cracks in the system."
+        },
+        {
+          "text": "To ensure that fire hydrants have the highest possible discharge velocity",
+          "isCorrect": false,
+          "rationale": "Pressure management often involves reducing pressure, which can actually lower discharge velocities, though fire flow requirements must still be met."
+        },
+        {
+          "text": "To prevent the formation of biofilm in the pipe network",
+          "isCorrect": false,
+          "rationale": "Biofilm control is primarily handled through disinfection residuals and flushing, not through pressure regulation alone."
+        }
+      ],
+      "hint": "Focus on how the physics of pressure affects the volume of escaping water and the mechanical stress on pipes."
+    },
+    {
+      "question": "For Category 3 uncontrolled breaks, what additional requirement must be met before returning the main to service if contamination is suspected?",
+      "answerOptions": [
+        {
+          "text": "Issuance of a boil water advisory and bacteriological sampling",
+          "isCorrect": true,
+          "rationale": "High-risk situations where debris or trench water entered the pipe necessitate testing and public notification to ensure safety."
+        },
+        {
+          "text": "Installation of an automatic flushing valve",
+          "isCorrect": false,
+          "rationale": "While beneficial for long-term maintenance, this is not a mandatory emergency requirement for responding to an uncontrolled break."
+        },
+        {
+          "text": "Reduction of the chlorine residual to zero",
+          "isCorrect": false,
+          "rationale": "Chlorine residuals should be maintained or restored, not eliminated, to protect the water quality after a repair."
+        },
+        {
+          "text": "Immediate backfilling with foreign materials before testing",
+          "isCorrect": false,
+          "rationale": "Testing and disinfection must be verified before the site is fully backfilled to ensure the repair is sound and sanitary."
+        }
+      ],
+      "hint": "Think about the necessary steps to verify water safety and protect consumers after a high-risk event."
+    },
+    {
+      "question": "What specific advice should be given to customers in the impacted area after a depressurized repair is completed?",
+      "answerOptions": [
+        {
+          "text": "Discontinue use of all water filters",
+          "isCorrect": false,
+          "rationale": "Filters do not need to be discontinued; rather, the plumbing needs to be cleared of any temporary sediment or discolored water."
+        },
+        {
+          "text": "Flush internal plumbing until the water is clear",
+          "isCorrect": true,
+          "rationale": "This ensures that any air or sediment introduced during the street repair is cleared from the building's private lines before consumption."
+        },
+        {
+          "text": "Boil all water for exactly 5 minutes",
+          "isCorrect": false,
+          "rationale": "While a boil water advisory might be in effect, the specific duration of boiling varies by local regulation, and '5 minutes' is not a universal standard in the text."
+        },
+        {
+          "text": "Avoid using hot water for 48 hours",
+          "isCorrect": false,
+          "rationale": "Customers are typically advised to flush their lines immediately, not to wait for a prolonged period before using hot water."
+        }
+      ],
+      "hint": "The goal is for the customer to clear any temporary debris from their own pipes."
+    }
+  ]
+}

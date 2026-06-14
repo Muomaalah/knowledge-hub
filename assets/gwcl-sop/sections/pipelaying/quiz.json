@@ -1,0 +1,526 @@
+{
+  "title": "Pipeline Quiz",
+  "questions": [
+    {
+      "question": "According to the GWCL guidelines, what is the maximum amount of time a trench should remain open to prevent cave-ins and re-excavation costs?",
+      "answerOptions": [
+        {
+          "text": "One day",
+          "isCorrect": false,
+          "rationale": "While shorter is safer, the specific guideline allows for a slightly longer duration before it is considered a violation of the standard procedure."
+        },
+        {
+          "text": "Two days",
+          "isCorrect": true,
+          "rationale": "The standard operating procedure states that trenches shall not be opened for more than two days in advance to avoid cave-ins."
+        },
+        {
+          "text": "Five days",
+          "isCorrect": false,
+          "rationale": "Five days is often the timeframe required for concrete curing of thrust blocks, but is too long to safely leave an un-shored trench open."
+        },
+        {
+          "text": "One week",
+          "isCorrect": false,
+          "rationale": "Leaving a trench open for a week significantly increases the risk of instability and contamination."
+        }
+      ],
+      "hint": "Consider the logistical balance between advance preparation and soil stability."
+    },
+    {
+      "question": "When calculating the minimum width of a trench for pipeline installation, what factor must be added to the pipe diameter ($D$)?",
+      "text": "When calculating the minimum width of a trench for pipeline installation, what factor must be added to the pipe diameter ($D$)?",
+      "answerOptions": [
+        {
+          "text": "$0.2$m",
+          "isCorrect": false,
+          "rationale": "This distance would not provide sufficient space for workmen or mechanical compaction equipment to operate effectively on both sides of the pipe."
+        },
+        {
+          "text": "$0.4$m",
+          "isCorrect": true,
+          "rationale": "The guidelines specify that the width shall not be less than the pipe diameter plus $0.4$m to allow for proper side-fill compaction."
+        },
+        {
+          "text": "$0.6$m",
+          "isCorrect": false,
+          "rationale": "While providing more space is generally safer, the minimum requirement defined in the source material is lower."
+        },
+        {
+          "text": "$1.0$m",
+          "isCorrect": false,
+          "rationale": "This value represents the minimum clearance required from the pipe surface to the ground level, not the side-to-side width."
+        }
+      ],
+      "hint": "The added width is intended to facilitate the entry of compaction tools alongside the pipe."
+    },
+    {
+      "question": "What is the required sand bedding thickness and cover for a pipeline laid in rocky ground conditions?",
+      "answerOptions": [
+        {
+          "text": "100mm bed and 300mm cover",
+          "isCorrect": false,
+          "rationale": "A 100mm bed is the standard for normal ground, but rocky ground requires more cushioning to prevent point-loading."
+        },
+        {
+          "text": "300mm bed and 300mm cover",
+          "isCorrect": true,
+          "rationale": "Rocky ground requires a thicker sand bed of 300mm to protect the pipe from sharp edges, along with 300mm of cover."
+        },
+        {
+          "text": "200mm bed and 200mm cover",
+          "isCorrect": false,
+          "rationale": "These values do not align with the specific protective layers prescribed for either normal or rocky ground in the SOP."
+        },
+        {
+          "text": "150mm bed and 450mm cover",
+          "isCorrect": false,
+          "rationale": "While a deeper cover might be used in high-traffic areas, it is not the standard specification for rocky ground bedding."
+        }
+      ],
+      "hint": "Rocky ground requires a thicker bottom layer to ensure the pipe does not rest on sharp protrusions."
+    },
+    {
+      "question": "How should pipes of different diameters and pressure ratings be stacked during storage to ensure safety?",
+      "answerOptions": [
+        {
+          "text": "Smaller diameters and lower ratings at the bottom",
+          "isCorrect": false,
+          "rationale": "Placing smaller or weaker pipes at the bottom would lead to structural damage or collapse of the stack due to the weight above."
+        },
+        {
+          "text": "Larger diameters and higher ratings at the bottom",
+          "isCorrect": true,
+          "rationale": "The most stable configuration involves placing the heaviest and strongest pipes at the base to support the load of the stack."
+        },
+        {
+          "text": "Alternative layering of large and small diameters",
+          "isCorrect": false,
+          "rationale": "This approach is specifically prohibited as nesting pipes inside one another or mixing sizes haphazardly compromises safety and handling."
+        },
+        {
+          "text": "High-Density Polyethylene (HDPE) always at the bottom",
+          "isCorrect": false,
+          "rationale": "The stacking order is determined by size and rating rather than material type alone."
+        }
+      ],
+      "hint": "Think about the center of gravity and the weight-bearing capacity of the lower layers."
+    },
+    {
+      "question": "Which of the following is a prohibited practice when handling and transporting pipes at a job site?",
+      "answerOptions": [
+        {
+          "text": "Dragging the pipes along the ground",
+          "isCorrect": true,
+          "rationale": "The manual explicitly states that pipes shall never be dragged along the ground or road to prevent surface damage and structural weakening."
+        },
+        {
+          "text": "Using webbing slings for lifting",
+          "isCorrect": false,
+          "rationale": "Webbing slings or belts are the recommended tool for mechanical lifting as they minimize metal-to-pipe contact."
+        },
+        {
+          "text": "Securing pipes with wooden battens",
+          "isCorrect": false,
+          "rationale": "Wooden battens are required during transport to prevent movement and damage between layers of pipe."
+        },
+        {
+          "text": "Placing larger diameter pipes at the bottom of the load",
+          "isCorrect": false,
+          "rationale": "This is a correct safety procedure to ensure a stable load during transportation."
+        }
+      ],
+      "hint": "Avoid any action that causes friction or abrasion against the external wall of the pipe."
+    },
+    {
+      "question": "What is the maximum allowed stack height for pipes in a storage yard?",
+      "answerOptions": [
+        {
+          "text": "1 meter",
+          "isCorrect": false,
+          "rationale": "While safer, this height is more restrictive than the maximum limit allowed by the standard operations manual."
+        },
+        {
+          "text": "2 meters",
+          "isCorrect": true,
+          "rationale": "The GWCL standard operating procedure limits the maximum stack height to 2 meters to prevent instability and excessive loading on bottom pipes."
+        },
+        {
+          "text": "3 meters",
+          "isCorrect": false,
+          "rationale": "A 3-meter stack would likely exceed the weight capacity of the lower pipes and increase the risk of a dangerous collapse."
+        },
+        {
+          "text": "4 meters",
+          "isCorrect": false,
+          "rationale": "This height is significantly beyond safety standards and would likely require specialized heavy-duty racking not mentioned in the source."
+        }
+      ],
+      "hint": "The limit is set to a height that an average person could potentially reach without specialized scaffolding."
+    },
+    {
+      "question": "In what direction should the bell (socket) end of the pipe be placed during installation?",
+      "answerOptions": [
+        {
+          "text": "Away from the direction of work",
+          "isCorrect": false,
+          "rationale": "This would force the installer to push the bell onto a fixed spigot, which is much more difficult than inserting a spigot into a fixed bell."
+        },
+        {
+          "text": "Towards the direction of work",
+          "isCorrect": true,
+          "rationale": "The spigot end enters the bell end of the previously laid section; therefore, the next bell must face forward to receive the following pipe."
+        },
+        {
+          "text": "Alternating directions for each section",
+          "isCorrect": false,
+          "rationale": "Alternating directions would make joining impossible without specialized double-spigot or double-bell adapters."
+        },
+        {
+          "text": "It depends on the slope of the trench",
+          "isCorrect": false,
+          "rationale": "While slope affects many things, the standard orientation for efficient assembly is based on the sequence of progress."
+        }
+      ],
+      "hint": "Consider which end must be 'open' and waiting to receive the next piece of the pipeline."
+    },
+    {
+      "question": "When installing concrete thrust blocks, what is the critical requirement for the pouring process?",
+      "answerOptions": [
+        {
+          "text": "They must be cast in-situ against undisturbed soil",
+          "isCorrect": true,
+          "rationale": "Thrust blocks rely on the bearing capacity of the soil to resist movement; therefore, they must be poured directly against the native, undisturbed trench wall."
+        },
+        {
+          "text": "They must be pre-cast in a factory for quality control",
+          "isCorrect": false,
+          "rationale": "Pre-cast blocks are explicitly disallowed because they cannot provide the same continuous contact with the irregular surface of the trench wall."
+        },
+        {
+          "text": "They should be separated from the pipe by a plastic membrane",
+          "isCorrect": false,
+          "rationale": "While some movement is allowed for, the source specifies pouring the concrete to fill in around the fitting."
+        },
+        {
+          "text": "They must be reinforced with steel rebar for all pipe sizes",
+          "isCorrect": false,
+          "rationale": "The source specifies 'mass concrete' (Grade C15), which typically refers to unreinforced concrete used for weight and bearing."
+        }
+      ],
+      "hint": "The block's effectiveness depends on its ability to transfer force directly to the surrounding earth."
+    },
+    {
+      "question": "During the backfilling process, what is the maximum thickness allowed for each compacted layer above the initial sand cover?",
+      "answerOptions": [
+        {
+          "text": "50mm to 75mm",
+          "isCorrect": false,
+          "rationale": "These layers are thinner than required and would unnecessarily increase the labor and time required for compaction."
+        },
+        {
+          "text": "100mm to 150mm",
+          "isCorrect": true,
+          "rationale": "The SOP specifies filling the remainder of the trench in layers of 100mm to 150mm, with each layer being thoroughly compacted."
+        },
+        {
+          "text": "200mm to 300mm",
+          "isCorrect": false,
+          "rationale": "Layers this thick often cannot be compacted thoroughly with manual or light mechanical equipment, leading to future settlement."
+        },
+        {
+          "text": "500mm",
+          "isCorrect": false,
+          "rationale": "A half-meter layer is far too thick for effective air removal and structural density."
+        }
+      ],
+      "hint": "Effective compaction requires building the soil density in relatively thin, manageable increments."
+    },
+    {
+      "question": "What is the first step in the seven-phase butt welding process for High-Density Polyethylene (HDPE) pipes?",
+      "answerOptions": [
+        {
+          "text": "Trimming of the pipe ends",
+          "isCorrect": false,
+          "rationale": "Trimming occurs second to ensure that the previously aligned pipes have perfectly clean and parallel faces."
+        },
+        {
+          "text": "Alignment of the pipe",
+          "isCorrect": true,
+          "rationale": "According to the GWCL 'phases of Butt welding' diagram, the first step is the proper alignment of the pipe sections."
+        },
+        {
+          "text": "Cold matching of the pipes",
+          "isCorrect": false,
+          "rationale": "Cold matching is the third step, used to verify the alignment and trimming before any heat is applied."
+        },
+        {
+          "text": "Cleaning of surfaces",
+          "isCorrect": false,
+          "rationale": "Surface cleaning is the fourth step, performed just before the fusion process to remove any last contaminants."
+        }
+      ],
+      "hint": "Before you can cut or heat the pipe, it must be held in a straight line relative to the joining machine."
+    },
+    {
+      "question": "If a pipeline is being installed and an HDPE section needs to be joined to an existing PVC section using mechanical couplings, what additional component is required to prevent 'joint pull-out'?",
+      "answerOptions": [
+        {
+          "text": "Epoxy adhesive",
+          "isCorrect": false,
+          "rationale": "Adhesives are not used for structural restraint on these pipe materials; they rely on mechanical or fusion methods."
+        },
+        {
+          "text": "Structural flex restraints electro-fused to the pipe",
+          "isCorrect": true,
+          "rationale": "Because HDPE is subject to creep, standard mechanical joints lose grip; structural flex restraints are required on both sides to prevent the pipe from pulling out."
+        },
+        {
+          "text": "Lead-based caulking",
+          "isCorrect": false,
+          "rationale": "Lead caulking was an old method for cast iron bell and spigot joints and is not compatible with modern plastic pipelines."
+        },
+        {
+          "text": "Wait for thermal expansion to seal the gap",
+          "isCorrect": false,
+          "rationale": "Thermal expansion actually increases the risk of movement; the joint must be structurally fixed against these forces."
+        }
+      ],
+      "hint": "Plastic pipes have 'viscoelastic' properties that cause them to change shape or move under sustained stress."
+    },
+    {
+      "question": "A contractor is storing socketed pipes in a stack. What is the correct way to arrange the sockets according to industry best practices?",
+      "answerOptions": [
+        {
+          "text": "All sockets facing the same direction",
+          "isCorrect": false,
+          "rationale": "This causes the stack to become uneven and slanted, placing excessive weight on the bell ends."
+        },
+        {
+          "text": "Sockets placed alternatively (alternating ends)",
+          "isCorrect": true,
+          "rationale": "Alternating the socket positions ensures the stack remains level and prevents the wider sockets from carrying the full weight of the pipes."
+        },
+        {
+          "text": "Sockets nested inside the spigots of the pipe below",
+          "isCorrect": false,
+          "rationale": "The manual specifically prohibits nesting pipes of different diameters inside each other for storage."
+        },
+        {
+          "text": "Sockets resting directly on the ground",
+          "isCorrect": false,
+          "rationale": "Pipes must be stored on wooden battens to avoid direct contact with the ground and sharp objects."
+        }
+      ],
+      "hint": "Consider how to maintain a flat, level surface when stacking pipes with one end wider than the other."
+    },
+    {
+      "question": "What is the maximum duration that HDPE or PVC pipes should be stored under direct sunlight without a protective cover?",
+      "answerOptions": [
+        {
+          "text": "Two weeks",
+          "isCorrect": false,
+          "rationale": "This timeframe is much shorter than the maximum allowed, though immediate protection is always preferable."
+        },
+        {
+          "text": "Two months",
+          "isCorrect": true,
+          "rationale": "Pipes shall not be stored under direct sunlight for more than two months; after this, a protective net or tarpaulin is required."
+        },
+        {
+          "text": "Six months",
+          "isCorrect": false,
+          "rationale": "Extended exposure to UV radiation can degrade plastic materials, making them brittle and prone to failure."
+        },
+        {
+          "text": "One year",
+          "isCorrect": false,
+          "rationale": "Plastics should never be left uncovered for a year as the structural integrity of the polymer chains would be compromised."
+        }
+      ],
+      "hint": "UV radiation can damage the molecular structure of thermoplastic materials over a long period."
+    },
+    {
+      "question": "For a New Service Connection (NSC), what is the minimum required distance that must be maintained from an existing tapping point on the main distribution line?",
+      "answerOptions": [
+        {
+          "text": "$0.5$m",
+          "isCorrect": false,
+          "rationale": "Tapping points too close together can weaken the structural integrity of the main water pipe."
+        },
+        {
+          "text": "1m",
+          "isCorrect": false,
+          "rationale": "While more than $0.5$m, this is still closer than the safety guideline allows to prevent main failures."
+        },
+        {
+          "text": "2m",
+          "isCorrect": true,
+          "rationale": "The operating procedure for road crossings and new connections specifies maintaining a minimum distance of 2m from existing tapping points."
+        },
+        {
+          "text": "5m",
+          "isCorrect": false,
+          "rationale": "This distance is safe but significantly exceeds the minimum requirement defined in the standard."
+        }
+      ],
+      "hint": "Maintaining a specific gap between holes in a pressurized pipe prevents stress fractures."
+    },
+    {
+      "question": "When backfilling a trench that is located within a road right-of-way, what is the governing requirement for final compaction?",
+      "answerOptions": [
+        {
+          "text": "It must meet the compaction requirements of the road agency concerned",
+          "isCorrect": true,
+          "rationale": "Roadways require higher compaction to prevent surface sinking; therefore, the local road agency's standards override general utility standards."
+        },
+        {
+          "text": "It only needs to be hand-tamped until firm",
+          "isCorrect": false,
+          "rationale": "Hand-tamping is insufficient for roadway loads and would lead to pavement failure."
+        },
+        {
+          "text": "It must be saturated with water to achieve 'self-compaction'",
+          "isCorrect": false,
+          "rationale": "Jetting or saturating backfill is often prohibited as it can lead to unstable 'soupy' soil conditions and voids."
+        },
+        {
+          "text": "It follows the same standards as a trench in an open field",
+          "isCorrect": false,
+          "rationale": "The manual explicitly notes that trenches in roads must meet stricter requirements than 'other trenches'."
+        }
+      ],
+      "hint": "Public infrastructure like roads is subject to heavy vehicle loads that the trench must be able to support."
+    },
+    {
+      "question": "What is the maximum permissible shelf life for the rubber gaskets/seals used in pipe joints?",
+      "answerOptions": [
+        {
+          "text": "1 year",
+          "isCorrect": false,
+          "rationale": "Rubber compounds generally last longer than one year if stored correctly away from sunlight and heat."
+        },
+        {
+          "text": "3 years",
+          "isCorrect": true,
+          "rationale": "The GWCL SOP specifies that the maximum shelf life of seals is 3 years to ensure they maintain the necessary elasticity."
+        },
+        {
+          "text": "5 years",
+          "isCorrect": false,
+          "rationale": "By five years, rubber may begin to experience 'dry rot' or loss of compression set, compromising the joint seal."
+        },
+        {
+          "text": "Indefinite, as long as they are kept in the original packaging",
+          "isCorrect": false,
+          "rationale": "Rubber is a degradable organic polymer that will eventually lose its sealing properties even in a package."
+        }
+      ],
+      "hint": "Even when stored in a cool, dark place, elastomeric materials have a limited functional lifespan."
+    },
+    {
+      "question": "When lowering a large diameter pipe into a trench using mechanical equipment, where should the sling be attached?",
+      "answerOptions": [
+        {
+          "text": "At the bell end",
+          "isCorrect": false,
+          "rationale": "Lifting by the bell end creates an unbalanced load and can damage the socket's internal sealing surface."
+        },
+        {
+          "text": "At both ends simultaneously",
+          "isCorrect": false,
+          "rationale": "While possible, the manual identifies a more specific 'single point' procedure for machine-lowered pipes."
+        },
+        {
+          "text": "In the middle of the pipe length",
+          "isCorrect": true,
+          "rationale": "The procedure specifies that for machine-lowered pipes, the sling should be attached in the middle to maintain balance."
+        },
+        {
+          "text": "Around the spigot only",
+          "isCorrect": false,
+          "rationale": "Similar to lifting by the bell, this would cause the pipe to tilt dangerously and could damage the pipe end."
+        }
+      ],
+      "hint": "The goal is to keep the pipe level and minimize stress on the joint-ready ends."
+    },
+    {
+      "question": "Which material is strictly prohibited from being used as backfill material in any pipeline trench?",
+      "answerOptions": [
+        {
+          "text": "Asphalt and concrete debris",
+          "isCorrect": true,
+          "rationale": "All asphalt and concrete debris from road cutting shall not be used as backfill because their sharp edges and lack of compaction potential can damage the pipe."
+        },
+        {
+          "text": "Silty sand",
+          "isCorrect": false,
+          "rationale": "Silty sand can be used if it is clean and recommended by the engineer, although granular sand is preferred."
+        },
+        {
+          "text": "Selected soil from the original excavation",
+          "isCorrect": false,
+          "rationale": "Selected soil is permitted for upper layers of backfill, provided it is free from large/sharp stones."
+        },
+        {
+          "text": "Imported river sand",
+          "isCorrect": false,
+          "rationale": "Clean granular material such as sand is the preferred material for the first layer of backfill."
+        }
+      ],
+      "hint": "Look for materials that are the result of breaking up old surface pavements."
+    },
+    {
+      "question": "What is the primary function of sand bedding for a 'flexible' pipe like HDPE or PVC?",
+      "answerOptions": [
+        {
+          "text": "To prevent the pipe from floating in groundwater",
+          "isCorrect": false,
+          "rationale": "Sand does not provide significant anchoring weight; the main weight comes from the subsequent compacted soil layers."
+        },
+        {
+          "text": "To resist the deflection of the pipe due to external loads",
+          "isCorrect": true,
+          "rationale": "For flexible pipe, the bedding sand provides lateral and vertical support that helps the pipe resist squashing or 'deflecting' under the weight of the soil and traffic."
+        },
+        {
+          "text": "To provide a nutrient source for biofilm growth",
+          "isCorrect": false,
+          "rationale": "Biofilm growth is a negative occurrence that utilities try to prevent through cleanliness and disinfection."
+        },
+        {
+          "text": "To act as a secondary filter for the drinking water",
+          "isCorrect": false,
+          "rationale": "Bedding is outside the pipe; it does not interact with the treated water inside the pipeline."
+        }
+      ],
+      "hint": "Flexible pipes rely on the surrounding soil to maintain their circular shape."
+    },
+    {
+      "question": "According to the pipe laying guidelines, what should be done with the open ends of installed pipes at the end of the work day?",
+      "answerOptions": [
+        {
+          "text": "They should be left open to allow for ventilation",
+          "isCorrect": false,
+          "rationale": "Open ends allow animals, dirt, and trench water to enter, causing major contamination and cleaning issues."
+        },
+        {
+          "text": "They shall be plugged and secured",
+          "isCorrect": true,
+          "rationale": "The manual requires that open ends be plugged to prevent the entry of animals, dirt, and foreign materials."
+        },
+        {
+          "text": "They should be covered with a loose plastic sheet",
+          "isCorrect": false,
+          "rationale": "A loose sheet is insufficient to prevent animals or trench water from entering the pipe during a storm or overnight."
+        },
+        {
+          "text": "They must be immediately joined to the next section",
+          "isCorrect": false,
+          "rationale": "While ideal, work shifts eventually end; the requirement is for how to secure the line when work stops."
+        }
+      ],
+      "hint": "The goal is to maintain the internal physical cleanliness of the new pipeline."
+    }
+  ]
+}

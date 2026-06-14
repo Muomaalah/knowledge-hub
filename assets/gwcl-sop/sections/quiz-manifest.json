@@ -1,0 +1,34 @@
+{
+  "bursts": {
+    "artifactId": "ae79802f-be0a-47ee-b68c-5631335fac6b",
+    "status": "downloaded"
+  },
+  "pipelaying": {
+    "artifactId": "c4b84776-a0b5-4757-a964-4c422b828e88",
+    "status": "downloaded"
+  },
+  "pressure": {
+    "artifactId": "d195b8b0-577a-4abe-a8b6-852330027184",
+    "status": "downloaded"
+  },
+  "disinfection": {
+    "artifactId": "34b314bf-5a29-45f7-8d4b-5fa20724958c",
+    "status": "downloaded"
+  },
+  "flushing": {
+    "artifactId": "30e90afd-663c-420e-8f01-7394abad4efb",
+    "status": "downloaded"
+  },
+  "valves": {
+    "artifactId": "847cdceb-29c4-44a6-9ce6-82783591857a",
+    "status": "downloaded"
+  },
+  "metering": {
+    "artifactId": "3e83bf8e-2a09-40ec-bc24-0ab65bf6b7b1",
+    "status": "downloaded"
+  },
+  "connections": {
+    "artifactId": "8af9490f-ebef-407e-9031-bc76b3496c80",
+    "status": "downloaded"
+  }
+}

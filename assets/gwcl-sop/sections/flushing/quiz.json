@@ -1,0 +1,317 @@
+{
+  "title": "Flushing Quiz",
+  "questions": [
+    {
+      "question": "When performing a preliminary flush of a new water main, what is the minimum required fluid velocity to effectively remove debris?",
+      "answerOptions": [
+        {
+          "text": "$1.0\\ \\text{fps}$ ($0.30\\ \\text{m/s}$)",
+          "isCorrect": false,
+          "rationale": "Velocities below $1.0\\ \\text{fps}$ are considered too low to do the job and simply waste water without scouring the pipe."
+        },
+        {
+          "text": "$3.0\\ \\text{fps}$ ($0.91\\ \\text{m/s}$)",
+          "isCorrect": true,
+          "rationale": "A minimum velocity of $3.0\\ \\text{fps}$ is industry standard for suspending and removing sand, silt, and loose mineral deposits."
+        },
+        {
+          "text": "$5.0\\ \\text{fps}$ ($1.52\\ \\text{m/s}$)",
+          "isCorrect": false,
+          "rationale": "While $5.0\\ \\text{fps}$ is preferred for biofilm removal, it is higher than the absolute minimum required for general sediment scouring."
+        },
+        {
+          "text": "$10.0\\ \\text{fps}$ ($3.05\\ \\text{m/s}$)",
+          "isCorrect": false,
+          "rationale": "Velocities reaching $10.0\\ \\text{fps}$ are excessive and risk causing permanent damage to the pipeline or thrust restraints."
+        }
+      ],
+      "hint": "Consider the baseline speed required to ensure that heavy particles like sand do not settle back onto the pipe floor."
+    },
+    {
+      "question": "What is the primary operational advantage of Unidirectional Flushing (UDF) compared to conventional flushing?",
+      "answerOptions": [
+        {
+          "text": "It requires significantly less planning and equipment isolation.",
+          "isCorrect": false,
+          "rationale": "Conventional flushing is actually the method that requires less planning, as UDF involves complex valve sequencing and mapping."
+        },
+        {
+          "text": "It achieves higher scouring velocities while using up to $40\\%$ less water.",
+          "isCorrect": true,
+          "rationale": "By isolating specific runs, UDF focuses the system's hydraulic energy to clean pipes more efficiently with less total volume."
+        },
+        {
+          "text": "It allows water to flow from multiple directions to maximize turbulence.",
+          "isCorrect": false,
+          "rationale": "Flowing from multiple directions is a characteristic of conventional flushing, which often fails to reach necessary scouring speeds."
+        },
+        {
+          "text": "It eliminates the need to notify customers of potential water discoloration.",
+          "isCorrect": false,
+          "rationale": "Both methods require customer notification because both can disturb sediments and affect water quality at the tap."
+        }
+      ],
+      "hint": "Think about the efficiency of channeling all available hydraulic energy into a single, isolated path."
+    },
+    {
+      "question": "During a flushing operation, what is the minimum pressure that must be maintained in the adjacent distribution zones?",
+      "answerOptions": [
+        {
+          "text": "$10\\ \\text{psi}$",
+          "isCorrect": false,
+          "rationale": "Pressures this low significantly increase the risk of backflow or drawing in contaminants from the surrounding environment."
+        },
+        {
+          "text": "$20\\ \\text{psi}$",
+          "isCorrect": true,
+          "rationale": "Maintaining $20\\ \\text{psi}$ is critical to preventing groundwater intrusion through pipe joints and avoiding backflow conditions."
+        },
+        {
+          "text": "$40\\ \\text{psi}$",
+          "isCorrect": false,
+          "rationale": "While $40\\ \\text{psi}$ is a common residual pressure for calculating flow rates, it is not the regulatory minimum required for safety during flushing."
+        },
+        {
+          "text": "$60\\ \\text{psi}$",
+          "isCorrect": false,
+          "rationale": "This is a standard operating pressure for many systems, but requiring this high of a minimum during high-flow flushing would be impractical."
+        }
+      ],
+      "hint": "This threshold is the same standard used to prevent backflow and ensure public health safety across the network."
+    },
+    {
+      "question": "In cold climates, how can an inspector verify that a fire hydrant is draining properly to avoid freezing damage?",
+      "answerOptions": [
+        {
+          "text": "By checking for a small amount of suction over the exposed nozzle.",
+          "isCorrect": true,
+          "rationale": "Feeling suction indicates that the water column is dropping and the drain holes are clear and functional."
+        },
+        {
+          "text": "By visually inspecting the main valve for debris like wood or soda cans.",
+          "isCorrect": false,
+          "rationale": "While debris can block valves, it does not confirm the functionality of the drainage system specifically."
+        },
+        {
+          "text": "By measuring the turbidity of the water after the initial flush.",
+          "isCorrect": false,
+          "rationale": "Turbidity measures water clarity, which is unrelated to the mechanical drainage of the hydrant barrel."
+        },
+        {
+          "text": "By ensuring the nozzle section is separated from the traffic section.",
+          "isCorrect": false,
+          "rationale": "Separating these sections is part of a maintenance teardown (like on a Super Centurion) but is not a routine test for drainage."
+        }
+      ],
+      "hint": "Think about the physical effect created as water exits the barrel through the bottom drain holes."
+    },
+    {
+      "question": "To effectively strip cohesive biological films from pipe walls, which flushing velocity is preferred?",
+      "answerOptions": [
+        {
+          "text": "Exactly $3.0\\ \\text{fps}$",
+          "isCorrect": false,
+          "rationale": "$3.0\\ \\text{fps}$ is primarily targeted at loose sediments rather than the more stubborn attachment of biofilms."
+        },
+        {
+          "text": "At least $5.0\\ \\text{fps}$",
+          "isCorrect": true,
+          "rationale": "A higher velocity of $5.0\\ \\text{fps}$ is necessary to provide the shear force required to remove the plaque-like coating of a biofilm."
+        },
+        {
+          "text": "$0.8\\ \\text{m/s}$",
+          "isCorrect": false,
+          "rationale": "$0.8\\ \\text{m/s}$ is roughly equivalent to $2.6\\ \\text{fps}$, which is insufficient for biofilm removal."
+        },
+        {
+          "text": "Above $12.0\\ \\text{fps}$",
+          "isCorrect": false,
+          "rationale": "Velocities this high exceed the safe limit and can cause catastrophic failure of pipe joints or thrust restraints."
+        }
+      ],
+      "hint": "Biofilms are more cohesive than loose sand and require a higher 'preferred' velocity for removal."
+    },
+    {
+      "question": "According to the provided guidelines, what is the recommended order of operations for a Unidirectional Flushing sequence?",
+      "answerOptions": [
+        {
+          "text": "Starting from the extremities and working back toward the water source.",
+          "isCorrect": false,
+          "rationale": "Starting at extremities would draw contaminated water and sediment from dirty pipes into previously cleaned sections."
+        },
+        {
+          "text": "Starting from the water source and working outward toward extremities.",
+          "isCorrect": true,
+          "rationale": "Flushing from the source ensures that clean water is always used to scour the next segment, preventing re-contamination."
+        },
+        {
+          "text": "Isolating the entire system at once and flushing from a central hydrant.",
+          "isCorrect": false,
+          "rationale": "UDF relies on manageable loops or sequences rather than attempting to flush an entire system simultaneously."
+        },
+        {
+          "text": "Focusing only on dead ends first before addressing the main distribution loops.",
+          "isCorrect": false,
+          "rationale": "Main loops should be cleaned first so that the water traveling to the dead ends is already clear."
+        }
+      ],
+      "hint": "Consider which direction ensures you are always pushing 'dirty' water into 'uncleaned' pipe rather than the reverse."
+    },
+    {
+      "question": "What is a recommended action for field crews regarding the operation of valves and hydrants to prevent water hammer?",
+      "answerOptions": [
+        {
+          "text": "Open the hydrant as quickly as possible to maximize initial scouring.",
+          "isCorrect": false,
+          "rationale": "Rapidly opening or closing hydrants can cause pressure surges, known as water hammer, which can burst pipes."
+        },
+        {
+          "text": "Open washout valves or hydrants slowly.",
+          "isCorrect": true,
+          "rationale": "Slow operation allows the water velocity to increase gradually, mitigating the risk of destructive pressure waves."
+        },
+        {
+          "text": "Only open the hydrant halfway to maintain system pressure.",
+          "isCorrect": false,
+          "rationale": "Hydrants should be opened fully to ensure maximum scouring velocity and to allow the drain holes to close properly."
+        },
+        {
+          "text": "Close the isolating valve before opening the flush hydrant.",
+          "isCorrect": false,
+          "rationale": "The isolating valve must be open to allow the water to reach the hydrant for flushing."
+        }
+      ],
+      "hint": "Think about the dangers of sudden changes in water momentum within a pressurized system."
+    },
+    {
+      "question": "When flushing a new waterline, how much water should typically pass through the pipe before stopping?",
+      "answerOptions": [
+        {
+          "text": "One full pipe volume.",
+          "isCorrect": false,
+          "rationale": "One volume may displace the stagnant water but is often insufficient to carry away all suspended debris and sediment."
+        },
+        {
+          "text": "Three pipe volumes.",
+          "isCorrect": true,
+          "rationale": "Flushing three pipe volumes ensures thorough turnover and a higher probability that all particulates have been removed."
+        },
+        {
+          "text": "$1,000$ gallons regardless of pipe size.",
+          "isCorrect": false,
+          "rationale": "Flushing requirements must be proportional to the pipe's capacity, as a $12$-inch main contains much more water than a $4$-inch main."
+        },
+        {
+          "text": "Until the water has been stagnant for at least $24$ hours.",
+          "isCorrect": false,
+          "rationale": "Stagnancy is something flushing aims to resolve; it is not a criteria for determining the volume of the flush itself."
+        }
+      ],
+      "hint": "A single exchange of water is rarely enough; multiple 'turnovers' are usually specified for new infrastructure."
+    },
+    {
+      "question": "A utility is flushing a $12$-inch diameter pipe. According to the AWWA C651 standards provided, how many $2\\ 1/2$-inch fire hydrant outlets are needed to reach the required flow rate?",
+      "answerOptions": [
+        {
+          "text": "$1$ outlet",
+          "isCorrect": false,
+          "rationale": "One $2\\ 1/2$-inch outlet provides approximately $1,000\\ \\text{gpm}$, but a $12$-inch pipe requires $1,060\\ \\text{gpm}$ to hit $3.0\\ \\text{fps}$."
+        },
+        {
+          "text": "$2$ outlets",
+          "isCorrect": true,
+          "rationale": "Two outlets are necessary to safely exceed the $1,060\\ \\text{gpm}$ flow rate required for a $12$-inch main."
+        },
+        {
+          "text": "$3$ outlets",
+          "isCorrect": false,
+          "rationale": "Three outlets would be excessive for a $12$-inch pipe, though they might be used for a $16$-inch pipe requiring $1,880\\ \\text{gpm}$."
+        },
+        {
+          "text": "$5$ outlets",
+          "isCorrect": false,
+          "rationale": "Five outlets are typically associated with large number of $2$-inch taps for larger diameters, not hydrant outlets for a $12$-inch pipe."
+        }
+      ],
+      "hint": "Refer to the relationship between pipe diameter and the 'Minimum Flushing Rate' table."
+    },
+    {
+      "question": "In scenarios where maintaining chlorine residuals is difficult, such as dead ends, what is the recommended maintenance device?",
+      "answerOptions": [
+        {
+          "text": "A soft foam swab (pig).",
+          "isCorrect": false,
+          "rationale": "Swabbing is an intensive cleaning method for severe corrosion or silt, not a routine method for maintaining residuals."
+        },
+        {
+          "text": "An automatic flushing valve.",
+          "isCorrect": true,
+          "rationale": "These battery-operated valves can be programmed to discharge water periodically to keep the water fresh and the residual stable."
+        },
+        {
+          "text": "A backflow preventer.",
+          "isCorrect": false,
+          "rationale": "Backflow preventers are safety devices used during construction or service connections, not for routine flushing."
+        },
+        {
+          "text": "A detector check valve assembly.",
+          "isCorrect": false,
+          "rationale": "These are used for fire service lines to detect unauthorized water usage, not for active flushing maintenance."
+        }
+      ],
+      "hint": "Think about a programmable solution that can discharge water at specific times, like 3:00 AM."
+    },
+    {
+      "question": "Why is it important to remove foreign material like tire innertubes or chunks of wood from a hydrant lead line during flushing?",
+      "answerOptions": [
+        {
+          "text": "These items can block the main valve, hindering the ability to open or close the hydrant.",
+          "isCorrect": true,
+          "rationale": "Debris can become lodged in the seat of the valve, preventing a watertight seal or mechanical operation."
+        },
+        {
+          "text": "These items increase the chlorine demand of the water system by $50\\%$.",
+          "isCorrect": false,
+          "rationale": "While debris affects water quality, the primary mechanical concern is the physical obstruction of valve components."
+        },
+        {
+          "text": "These items are required to be kept as evidence for vandalism reports.",
+          "isCorrect": false,
+          "rationale": "While debris may result from vandalism, the maintenance priority is its removal for functional safety."
+        },
+        {
+          "text": "They prevent the 'Hunter's Curve' from accurately estimating demand.",
+          "isCorrect": false,
+          "rationale": "Hunter's Curve is a method for sizing domestic water meters based on fixtures, not for analyzing hydrant debris."
+        }
+      ],
+      "hint": "Consider the mechanical impact that a solid object would have on a valve trying to seat against its seal."
+    },
+    {
+      "question": "What is the recommended advice for customers located on a street where water main flushing is actively occurring?",
+      "answerOptions": [
+        {
+          "text": "Run hot water immediately to flush out building pipes.",
+          "isCorrect": false,
+          "rationale": "Running hot water can draw sediment into the water heater, potentially causing long-term damage."
+        },
+        {
+          "text": "Do not use water or flush toilets during the flushing hours.",
+          "isCorrect": true,
+          "rationale": "Using water during flushing can draw disturbed sediments and debris into the building's internal plumbing and filters."
+        },
+        {
+          "text": "Open all faucets to help the utility achieve higher velocities.",
+          "isCorrect": false,
+          "rationale": "Internal faucets have flow restrictors and won't help main velocities, but they will draw in dirty water."
+        },
+        {
+          "text": "Increase their use of water-using appliances to clear the service lateral.",
+          "isCorrect": false,
+          "rationale": "Appliances should be turned off to prevent debris from clogging internal valves and filters."
+        }
+      ],
+      "hint": "Consider how internal water usage might affect where the scoured 'sediment' ends up."
+    }
+  ]
+}

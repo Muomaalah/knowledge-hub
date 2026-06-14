@@ -1,0 +1,34 @@
+{
+  "foundations": {
+    "artifactId": "03b4522e-dcd5-4233-ba85-283c7953441d",
+    "status": "downloaded"
+  },
+  "structures": {
+    "artifactId": "d294023c-e5ea-4b10-a469-0d411e514434",
+    "status": "downloaded"
+  },
+  "methods": {
+    "artifactId": "2b01b30f-5d5f-44f4-8f80-cf8a12f1021f",
+    "status": "downloaded"
+  },
+  "process": {
+    "artifactId": "565f929f-72a4-4094-bd2f-abb12183b9b2",
+    "status": "downloaded"
+  },
+  "thresholds": {
+    "artifactId": null,
+    "status": "enqueue-failed"
+  },
+  "commitment": {
+    "artifactId": null,
+    "status": "enqueue-failed"
+  },
+  "review": {
+    "artifactId": null,
+    "status": "enqueue-failed"
+  },
+  "integrity": {
+    "artifactId": null,
+    "status": "enqueue-failed"
+  }
+}

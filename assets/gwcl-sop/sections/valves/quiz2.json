@@ -1,0 +1,265 @@
+{
+  "title": "Utility Quiz",
+  "questions": [
+    {
+      "question": "A utility is designing a new District Metered Area (DMA) and needs to select isolation valves that will remain closed for several years at a time. According to standard operating procedures for critical isolation, which valve seat configuration should be prioritized for these specific locations?",
+      "answerOptions": [
+        {
+          "text": "Resilient seal valves to ensure bubble-tight shut-off during rare operations.",
+          "isCorrect": false,
+          "rationale": "Resilient seals are preferred for valves that are opened frequently or remain open most of the time, rather than for long-term isolation."
+        },
+        {
+          "text": "Metal-to-metal seals to prevent degradation during long periods of inactivity.",
+          "isCorrect": true,
+          "rationale": "Standard procedures dictate that critical valves closed for long durations, such as DMA isolation or scour valves, should utilize metal-to-metal seals to maintain integrity."
+        },
+        {
+          "text": "Butterfly valves with EPDM seats to allow for better flow modulation if the DMA boundaries change.",
+          "isCorrect": false,
+          "rationale": "While butterfly valves are used for modulation, the primary concern for long-term closure is the durability of the seal material under constant compression."
+        },
+        {
+          "text": "Resilient seat gate valves with gearboxes to regulate closing speed and prevent water hammer.",
+          "isCorrect": false,
+          "rationale": "Gearboxes manage closing speed, but they do not address the issue of seal material suitability for long-term static closure."
+        }
+      ],
+      "hint": "Consider which seal material is specified for valves that are 'closed most of the time' versus those 'opened frequently.'"
+    },
+    {
+      "question": "While exercising an $8\\text{-inch}$ gate valve in the distribution network, a maintenance technician records a total of $14$ full turns before the operating nut stops moving. Based on the standard formula for gate valve operation, what is the most likely field assessment?",
+      "answerOptions": [
+        {
+          "text": "The valve is fully closed and operational as the number of turns meets the minimum threshold.",
+          "isCorrect": false,
+          "rationale": "The reported $14$ turns is significantly lower than the calculated requirement for an $8\\text{-inch}$ valve."
+        },
+        {
+          "text": "The valve stem is likely broken because the nut should have continued to rotate indefinitely.",
+          "isCorrect": false,
+          "rationale": "A broken stem usually results in a nut that spins freely without resistance or stopping at a set number of turns."
+        },
+        {
+          "text": "Sediment is likely trapped in the valve gate, preventing a complete shut-off.",
+          "isCorrect": true,
+          "rationale": "Using the formula $(3 \\times D) + 2$, an $8\\text{-inch}$ valve requires approximately $26$ turns; reaching only $14$ turns suggests an obstruction in the seat."
+        },
+        {
+          "text": "The valve is a butterfly valve, which typically requires fewer turns than a standard gate valve.",
+          "isCorrect": false,
+          "rationale": "While true that butterfly valves differ, the scenario specifies it is a gate valve being exercised with a recorded turn count."
+        }
+      ],
+      "hint": "Apply the standard AWWA formula $(3 \\times \\text{Diameter in inches}) + 2$ to determine the expected turns."
+    },
+    {
+      "question": "An engineer needs to size a new air valve for a section of $600\\text{mm}$ nominal diameter ($DN$) water main. Following the recommended rule of thumb for air valve sizing, what is the appropriate nominal diameter for the air valve?",
+      "answerOptions": [
+        {
+          "text": "$50\\text{mm}$",
+          "isCorrect": false,
+          "rationale": "This size is significantly smaller than the $0.25 \\times DN$ guideline for a $600\\text{mm}$ pipe."
+        },
+        {
+          "text": "$100\\text{mm}$",
+          "isCorrect": false,
+          "rationale": "While a common size, it does not satisfy the $0.25 \\times DN$ sizing guide for this specific main."
+        },
+        {
+          "text": "$150\\text{mm}$",
+          "isCorrect": true,
+          "rationale": "The sizing guide uses the formula $0.25 \\times DN$, and $0.25 \\times 600\\text{mm} = 150\\text{mm}$."
+        },
+        {
+          "text": "$300\\text{mm}$",
+          "isCorrect": false,
+          "rationale": "This represents $0.5 \\times DN$, which is double the recommended sizing guideline for air valves."
+        }
+      ],
+      "hint": "Recall the guide formula that multiplies the nominal diameter by a specific decimal fraction."
+    },
+    {
+      "question": "When performing a repair on a $250\\text{mm}$ HDPE pipeline using mechanical couplings, which additional measure is mandatory to prevent joint pull-out over time?",
+      "answerOptions": [
+        {
+          "text": "Installing external concrete thrust blocks directly behind the coupling.",
+          "isCorrect": false,
+          "rationale": "While thrust blocks manage movement, they do not address the specific material property of HDPE that causes mechanical joints to loosen."
+        },
+        {
+          "text": "Applying a high-torque pneumatic wrench to over-compress the mechanical gasket.",
+          "isCorrect": false,
+          "rationale": "Over-tightening can damage the coupling or the pipe and does not account for the long-term changes in HDPE dimensions."
+        },
+        {
+          "text": "Electro-fusing structural flex restraints and backing flanges to the pipe ends.",
+          "isCorrect": true,
+          "rationale": "Mechanical joints on HDPE lose compression over time due to creep; therefore, they must be structurally restrained to prevent pull-out."
+        },
+        {
+          "text": "Wrapping the joint in a polyethylene encasement to prevent soil-induced friction.",
+          "isCorrect": false,
+          "rationale": "Polyethylene encasement is typically used for corrosion protection on ductile iron, not for structural restraint on HDPE."
+        }
+      ],
+      "hint": "Consider the long-term material behavior of HDPE known as 'creep' and its effect on compression."
+    },
+    {
+      "question": "In a scenario where a distribution network experiences high static pressure exceeding $65\\text{m}$ of head during night-time hours, a Pressure Reducing Valve (PRV) is installed at the DMA boundary. What is the primary mechanism by which this installation reduces Non-Revenue Water (NRW)?",
+      "answerOptions": [
+        {
+          "text": "It increases the accuracy of ultrasonic meters by stabilizing the flow velocity.",
+          "isCorrect": false,
+          "rationale": "While stable pressure helps, the primary impact on NRW is physical water loss reduction rather than metering accuracy."
+        },
+        {
+          "text": "It reduces the Minimum Night Flow (MNF) by lowering the rate of discharge from existing leaks.",
+          "isCorrect": true,
+          "rationale": "Leakage rates are directly related to pressure; reducing static pressure at night significantly lowers the volume of water lost through leaks."
+        },
+        {
+          "text": "It eliminates apparent losses by preventing unauthorized consumption during low-demand periods.",
+          "isCorrect": false,
+          "rationale": "Unauthorized consumption is a non-physical (apparent) loss that is generally unaffected by system pressure levels."
+        },
+        {
+          "text": "It prevents air entrainment in the lines, which otherwise causes meters to over-read.",
+          "isCorrect": false,
+          "rationale": "Air valves, not PRVs, are the primary tools for managing air entrainment and its effects on metering."
+        }
+      ],
+      "hint": "Think about the relationship between system pressure and the volume of water escaping through physical breaks."
+    },
+    {
+      "question": "A field team is installing a new fire hydrant at the dead end of a $160\\text{mm}$ uPVC pipeline. According to the standard installation procedure for dead ends, which component is used to transition the flow vertically to the hydrant?",
+      "answerOptions": [
+        {
+          "text": "A center flanged tee with a resilient seat branch valve.",
+          "isCorrect": false,
+          "rationale": "Tees are used for in-line installations rather than at the termination of a pipe."
+        },
+        {
+          "text": "A duck foot bend coupled to a flange at the dead end.",
+          "isCorrect": true,
+          "rationale": "For dead ends, a duck foot bend is used, with the side perpendicular to the pipeline having a $75\\text{mm}$ flange to hold the hydrant."
+        },
+        {
+          "text": "A mechanical joint cross with three plugged ends.",
+          "isCorrect": false,
+          "rationale": "A cross is inefficient and unnecessary for a simple vertical transition at a dead end."
+        },
+        {
+          "text": "A high-density polyethylene (HDPE) spool with an electrofusion saddle.",
+          "isCorrect": false,
+          "rationale": "The scenario specifies a uPVC pipeline, which typically uses mechanical or flanged fittings for hydrant connections."
+        }
+      ],
+      "hint": "Look for the specific fitting named after an aquatic bird's anatomy used for vertical transitions."
+    },
+    {
+      "question": "During the maintenance of a seized distribution valve, the technician is instructed to use a 'rocking' motion. What is the technical purpose of this specific procedure?",
+      "answerOptions": [
+        {
+          "text": "To align the operating nut with the GPS coordinates in the GIS system.",
+          "isCorrect": false,
+          "rationale": "GIS coordinates are for location and do not affect the physical operation of a seized valve mechanism."
+        },
+        {
+          "text": "To flush sediment away from the bonnet bolts using high-pressure water.",
+          "isCorrect": false,
+          "rationale": "Sediment around bolts is cleared by vacuuming or pumping, not by turning the operating nut."
+        },
+        {
+          "text": "To break up internal rust and debris without snapping the valve stem.",
+          "isCorrect": true,
+          "rationale": "A back-and-forth rocking motion allows for the gradual clearance of internal corrosion while minimizing excessive torque that could break the stem."
+        },
+        {
+          "text": "To ensure the valve is operating in a clockwise direction for opening.",
+          "isCorrect": false,
+          "rationale": "Standard valves typically close in a clockwise direction; the direction of opening is independent of the 'rocking' maintenance technique."
+        }
+      ],
+      "hint": "Consider the mechanical risk of applying too much force in a single direction to a stuck metal component."
+    },
+    {
+      "question": "Air valves are required to be installed near isolation and check valves in a distribution network. What is the primary operational risk being mitigated by this specific placement?",
+      "answerOptions": [
+        {
+          "text": "Excessive pressure thrusts during fire flow events.",
+          "isCorrect": false,
+          "rationale": "Thrusts are managed by blocks and anchors; air valves are designed for air management, not water hammer momentum."
+        },
+        {
+          "text": "Negative pressures that may occur when the pipeline is being drained.",
+          "isCorrect": true,
+          "rationale": "Isolation and check valves can create vacuums when lines are drained; air valves allow air in to prevent pipe collapse or contamination from backsiphonage."
+        },
+        {
+          "text": "High-velocity scouring that could damage valve seats.",
+          "isCorrect": false,
+          "rationale": "Scouring velocity is a flushing goal; air valves do not regulate the speed of water during flushing operations."
+        },
+        {
+          "text": "Thermal expansion of the water during stagnant low-demand periods.",
+          "isCorrect": false,
+          "rationale": "Thermal expansion is typically managed by the inherent flexibility of the pipe or specific expansion joints, not air release valves."
+        }
+      ],
+      "hint": "Consider what happens inside a pipe when water is removed and not replaced by another fluid or gas."
+    },
+    {
+      "question": "A utility is installing a $350\\text{mm}$ line and requires a valve that can be used for effective flow modulation and throttling. Which type of valve is recommended for this diameter and function?",
+      "answerOptions": [
+        {
+          "text": "A standard gate valve because it provides a clear, unobstructed flow path.",
+          "isCorrect": false,
+          "rationale": "Gate valves are intended for fully open or fully closed service and are poor at throttling due to vibration and wear."
+        },
+        {
+          "text": "A butterfly valve, as it is preferred for larger pipes to ensure flow modulation.",
+          "isCorrect": true,
+          "rationale": "Butterfly valves are specifically recommended for pipes above $300\\text{mm}$ when modulation or throttling is required."
+        },
+        {
+          "text": "A non-return valve to prevent backflow during modulation.",
+          "isCorrect": false,
+          "rationale": "Non-return valves are automatic safety devices that do not allow for manual or actuated flow throttling."
+        },
+        {
+          "text": "A resilient seat sluice valve to prevent cavitation during low flow.",
+          "isCorrect": false,
+          "rationale": "Sluice (gate) valves are generally not used for throttling, regardless of seat type, due to the risk of damage to the gate."
+        }
+      ],
+      "hint": "Identify which valve uses a rotating disk and is explicitly mentioned for pipes larger than $300\\text{mm}$."
+    },
+    {
+      "question": "When installing a new valve on an existing uPVC pipeline, what is the critical step taken immediately after cutting the pipe section and before positioning the valve?",
+      "answerOptions": [
+        {
+          "text": "Butt weld a stub end and backing ring to the uPVC pipe ends.",
+          "isCorrect": false,
+          "rationale": "Butt welding is a fusion technique for HDPE, not uPVC."
+        },
+        {
+          "text": "Slide a maxi fit adaptor onto one end of the cut pipe.",
+          "isCorrect": true,
+          "rationale": "The procedure for uPVC involves sliding a mechanical adaptor (maxi fit) onto the pipe to facilitate the connection to the valve flange."
+        },
+        {
+          "text": "Apply a solvent cement to the valve flange to ensure a watertight seal.",
+          "isCorrect": false,
+          "rationale": "Valves in distribution networks are typically flanged or mechanically coupled, not solvent-welded."
+        },
+        {
+          "text": "Fill the valve box with clean sand to support the weight of the valve.",
+          "isCorrect": false,
+          "rationale": "Valve boxes must be kept clear of debris; concrete thrust blocks, not sand, are used to support/hold the valve in position."
+        }
+      ],
+      "hint": "Think about the mechanical coupling device used for uPVC connections in the field."
+    }
+  ]
+}

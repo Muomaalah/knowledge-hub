@@ -1,0 +1,266 @@
+{
+  "title": "Pipe Quiz",
+  "questions": [
+    {
+      "question": "A maintenance crew is repairing a $160\\text{ mm}$ HDPE pipeline that has suffered extensive damage. According to international best practices, what is the specific requirement for using mechanical couplings on this material to prevent joint pull-out over time?",
+      "answerOptions": [
+        {
+          "text": "The use of backing flanges and structural flex restraints electro-fused to the pipe ends.",
+          "isCorrect": true,
+          "rationale": "HDPE is subject to creep, which causes standard mechanical joints to lose compression and grip; therefore, fused restraints are required to maintain joint integrity."
+        },
+        {
+          "text": "Applying a high-torque stainless steel wide-range coupling with static deflection.",
+          "isCorrect": false,
+          "rationale": "Static deflection makes the coupling rigid once installed, which does not address the material-specific issue of creep in HDPE."
+        },
+        {
+          "text": "Installing a standard mechanical joint (MJ) adapter with wedge-action restraint rings.",
+          "isCorrect": false,
+          "rationale": "While wedge-action rings provide some restraint, they are typically associated with Ductile Iron and do not account for the viscoelastic creep specific to HDPE."
+        },
+        {
+          "text": "Utilizing a split-sleeve coupling with a compressed elastomeric gasket and no external restraint.",
+          "isCorrect": false,
+          "rationale": "Standard split-sleeves without axial restraint are unsuitable for HDPE because they cannot counteract the potential for joint separation due to ground movement and material contraction."
+        }
+      ],
+      "hint": "Consider the unique viscoelastic property of polyethylene that causes it to deform under constant stress."
+    },
+    {
+      "question": "A $40\\text{ mm}$ uPVC pipe has suffered a brittle failure. Following the GWCL Standard Operating Procedure, if the damaged section to be removed is $200\\text{ mm}$ long, what is the required length of the new pipe segment to be cut?",
+      "answerOptions": [
+        {
+          "text": "$320\\text{ mm}$",
+          "isCorrect": true,
+          "rationale": "For uPVC with $D < 50\\text{ mm}$, the procedure requires cutting the new pipe to the length of the damaged section plus $3D$ ($200 + 3 \\times 40 = 320$)."
+        },
+        {
+          "text": "$260\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "This calculation only adds $1.5D$ to the length, which is the required depth for opening the sockets, not the total length of the replacement segment."
+        },
+        {
+          "text": "$350\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "This exceeds the requirement of $L + 3D$ and would result in an improperly sized segment that cannot be correctly fitted into the existing line gap."
+        },
+        {
+          "text": "$240\\text{ mm}$",
+          "isCorrect": false,
+          "rationale": "This calculation only adds $1D$ to the length, which does not provide enough material to form the necessary $1.5D$ sockets at both ends."
+        }
+      ],
+      "hint": "The formula involves the length of the cut-out section plus a factor of three times the diameter."
+    },
+    {
+      "question": "In a scenario where a rigid metallic pipe has suffered a complete circumferential break due to significant ground movement, why is an openable split-sleeve coupling with dynamic deflection preferred over a rigid coupling solution?",
+      "answerOptions": [
+        {
+          "text": "It allows the pipe to deflect angularly post-installation to absorb ongoing forces.",
+          "isCorrect": true,
+          "rationale": "Dynamic deflection allows the repair to remain flexible during service, preventing future breaks caused by the same ground forces that caused the original failure."
+        },
+        {
+          "text": "It converts the repair into a permanent 'static' joint that resists all future movement.",
+          "isCorrect": false,
+          "rationale": "A static joint becomes rigid once installed, which the source notes will lead to further breaks if ground movement continues."
+        },
+        {
+          "text": "It allows for installation on already deflected pipes but becomes rigid once the bolts are torqued.",
+          "isCorrect": false,
+          "rationale": "This describes static deflection, which is insufficient for areas prone to ongoing soil movement or bending forces."
+        },
+        {
+          "text": "It eliminates the need for dewatering the trench and disinfecting the repair site.",
+          "isCorrect": false,
+          "rationale": "Regardless of the coupling type, standard procedures still require site preparation, dewatering, and disinfection to protect water quality."
+        }
+      ],
+      "hint": "Look for the difference between a joint that remains flexible versus one that becomes fixed."
+    },
+    {
+      "question": "When repairing a burst on an Asbestos Cement (AC) pipe, the GWCL SOP recommends breaking the joints of the damaged pipe to remove the entire length. What is the primary safety concern highlighted when performing this specific task?",
+      "answer": "Hazmat precautions must be taken because the pipe material contains asbestos fibers that require specialized handling.",
+      "answerOptions": [
+        {
+          "text": "Hazmat precautions must be taken into consideration due to the nature of the material.",
+          "isCorrect": true,
+          "rationale": "The source materials specifically note that AC pipe repairs require painstaking attention to detail and hazmat precautions due to the health risks of asbestos."
+        },
+        {
+          "text": "The risk of water hammer is significantly higher when breaking joints on AC pipes compared to PVC.",
+          "isCorrect": false,
+          "rationale": "Water hammer is a cause of bursts, but it is not the primary safety concern cited specifically for handling AC material during a repair."
+        },
+        {
+          "text": "AC pipes are highly conductive, posing an electrocution risk to the mobilization team.",
+          "isCorrect": false,
+          "rationale": "Asbestos cement is not a primary conductor; the concern is the inhalation of fibers or environmental contamination, not electrical conductivity."
+        },
+        {
+          "text": "The chemical interaction between AC and chlorine creates toxic off-gassing during disinfection.",
+          "isCorrect": false,
+          "rationale": "While disinfection is required, the primary concern mentioned for AC pipe is the material composition itself and the associated hazmat requirements."
+        }
+      ],
+      "hint": "Think about the health regulations associated with the specific name of the pipe material."
+    },
+    {
+      "question": "According to the 8-step general procedure for repairing a burst pipe, which action immediately follows 'Detection of pipe failure' and precedes 'Site preparation'?",
+      "answerOptions": [
+        {
+          "text": "Notification of interruption in water supply and related issues.",
+          "isCorrect": true,
+          "rationale": "The SOP dictates that once the failure is detected and inspected, management and customers must be notified before physical site preparation like excavation begins."
+        },
+        {
+          "text": "Selecting the appropriate method and materials for repair.",
+          "isCorrect": false,
+          "rationale": "Selecting methods and materials is part of the 'Repair work' step, which occurs after site preparation and detailed assessment."
+        },
+        {
+          "text": "Mapping and recording of repairs using GIS software.",
+          "isCorrect": false,
+          "rationale": "GIS recording is one of the final steps performed after the repair is complete but still visible, not at the start of the process."
+        },
+        {
+          "text": "Mobilization of the distribution team and support equipment.",
+          "isCorrect": false,
+          "rationale": "Mobilization is step 2, which occurs before the actual detection and inspection of the failure site."
+        }
+      ],
+      "hint": "This step involves communication with stakeholders and management before ground is broken."
+    },
+    {
+      "question": "A $100\\text{ mm}$ HDPE pipe has a small pinhole leak. According to the repair procedures for HDPE, what is the correct action if the diameter $D$ is $100\\text{ mm}$?",
+      "answerOptions": [
+        {
+          "text": "Place a centralized clamp on the opening, using insertion rubber if necessary.",
+          "isCorrect": true,
+          "rationale": "The HDPE repair table specifies that for a pinhole where $D \\ge 63\\text{ mm}$, a clamp is the appropriate action."
+        },
+        {
+          "text": "Cut out the section and replace it with two compression joints.",
+          "isCorrect": false,
+          "rationale": "Replacement with compression joints is only specified for HDPE pinhole repairs where $D \\le 63\\text{ mm}$."
+        },
+        {
+          "text": "Perform a butt-weld of the damaged segment after heating the pipe ends.",
+          "isCorrect": false,
+          "rationale": "Butt-welding is reserved for replacing sections with major structural failures (cracks/brittle failure) where $D > 110\\text{ mm}$, not simple pinholes."
+        },
+        {
+          "text": "Apply a patch and weld a steel plate over the pinhole.",
+          "isCorrect": false,
+          "rationale": "Patching and welding with a steel plate is a procedure specific to Steel pipes, not plastic HDPE pipes."
+        }
+      ],
+      "hint": "Check the diameter threshold for choosing between a clamp and a full section replacement for pinholes."
+    },
+    {
+      "question": "During the recording of a repair in the GIS software, a technician must distinguish between the 'Nature of fault' and 'Cause of burst/leak'. Which of the following would be categorized as a 'Cause'?",
+      "answerOptions": [
+        {
+          "text": "Water hammer",
+          "isCorrect": true,
+          "rationale": "Water hammer is an external operational force that leads to a burst, making it a cause rather than a description of the resulting damage."
+        },
+        {
+          "text": "Circumferential failure",
+          "isCorrect": false,
+          "rationale": "Circumferential failure describes the geometry and type of the break, which falls under the 'Nature of fault'."
+        },
+        {
+          "text": "Longitudinal split",
+          "isCorrect": false,
+          "rationale": "A longitudinal split is the physical manifestation of the damage, categorized as the 'Nature of fault'."
+        },
+        {
+          "text": "Pinhole leak",
+          "isCorrect": false,
+          "rationale": "A pinhole is the description of the damage type (nature of fault), not the underlying reason (cause) like corrosion or pressure."
+        }
+      ],
+      "hint": "One describes what the damage looks like; the other describes why the damage happened."
+    },
+    {
+      "question": "Under what condition does the Iowa Main Break and Depressurization Guidance suggest that a boil water or bottled water advisory is 'typically not warranted' for a main break?",
+      "answerOptions": [
+        {
+          "text": "When the repair site is secured and the trench is dewatered before the main is depressurized by shutdown.",
+          "isCorrect": true,
+          "rationale": "If positive pressure is maintained until the site is clean and the pipe is exposed, the risk of contamination is minimized, making an advisory unnecessary unless a high-hazard business is nearby."
+        },
+        {
+          "text": "When an uncontrolled pipe blowout occurs and the system loses all pressure before the site can be secured.",
+          "isCorrect": false,
+          "rationale": "A blowout with loss of pressure is considered a catastrophic event that typically requires disinfection procedures similar to a new main installation and may trigger advisories."
+        },
+        {
+          "text": "When the repair involves cutting out a section of pipe without maintaining a safe dewatering system.",
+          "isCorrect": false,
+          "rationale": "Failure to maintain a dewatered trench during an open-pipe repair significantly increases the likelihood of contamination, which would warrant an advisory."
+        },
+        {
+          "text": "When the break is categorized as a Category 3 uncontrolled break with a likelihood of water contamination.",
+          "isCorrect": false,
+          "rationale": "Category 3 breaks specifically involve a high risk of contamination and almost always require bacteriological sampling and potentially boil water notices."
+        }
+      ],
+      "hint": "The answer involves maintaining control over the environment and pressure until the pipe is accessible."
+    },
+    {
+      "question": "A steel pipe has a large longitudinal crack that cannot be effectively sealed with a clamp. To return the line to $100\\%$ service capacity, what is the procedural requirement after welding a plate over the hole?",
+      "answerOptions": [
+        {
+          "text": "Coat the repaired area with anti-rust paint.",
+          "isCorrect": true,
+          "rationale": "The steel repair table explicitly requires an anti-rust coating following a patch-and-weld repair to prevent secondary corrosion at the weld site."
+        },
+        {
+          "text": "Install an encapsulation sleeve over the welded plate.",
+          "isCorrect": false,
+          "rationale": "An encapsulation sleeve is an alternative to section replacement or welding, not a secondary requirement for a completed weld repair."
+        },
+        {
+          "text": "Perform a hydrostatic test for $24\\text{ hours}$ to allow air to dissolve.",
+          "isCorrect": false,
+          "rationale": "While air must be vented, the $24\\text{-hour}$ period is a recommendation for general testing, not a specific step in the steel welding repair procedure."
+        },
+        {
+          "text": "Apply a polyethylene encasement to the entire length of the steel main.",
+          "isCorrect": false,
+          "rationale": "Polyethylene encasement is specifically mentioned as a requirement for repairing damaged Ductile Iron pipe, not as a standard finishing step for steel welds."
+        }
+      ],
+      "hint": "Consider the primary vulnerability of bare metallic surfaces once the structural integrity is restored."
+    },
+    {
+      "question": "The relationship between pressure and leakage is critical for NRW reduction. According to BERMAD, what is the primary benefit of lowering and well-regulating system pressure?",
+      "answerOptions": [
+        {
+          "text": "It reduces stress on pipes, decreasing burst frequency and extending infrastructure lifespan.",
+          "isCorrect": true,
+          "rationale": "Lowering pressure reduces the physical forces acting on pipe walls, which directly leads to fewer failures and lower water loss from existing leaks."
+        },
+        {
+          "text": "It ensures that water meters can register flows even during very low demand periods.",
+          "isCorrect": false,
+          "rationale": "Accurate low-flow registration is a function of proper meter sizing (CaliChi), not necessarily pressure management."
+        },
+        {
+          "text": "It allows for the use of static deflection couplings instead of dynamic ones.",
+          "isCorrect": false,
+          "rationale": "Pressure reduction does not change the requirement for flexibility (dynamic deflection) in areas prone to ground movement."
+        },
+        {
+          "text": "It eliminates the need for District Metered Areas (DMAs).",
+          "isCorrect": false,
+          "rationale": "Pressure management actually relies on the partitioning of networks into DMAs to be effectively implemented."
+        }
+      ],
+      "hint": "Think about how mechanical stress relates to the frequency of physical pipe failure."
+    }
+  ]
+}

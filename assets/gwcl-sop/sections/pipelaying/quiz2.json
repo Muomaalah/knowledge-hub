@@ -1,0 +1,317 @@
+{
+  "title": "Pipeline Quiz",
+  "questions": [
+    {
+      "question": "A crew is excavating a trench for a new pipeline with an outside diameter ($D$) of $315\\text{ mm}$. According to the GWCL Standard Operating Procedures, what is the minimum required trench width to ensure adequate space for side-fill compaction?",
+      "answerOptions": [
+        {
+          "text": "0.715 meters",
+          "isCorrect": true,
+          "rationale": "The standard specifies that trench width shall not be less than the pipe diameter plus $0.4\\text{ m}$ ($D + 0.4\\text{ m}$) to allow for proper side-fill compaction."
+        },
+        {
+          "text": "0.315 meters",
+          "isCorrect": false,
+          "rationale": "This only accounts for the pipe diameter and leaves no room for the required $0.4\\text{ m}$ of clearance needed for compaction tools and materials."
+        },
+        {
+          "text": "1.315 meters",
+          "isCorrect": false,
+          "rationale": "While providing more space, this exceeds the minimum requirement and increases the volume of excavation and backfill unnecessarily."
+        },
+        {
+          "text": "0.400 meters",
+          "isCorrect": false,
+          "rationale": "This value represents the additional clearance required, not the total width including the pipe diameter."
+        }
+      ],
+      "hint": "Consider the specific additive constant mentioned in the trench excavation guidelines for side-fill clearance."
+    },
+    {
+      "question": "During the butt-welding process for High-Density Polyethylene (HDPE) pipes, a technician notices the pipe ends are not perfectly aligned after the trimming phase. Which specific phase of the seven-step fusion process must be performed to correct this before the heating elements are applied?",
+      "answerOptions": [
+        {
+          "text": "Cold matching",
+          "isCorrect": true,
+          "rationale": "Cold matching is the third phase of butt-welding, occurring after trimming, and ensures the pipe ends are properly aligned before fusion."
+        },
+        {
+          "text": "Fusion of surfaces",
+          "isCorrect": false,
+          "rationale": "This phase involves the actual melting and joining of the pipes, which cannot occur correctly if the pipes are misaligned."
+        },
+        {
+          "text": "Checks of weld seam",
+          "isCorrect": false,
+          "rationale": "This is the final step ($07$) performed after the joint has cooled to ensure the integrity of the work."
+        },
+        {
+          "text": "Trimming of surfaces",
+          "isCorrect": false,
+          "rationale": "Trimming removes oxidation and ensures square ends but does not necessarily ensure the axial alignment of the two pipes."
+        }
+      ],
+      "hint": "Look for the step that occurs immediately after trimming and before cleaning the surfaces."
+    },
+    {
+      "question": "An engineer is designing a stream crossing for a shallow ditch. According to the guidelines, if the pipe must have a minimum cover of $1000\\text{ mm}$ from the lowest profile grade, what additional protection is specifically mandated for the HDPE pipe?",
+      "answerOptions": [
+        {
+          "text": "A protective HDPE sleeve",
+          "isCorrect": true,
+          "rationale": "The source material explicitly states that for stream crossings, an appropriate size HDPE sleeve shall be provided to protect the pipe."
+        },
+        {
+          "text": "Concrete encasement",
+          "isCorrect": false,
+          "rationale": "While common in some engineering practices, the provided source specifically requires an HDPE sleeve rather than concrete for this scenario."
+        },
+        {
+          "text": "A $300\\text{ mm}$ sand bed cover",
+          "isCorrect": false,
+          "rationale": "This is a standard bedding requirement for rocky ground but does not replace the specific protective sleeve required for stream crossings."
+        },
+        {
+          "text": "Magnesium inoculant wrap",
+          "isCorrect": false,
+          "rationale": "Magnesium inoculants are used in the manufacturing of ductile iron, not as a protective wrap for HDPE stream crossings."
+        }
+      ],
+      "hint": "The requirement involves a secondary layer of the same material as the pipe itself."
+    },
+    {
+      "question": "Calculate the pressure thrust ($F_{p}$) generated at a dead end for a pipe with an outside diameter ($D$) of $10\\text{ inches}$ operating at an internal pressure ($P$) of $100\\text{ psi}$. Use the formula $F_{p} = \\frac{\\pi D^{2} P}{4}$.",
+      "answerOptions": [
+        {
+          "text": "7,854 lbs",
+          "isCorrect": true,
+          "rationale": "Using the formula: $F_{p} = (3.14159 \\times 10^{2} \\times 100) / 4 = (3.14159 \\times 10000) / 4 = 7853.98$ lbs."
+        },
+        {
+          "text": "31,416 lbs",
+          "isCorrect": false,
+          "rationale": "This value fails to divide by 4, representing the thrust if the entire squared diameter were the area without the circular factor."
+        },
+        {
+          "text": "1,000 lbs",
+          "isCorrect": false,
+          "rationale": "This is a result of simply multiplying diameter by pressure, ignoring the cross-sectional area calculation."
+        },
+        {
+          "text": "3,142 lbs",
+          "isCorrect": false,
+          "rationale": "This is a common error where the diameter is not squared before calculating the area."
+        }
+      ],
+      "hint": "Remember to square the diameter and multiply by $\\pi$ before dividing by 4 to find the cross-sectional area."
+    },
+    {
+      "question": "A contractor is preparing to backfill a trench in a rocky area. According to the Sand Bedding standards, what is the required thickness of the sand bed and the subsequent cover before using native soil?",
+      "answerOptions": [
+        {
+          "text": "300 mm bed and 300 mm cover",
+          "isCorrect": true,
+          "rationale": "For rocky grounds, the specification requires a sand bed thickness of $300\\text{ mm}$ and a sand cover of $300\\text{ mm}$."
+        },
+        {
+          "text": "100 mm bed and 300 mm cover",
+          "isCorrect": false,
+          "rationale": "This configuration is only permissible for normal ground conditions, not rocky ground."
+        },
+        {
+          "text": "100 mm bed and 100 mm cover",
+          "isCorrect": false,
+          "rationale": "This thickness is insufficient for both the bedding and the cover regardless of soil type according to the standards."
+        },
+        {
+          "text": "500 mm bed and 500 mm cover",
+          "isCorrect": false,
+          "rationale": "While safe, this exceeds the specific requirements and leads to unnecessary material costs."
+        }
+      ],
+      "hint": "Rocky conditions require a deeper bedding layer than normal soil to protect the pipe from sharp objects."
+    },
+    {
+      "question": "When installing thrust blocks at a fitting where the pipe direction changes, which construction method is strictly prohibited by the GWCL guidelines?",
+      "answerOptions": [
+        {
+          "text": "Using pre-cast concrete blocks",
+          "isCorrect": true,
+          "rationale": "The source explicitly states that concrete thrust blocks shall be cast in-situ and that 'pre-cast blocks are not allowed'."
+        },
+        {
+          "text": "Pouring against undisturbed soil",
+          "isCorrect": false,
+          "rationale": "This is actually the required method to ensure the load is properly transferred to a stable bearing surface."
+        },
+        {
+          "text": "Using C15 grade mass concrete",
+          "isCorrect": false,
+          "rationale": "C15 concrete is the specified grade for mass concrete used in thrust block installation."
+        },
+        {
+          "text": "Dewatering the trench before pouring",
+          "isCorrect": false,
+          "rationale": "Dewatering is a necessary step before pouring concrete to ensure the material cures correctly and is not contaminated."
+        }
+      ],
+      "hint": "Consider the difference between blocks made in a factory versus those poured directly in the trench."
+    },
+    {
+      "question": "A shipment of HDPE pipes has been delivered to a job site in a tropical region. If the pipes cannot be installed immediately and must be stored in direct sunlight, what is the maximum duration they can remain uncovered before a protective tarpaulin is required?",
+      "answerOptions": [
+        {
+          "text": "Two months",
+          "isCorrect": true,
+          "rationale": "The storage guidelines state that pipes shall not be stored under direct sunlight for more than two months without a protective net or tarpaulin."
+        },
+        {
+          "text": "Six months",
+          "isCorrect": false,
+          "rationale": "This duration is too long and would likely lead to UV degradation of the plastic material."
+        },
+        {
+          "text": "Three years",
+          "isCorrect": false,
+          "rationale": "Three years is the maximum shelf life for the rubber seals/gaskets, not the uncovered storage limit for the pipes."
+        },
+        {
+          "text": "Two weeks",
+          "isCorrect": false,
+          "rationale": "While conservative, the official limit allowed by the SOP before requiring protection is longer than two weeks."
+        }
+      ],
+      "hint": "The limit is based on preventing UV damage and is measured in a small number of months."
+    },
+    {
+      "question": "During backfilling of a trench located within a road right-of-way, the remainder of the trench (after the initial sand cover) must be filled in layers of what thickness?",
+      "answerOptions": [
+        {
+          "text": "100 mm to 150 mm",
+          "isCorrect": true,
+          "rationale": "The SOP for backfilling and compaction specifies that additional layers shall be filled in $100\\text{ mm}$ to $150\\text{ mm}$ thick increments, with each layer thoroughly compacted."
+        },
+        {
+          "text": "300 mm to 500 mm",
+          "isCorrect": false,
+          "rationale": "Layers of this thickness are too deep to ensure proper compaction throughout the entire depth of the lift."
+        },
+        {
+          "text": "Exactly 1000 mm",
+          "isCorrect": false,
+          "rationale": "This refers to the minimum cover required for stream crossings, not the layer thickness for standard backfill."
+        },
+        {
+          "text": "50 mm or less",
+          "isCorrect": false,
+          "rationale": "While very effective for compaction, this is more restrictive than the $100\\text{--}150\\text{ mm}$ requirement stated in the manual."
+        }
+      ],
+      "hint": "Compaction effectiveness decreases as the layer thickness increases; look for the range provided for 'additional layers'."
+    },
+    {
+      "question": "A $200\\text{ mm}$ Ductile Iron pipe is being laid around a curve. According to the Permissible Angular Laying Deflection table, what is the maximum degree of deflection allowed per joint for this specific pipe size?",
+      "answerOptions": [
+        {
+          "text": "4 degrees",
+          "isCorrect": true,
+          "rationale": "According to the table for Ductile Iron pipe material, pipe sizes between $200\\text{--}300\\text{ mm}$ have an allowable deflection of $4^{\\circ}$."
+        },
+        {
+          "text": "5 degrees",
+          "isCorrect": false,
+          "rationale": "This deflection limit applies to smaller Ductile Iron pipes with a size less than $150\\text{ mm}$."
+        },
+        {
+          "text": "1 degree",
+          "isCorrect": false,
+          "rationale": "This is the universal deflection limit for HDPE pipes of all sizes, not $200\\text{ mm}$ Ductile Iron."
+        },
+        {
+          "text": "2 degrees",
+          "isCorrect": false,
+          "rationale": "This limit applies to larger Ductile Iron pipes in the $700\\text{--}800\\text{ mm}$ range."
+        }
+      ],
+      "hint": "Deflection limits for Ductile Iron decrease as the pipe size increases; check the $200\\text{--}300\\text{ mm}$ category."
+    },
+    {
+      "question": "When handling pipes at the job site, which practice is specifically identified as a method to prevent contamination of the newly laid sections?",
+      "answerOptions": [
+        {
+          "text": "Placing the bell end towards the direction of work",
+          "isCorrect": true,
+          "rationale": "The manual states the bell end shall be placed towards the direction of work so that the spigot end enters the previously laid (and presumably clean) section."
+        },
+        {
+          "text": "Dragging pipes along the road to remove surface dirt",
+          "isCorrect": false,
+          "rationale": "The instructions explicitly forbid dragging pipes along the ground or road as it damages the material."
+        },
+        {
+          "text": "Nesting smaller pipes inside larger ones for transport",
+          "isCorrect": false,
+          "rationale": "The storage guidelines state that pipes of different diameters should not be nested inside each other."
+        },
+        {
+          "text": "Stacking pipes to a height of at least 4 meters",
+          "isCorrect": false,
+          "rationale": "The maximum allowed stack height for safety and to prevent pipe deformation is $2\\text{ meters}$."
+        }
+      ],
+      "hint": "Focus on the orientation of the pipe ends during the installation process."
+    },
+    {
+      "question": "According to the Plastics Pipe Institute, what is a critical safety risk when using temporary de-watering lines after a hydrostatic test?",
+      "answerOptions": [
+        {
+          "text": "Violent movement or rupture due to pressure surges",
+          "isCorrect": true,
+          "rationale": "The text warns that sudden pressure variations during de-watering can cause movement, rupture, or de-coupling of lines, which has killed workers."
+        },
+        {
+          "text": "Excessive sand infiltration into the de-watering pump",
+          "isCorrect": false,
+          "rationale": "While a maintenance issue, the source focuses on the life-safety risks of over-pressure surges and stored energy."
+        },
+        {
+          "text": "Thermal expansion of the temporary lines",
+          "isCorrect": false,
+          "rationale": "While thermal movement is mentioned for steel pipes, the primary danger highlighted for de-watering lines is sudden hydraulic surges."
+        },
+        {
+          "text": "Incompatibility with local storm sewer permit requirements",
+          "isCorrect": false,
+          "rationale": "This is a regulatory concern mentioned in the 'Testing and Disinfection' section, but not the specific physical safety hazard emphasized for de-watering lines."
+        }
+      ],
+      "hint": "Think about the energy released by air by-passing a pig or sudden changes in water velocity."
+    },
+    {
+      "question": "In a scenario where a technician is performing a repair on an HDPE line using mechanical couplings, what additional component is required to prevent joint pull-out due to the viscoelastic property of 'creep'?",
+      "answerOptions": [
+        {
+          "text": "Electro-fused structural flex restraints",
+          "isCorrect": true,
+          "rationale": "The International Best Practices text states that mechanical repairs on HDPE require backing flanges and structural flex restraints electro-fused to the pipe ends to prevent pull-out."
+        },
+        {
+          "text": "Additional layers of sand bedding",
+          "isCorrect": false,
+          "rationale": "Bedding provides support and stability but does not address the internal axial forces that lead to joint pull-out in flexible pipes."
+        },
+        {
+          "text": "A Reduced-Pressure Zone (RPZ) device",
+          "isCorrect": false,
+          "rationale": "An RPZ device is used for backflow prevention when drawing water from an existing system, not for mechanical joint restraint."
+        },
+        {
+          "text": "Magnesium inoculant gaskets",
+          "isCorrect": false,
+          "rationale": "Magnesium is used to change the graphite form in ductile iron; it is not used in gaskets for HDPE repairs."
+        }
+      ],
+      "hint": "The solution involves reinforcing the pipe ends with fused components to counteract the pipe's tendency to lose grip over time."
+    }
+  ]
+}
