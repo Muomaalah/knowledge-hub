@@ -98,7 +98,7 @@ function App() {
   } else if (route.name === "resource") {
     body = <ResourceView subject={sub} resource={resourceOnly} state={state} go={go} />;
   } else if (route.name === "section") {
-    body = <SectionView key={JSON.stringify(route)} subject={sub} resource={resource} section={section} state={state} go={go} onProgress={onProgress} />;
+    body = <SectionView key={JSON.stringify(route)} subject={sub} resource={resource} section={section} state={state} go={go} onProgress={onProgress} focus={route.focus} />;
   } else if (route.name === "review") {
     let cards, title, subjectForReview = null, backTo;
     if (route.scope === "all") { cards = allCards(); title = "Daily review"; backTo = { name: "home" }; }

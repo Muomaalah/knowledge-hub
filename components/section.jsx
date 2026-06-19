@@ -2,7 +2,31 @@
    unlocking (persisted + XP), text-to-speech, and the reinforce hooks. */
 const { useState: useStateS, useEffect: useEffectS, useRef: useRefS } = React;
 
-function SectionView({ subject, resource, section, state, go, onProgress }) {
+/* Deep-link from search: scroll to the first block that contains the query (within
+   the matched layer if a tier was given) and flash it so the keyword is obvious. */
+function scrollToKeyword(query, tier) {
+  let scope = document.querySelector(".section-stage") || document;
+  if (tier) { const ly = document.querySelector(".digest-layer.tier-" + tier); if (ly) scope = ly; }
+  const toks = window.SEARCH ? window.SEARCH.tokenize(query) : (String(query || "").toLowerCase().match(/[a-z0-9]{2,}/g) || []);
+  let target = null;
+  if (toks.length) {
+    const cands = scope.querySelectorAll(".dlead,.dpara,.dblock-h,.dpoints li,.dsteps li,.citeq,.dexample,.dcallout,.exercise,.statute-clause,.dtable td,.dtable th");
+    let anyMatch = null;
+    for (let i = 0; i < cands.length; i++) {
+      const tx = (cands[i].innerText || "").toLowerCase();
+      if (toks.every(tk => tx.indexOf(tk) >= 0)) { target = cands[i]; break; }   // prefer ALL terms
+      if (!anyMatch && toks.some(tk => tx.indexOf(tk) >= 0)) anyMatch = cands[i]; // else first with ANY
+    }
+    if (!target) target = anyMatch;
+  }
+  if (!target) target = (scope !== document) ? scope : (tier ? document.querySelector(".digest-layer.tier-" + tier) : null);
+  if (!target) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+  target.scrollIntoView({ behavior: "smooth", block: "center" });
+  target.classList.add("kw-flash");
+  setTimeout(() => target.classList.remove("kw-flash"), 2600);
+}
+
+function SectionView({ subject, resource, section, state, go, onProgress, focus }) {
   const gid = sectionGid(subject.id, section.id);
   const layers = section.digests || [];
   const accentVars = { "--accent": subject.accent, "--accent-soft": subject.accentSoft };
@@ -16,6 +40,19 @@ function SectionView({ subject, resource, section, state, go, onProgress }) {
   useEffectS(() => { if (layers.length) GAMIFY.setUnlocked(gid, Math.max(1, GAMIFY.unlockedCount(gid))); }, []);
   // stop any speech when leaving the section
   useEffectS(() => () => { try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) {} }, []);
+
+  // Deep-link from search: reveal up to the matched layer, then scroll to the keyword.
+  useEffectS(() => {
+    if (!focus || !focus.q || !layers.length) return;
+    const upto = focus.tier ? Math.min(layers.length, focus.tier) : layers.length;
+    setUnlocked(u => {
+      const nu = Math.max(u, upto);
+      if (nu > GAMIFY.unlockedCount(gid)) GAMIFY.setUnlocked(gid, nu);   // reveal, no XP
+      return nu;
+    });
+    const id = setTimeout(() => scrollToKeyword(focus.q, focus.tier), 360);
+    return () => clearTimeout(id);
+  }, []);   // SectionView remounts per navigation (keyed by route), so once-on-mount is correct
 
   const cards = sectionCards(subject, section);
   const sc = SRS.stats(state, cards);

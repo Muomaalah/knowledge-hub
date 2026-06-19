@@ -87,6 +87,13 @@
   border: 1px solid var(--line-strong); border-radius: 4px; padding: 0 4px; margin: 0 1px;
 }
 
+/* deep-link landing flash — pulses the block a search result jumped to */
+.kw-flash { border-radius: 9px; animation: kwflash 2.6s ease-out forwards; }
+@keyframes kwflash {
+  0%, 22% { background: var(--accent-soft); box-shadow: 0 0 0 6px var(--accent-soft); }
+  100% { background: transparent; box-shadow: 0 0 0 0 rgba(0,0,0,0); }
+}
+
 @media (max-width: 760px) {
   .search-trigger .st-label, .search-trigger kbd { display: none; }
   .search-trigger { padding: 0 8px; }
