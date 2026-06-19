@@ -1,0 +1,39 @@
+/* Sign-in gate for Knowledge Hub. */
+.login-screen {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, var(--accent-soft) 0%, transparent 60%),
+    var(--paper);
+}
+.login-card {
+  width: 100%; max-width: 410px; display: flex; flex-direction: column;
+  background: var(--card, var(--paper)); border: 1px solid var(--line-strong); border-radius: 18px;
+  padding: 30px 30px 24px; box-shadow: 0 22px 50px rgba(0,0,0,.16);
+}
+.login-brand { display: flex; align-items: center; gap: 12px; }
+.login-mark {
+  width: 42px; height: 42px; flex: none; border-radius: 12px; display: grid; place-items: center;
+  background: var(--ink); color: var(--paper);
+}
+.login-title { font-family: var(--serif, inherit); font-size: 22px; font-weight: 600; color: var(--ink); line-height: 1.1; }
+.login-sub { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); margin-top: 3px; }
+.login-lede { margin: 20px 0 18px; font-size: 15px; color: var(--ink-soft); }
+
+.login-field { display: block; margin-bottom: 14px; }
+.login-field > span { display: block; font-size: 12.5px; font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; }
+.login-field input {
+  width: 100%; box-sizing: border-box; height: 44px; padding: 0 13px;
+  font-size: 15px; color: var(--ink); background: var(--paper);
+  border: 1px solid var(--line-strong); border-radius: 10px; outline: none;
+}
+.login-field input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+.login-err {
+  margin: 2px 0 12px; padding: 9px 12px; font-size: 13.5px; color: #B23B3B;
+  background: rgba(178, 59, 59, .08); border: 1px solid rgba(178, 59, 59, .3); border-radius: 9px;
+}
+[data-theme="dark"] .login-err { color: #F0A6A6; }
+
+.login-btn { width: 100%; justify-content: center; margin-top: 6px; }
+.login-btn[disabled] { opacity: .6; cursor: default; }
+.login-note { margin-top: 16px; font-size: 12px; color: var(--ink-faint); text-align: center; line-height: 1.5; }

@@ -29,6 +29,7 @@ function App() {
   const [analyticsTick, setAnalyticsTick] = useStateA(0);
   const [xpTick, setXpTick] = useStateA(0);
   const [searchOpen, setSearchOpen] = useStateA(false);
+  const [authed, setAuthed] = useStateA(() => (window.AUTH ? window.AUTH.isAuthed() : true));
   const [t, setTweak] = useTweaks(loadTweaks());
 
   useEffectA(() => {
@@ -119,6 +120,8 @@ function App() {
 
   const totals = SRS.stats(state, allCards());
 
+  if (!authed) return <LoginGate onSuccess={() => setAuthed(true)} />;
+
   return (
     <div className="app">
       <div className="topbar">
@@ -155,6 +158,11 @@ function App() {
                 onClick={() => window.postMessage({ type: "__activate_edit_mode" }, "*")}>
                 <Icon name="sliders" size={15} /> Tweaks
               </button>
+              {window.AUTH && (
+                <button className="nav-link" title="Sign out" onClick={() => AUTH.signOut()}>
+                  <Icon name="arrowR" size={15} /> Sign out
+                </button>
+              )}
               <span className="xp-pill" title="Experience points"><Icon name="bolt" size={14} /> {GAMIFY.totalXP()}</span>
               <span className="pill-stat flame"><Icon name="flame" size={15} /> {streak}</span>
               <span className="pill-stat"><Icon name="clock" size={15} /> <b>{totals.due + Math.min(totals.new, newLimit)}</b> due</span>
